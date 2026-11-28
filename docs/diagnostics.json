@@ -1,6 +1,6 @@
 {
-  "feeds": 56,
-  "mined": 53,
+  "feeds": 49,
+  "mined": 49,
   "videos": 8,
   "video_titles": [
     "Can a roll of tape really make X-rays?",
@@ -13,14 +13,17 @@
     "The Prusa INDX Is a Mess\u2026 But I Love It!"
   ],
   "supplemental": false,
-  "final_items": 7,
+  "final_items": 8,
   "final_sources": [
-    "Ars Technica",
-    "EFF",
-    "Hacker News",
-    "Spritefusion / Hacker News",
-    "Works in Progress"
+    "Construction Physics",
+    "Cornell Chronicle",
+    "Euronews",
+    "GitHub",
+    "Live Science / Science Translational Medicine",
+    "Stanford / Knuth",
+    "localthunk.com",
+    "xinyadu.github.io"
   ],
   "had_video": false,
-  "run_at": "2026-11-27T20:13:40.945382+00:00"
+  "run_at": "2026-11-28T19:06:49.330535+00:00"
 }
