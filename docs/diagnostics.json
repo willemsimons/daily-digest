@@ -1,7 +1,7 @@
 {
-  "feeds": 49,
-  "mined": 49,
-  "videos": 8,
+  "feeds": 35,
+  "mined": 46,
+  "videos": 7,
   "video_titles": [
     "Can a roll of tape really make X-rays?",
     "Scientists Said This Wave Was Impossible",
@@ -9,21 +9,20 @@
     "The Assassin's Water Bottle is Really Cool",
     "The Worst Possible Swing Technique",
     "Which Disc Will Spin for Longer?",
-    "Bambu Lab P3C Review: Half the Price, Almost as Good!",
-    "The Prusa INDX Is a Mess\u2026 But I Love It!"
+    "Bambu Lab P3C Review: Half the Price, Almost as Good!"
   ],
   "supplemental": false,
   "final_items": 8,
   "final_sources": [
-    "Construction Physics",
-    "Cornell Chronicle",
+    "CNC Kitchen (YouTube)",
+    "DEVELOP3D",
     "Euronews",
-    "GitHub",
-    "Live Science / Science Translational Medicine",
-    "Stanford / Knuth",
-    "localthunk.com",
-    "xinyadu.github.io"
+    "Morning Star",
+    "Simon Willison's Weblog",
+    "TorrentFreak",
+    "arXiv",
+    "attentionshoppers.net"
   ],
-  "had_video": false,
-  "run_at": "2026-11-28T19:06:49.330535+00:00"
+  "had_video": true,
+  "run_at": "2026-11-29T19:32:56.062492+00:00"
 }
