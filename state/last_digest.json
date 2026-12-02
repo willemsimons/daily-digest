@@ -1,42 +1,26 @@
 {
   "digest": {
-    "intro": "AI breaks a 14-year math assumption, then voluntarily slows itself down.",
+    "intro": "Cryptography didn't fall, but the Strait of Hormuz is on fire.",
     "sections": [
-      {
-        "heading": "The Anthropic week, read whole",
-        "items": [
-          {
-            "title": "A 'galactic' quantum attack on post-quantum crypto \u2014 real math, no practical threat",
-            "source": "CIRG / Anthropic",
-            "url": "https://cirg.org/statements/1/?dedupe",
-            "blurb": "Claude-assisted research produced a quasi-polynomial quantum algorithm that cracks the math underlying NIST's ML-KEM and ML-DSA post-quantum standards \u2014 but only at key sizes so astronomically large the attack is called 'galactic,' a CS term of art for algorithms that only win on inputs that could never exist. Twenty-one independent cryptographers verified the result and confirmed it breaks a 14-year-old theoretical assumption without touching real-world security. The more quietly significant finding: Anthropic's work actually strengthens the case for unstructured lattice cryptography, the fallback that researchers have long argued is more conservatively secure.",
-            "tags": [
-              "cryptography",
-              "ai research",
-              "post-quantum"
-            ]
-          },
-          {
-            "title": "Dario Amodei argues for a legislative speed limit \u2014 and then implements one",
-            "source": "Ars Technica / darioamodei.com",
-            "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-            "blurb": "The same week the lattice papers dropped, Anthropic announced a six-week delay to its next pretraining run and moved over 100 engineers from capabilities to alignment, security, and monitoring \u2014 not in response to any incident, but proactively. Amodei's companion essay frames this as a principled argument: the probability of disaster isn't a fixed cosmic roll, it's a variable that human choices can move. Reading both together, you get a coherent institutional posture that's unusual enough to take seriously: a lab voluntarily ceding competitive ground in public, while simultaneously publishing work that could have rattled markets if they'd sat on it.",
-            "tags": [
-              "ai safety",
-              "policy",
-              "anthropic"
-            ]
-          }
-        ]
-      },
       {
         "heading": "World",
         "items": [
           {
-            "title": "Kim Jong-un enters China for a state visit; Washington watches the Xi meeting closely",
-            "source": "SBS Korea",
-            "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008871029",
-            "blurb": "Kim crossed the North Korea\u2013China border on the morning of December 1st, heading to Beijing \u2014 his first state visit to China in years. The U.S. is specifically watching whether Xi Jinping uses the meeting to relay signals about a potential Trump\u2013Kim summit, which would be a significant diplomatic realignment. The timing, with Trump back in office and North Korea's military ties to Russia still live, makes this one of the more consequential quiet meetings of the month.",
+            "title": "Iran Mines the Strait of Hormuz, Threatens 'Greatest Economic Crisis of the Century'",
+            "source": "Just Security",
+            "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/",
+            "blurb": "Three oil tankers struck IRGC mines in waters north of Oman's Musandam peninsula \u2014 one caught fire \u2014 while Iran's National Security Council secretary threatened to target U.S. data centers under construction in the Middle East, saying 'the heart of the U.S. economy is now right under our feet.' Israel was reportedly a step away from striking Iran this week, but held back after Washington declined to promise defensive support, with European officials piling on over fears of a winter energy spike.",
+            "tags": [
+              "geopolitics",
+              "energy",
+              "iran"
+            ]
+          },
+          {
+            "title": "Kim Jong Un Makes His First China State Visit \u2014 Dropping Denuclearization Language Entirely",
+            "source": "Wikipedia Current Events / AP",
+            "url": "https://en.wikipedia.org/wiki/Portal:Current_events/December_2026",
+            "blurb": "Kim arrived in Beijing by armored train for his first-ever state visit to China, explicitly pivoting away from denuclearization rhetoric toward economic integration \u2014 a structural reorientation of North Korea's foreign policy that the 10 Things briefing confirms with the line 'Kim Makes China His Top Foreign Policy Priority.' The axis isn't new, but the vocabulary shift is: economic legitimacy as the stated goal marks a different kind of ambition.",
             "tags": [
               "geopolitics",
               "north korea",
@@ -44,30 +28,68 @@
             ]
           },
           {
-            "title": "China restricts exports of legged robots and their joint hardware",
-            "source": "Ars Technica",
-            "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-            "blurb": "China's Ministry of Commerce announced export controls on legged and wheeled robots over 143 lbs, their operating software, and critically, the 'integrated joints' that actuate robotic arms and legs \u2014 components Tesla's Optimus and similar US humanoid projects still source heavily from Chinese supply chains. The rules cite national security and take effect by year's end, giving companies almost no runway. This is the hardware-layer corollary to the chip war: not chips, but the physical actuation stack that makes physical AI move.",
+            "title": "Estonia Closes All Five Russia Border Crossings After Sabotage Targeting Defense Manufacturers",
+            "source": "Wikipedia Current Events / AP",
+            "url": "https://en.wikipedia.org/wiki/Portal:Current_events/December_2026",
+            "blurb": "Estonia shut every land crossing with Russia following a wave of sabotage operations aimed at NATO-linked defense manufacturers \u2014 the most concrete sign yet that Russia's shadow war against the alliance's industrial base has crossed a threshold from nuisance to strategic campaign. Total border closure is an act with serious economic and logistics consequences for a small country; Tallinn evidently decided the signal was worth the cost.",
             "tags": [
               "geopolitics",
-              "robotics",
-              "supply chain"
+              "nato",
+              "russia"
             ]
           }
         ]
       },
       {
-        "heading": "Biology finds a side door",
+        "heading": "The math broke, the crypto didn't",
         "items": [
           {
-            "title": "Skeletal muscle absorbs glucose without insulin \u2014 a genuinely new mechanism",
-            "source": "New Atlas / University of Cincinnati",
-            "url": "https://newatlas.com/diabetes/muscles-diabetes-insulin-pathway/",
-            "blurb": "Researchers at the University of Cincinnati identified a glucose transport pathway in contracting skeletal muscle that operates independently of GLUT4, the protein that insulin normally activates to pull glucose from blood. Because skeletal muscle accounts for roughly 40% of body mass, this 'side door' represents a massive untapped regulatory surface \u2014 and potentially a drug target that would work even when insulin signaling is broken or absent. The finding reframes exercise's glucose-lowering effect from vaguely understood to mechanistically specific.",
+            "title": "AI Helped Crack the Riemann Hypothesis. Now What?",
+            "source": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+            "blurb": "Levent Alp\u00f6ge, a mathematician at Anthropic, used Claude to help crack the Riemann hypothesis \u2014 arguably the most famous unsolved problem in mathematics \u2014 and Fields Medalist Timothy Gowers's reaction at a Houses of Parliament conference was telling: 'It's a surprise, but it's a surprise of a kind that I've got used to.' The piece honestly grapples with the question of what comes after the No. 1 problem: the progression that defined AI's math ambitions has now run out of obvious summit.",
             "tags": [
-              "diabetes",
+              "ai",
+              "mathematics",
+              "science"
+            ]
+          },
+          {
+            "title": "Anthropic's Cryptography Breakthrough Is Kind of Fine, Actually",
+            "source": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+            "blurb": "After days of wild rumors that an AI lab had broken RSA without a quantum computer, Anthropic's actual result is both more interesting and less alarming: they made a breakthrough in lattice cryptography \u2014 the post-quantum replacement for RSA, not RSA itself. Ben Recht's companion essay (argmin) provides useful context: quantum computers have never factored a number larger than 15, and 32 years after Shor's algorithm RSA is still running the internet, so the existential panic was premature on two levels simultaneously.",
+            "tags": [
+              "cryptography",
+              "ai",
+              "security"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Biology getting strange",
+        "items": [
+          {
+            "title": "Michael Levin's 'Platonic Space Hypothesis': Does Behavior Emerge From Beyond the Physical World?",
+            "source": "Quanta Magazine",
+            "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+            "blurb": "Levin \u2014 the Tufts biologist who made worms grow two heads and kept them hereditary, grew a functional eyeball on a tadpole's tail, and coaxed a salamander's implanted tail to reshape itself into a leg with toes \u2014 is now arguing that organisms navigate abstract 'goal spaces' that exist independently of physical substrate, a hypothesis he published in Philosophies to what he calls the most pushback of his career. The Quanta piece is the best entry point: it earns the philosophy by walking through the experiments first, so by the time the hypothesis lands it feels less like mysticism and more like a forced conclusion from genuinely weird data.",
+            "tags": [
               "biology",
-              "research"
+              "cognition",
+              "philosophy"
+            ]
+          },
+          {
+            "title": "CellGemma: DeepMind's Open Model for Predicting Cell Responses to Cancer Treatments",
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/models/gemma/cellgemma/",
+            "blurb": "Built on the Gemma 4 architecture at ~4 billion parameters, CellGemma represents each cell as a 'cell sentence' \u2014 an ordered sequence of its active genes, using nearly 20,000 dedicated gene tokens rather than splitting gene names into sub-word pieces \u2014 and pairs that with drug molecular structure to predict which specific genes shift in response to treatment. The small footprint is the point: it runs on a single modern workstation GPU, putting virtual drug screening at a scale accessible to individual labs rather than hyperscaler compute budgets.",
+            "tags": [
+              "biology",
+              "ai",
+              "cancer"
             ]
           }
         ]
@@ -76,138 +98,127 @@
         "heading": "Off the map",
         "items": [
           {
-            "title": "The Book of Miracles: a 1550s illustrated catalog of portents going to auction",
-            "source": "Colossal",
-            "url": "https://www.thisiscolossal.com/2026/11/the-book-of-miracles-augsburger-wunderzeichenbuch/",
-            "blurb": "The Augsburger Wunderzeichenbuch \u2014 rediscovered in Munich in 2007, lost for centuries before that \u2014 is nearly 170 hand-painted gouache and watercolor plates depicting comets, chimeric creatures, biblical fire, volcanic eruptions, and multiple suns, each captioned in German like a 16th-century wire service. It's going under the hammer at Christie's with an estimate above $1.3 million. What makes it strange and worth sitting with: it functions as a premodern information system for distributed anxiety, the visual language a culture reached for when it needed to organize the terrifying and the unexplained \u2014 which is not so different from what we're doing now.",
+            "title": "Microcontr\u00f4land: A Fictional Country Simulated by 7 ESP32 Microcontrollers",
+            "source": "microcontroland.org",
+            "url": "https://www.microcontroland.org/en/projet.html",
+            "blurb": "Someone built an entire sovereign nation in a garage: six regions, each running on a microcontroller carrying 20 tiny neural networks ('brains') representing roughly 10,000 inhabitants each \u2014 with their own ego, charisma, fear, and anger parameters \u2014 whose economic fortunes track real commodity markets every evening and whose citizens elect presidents, stage coups, and descend into dictatorship or revolution with no scripted outcomes. The country writes its own daily newspaper at 8pm. Nothing is authored in advance; democracy and palace coups emerge from satisfaction gradients.",
             "tags": [
-              "art history",
-              "visual culture",
-              "rare books"
+              "hardware",
+              "systems",
+              "world-building"
             ]
           },
           {
-            "title": "We Can See Forces Now",
-            "source": "Steve Mould / YouTube",
-            "url": "https://www.youtube.com/watch?v=FaxbxdI64UM",
-            "blurb": "Steve Mould demonstrates photoelasticity and birefringence \u2014 shine polarized light through stressed transparent materials and the internal force lines appear in vivid color, invisible structure suddenly made visible. Mould is reliably rigorous without being dry, and the visual output here is the kind of thing that makes you want to immediately get a sheet of acrylic and a polarizing filter. Direct relevance if you're thinking about material behavior in physical fabrication.",
+            "title": "Two-Photon Microscopy Explained With a Hand-Built DIY Mesoscope",
+            "source": "YouTube \u2014 Applied Science",
+            "url": "https://www.youtube.com/watch?v=wWyB3UKfO0c",
+            "blurb": "Ben Krasnow (Applied Science) builds his own two-photon mesoscope from scratch and uses it to explain the physics: femtosecond laser pulses, nonlinear optical excitation, why two-photon absorption lets you image deep into scattering tissue with subcellular resolution. Krasnow's channel is the gold standard for this register \u2014 obsessive, technically rigorous, and genuinely illuminating about what's hard.",
             "tags": [
               "optics",
-              "materials",
-              "video"
+              "hardware",
+              "microscopy"
             ],
-            "thumbnail": "https://i3.ytimg.com/vi/FaxbxdI64UM/hqdefault.jpg"
-          },
-          {
-            "title": "Steam Next Fest canceled: Valve's curation mechanism broke under AI-slop volume",
-            "source": "Ars Technica",
-            "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-            "blurb": "Valve canceled the February 2027 Steam Next Fest because the volume of incoming game submissions \u2014 driven heavily by AI-assisted development \u2014 has overwhelmed their review pipeline to the point where routine 3-5 day reviews are stretching to weeks. One analyst found roughly 40% of recent Steam releases show signs of AI-generated content. The interesting cultural inversion: the curation layer itself collapsed before the content did, which is a different failure mode than anyone predicted \u2014 not a quality problem but a throughput problem that destroyed the discovery mechanism.",
-            "tags": [
-              "platform economics",
-              "ai creative",
-              "games"
-            ]
+            "thumbnail": "https://i4.ytimg.com/vi/wWyB3UKfO0c/hqdefault.jpg"
           }
         ]
       }
     ],
     "facts": [
       {
-        "fact": "In computer science, a 'galactic' algorithm is a formal term for one that theoretically outperforms alternatives but only at input sizes so large they could never exist in practice \u2014 Anthropic's lattice attack is explicitly classified this way by independent cryptographers.",
-        "url": "https://cirg.org/statements/1/?dedupe"
+        "fact": "Quantum computers have never successfully factored a number larger than 15 \u2014 32 years after Shor's algorithm theoretically made RSA breakable.",
+        "url": "https://www.argmin.net/p/cryptopocalypse"
       },
       {
-        "fact": "China's new robotics export controls specifically restrict 'integrated joints' \u2014 the actuator components inside robotic arms and legs \u2014 which Tesla's Optimus humanoid still sources heavily from Chinese manufacturers.",
-        "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+        "fact": "Michael Levin cut planaria worms exposed to a head-doubling chemical into pieces, and every piece \u2014 and every subsequent generation \u2014 grew two heads, until a different chemical made them 'forget' and revert to normal.",
+        "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
       },
       {
-        "fact": "Anthropic moved more than 100 engineers off pretraining and onto alignment, security, and monitoring work \u2014 a voluntary competitive sacrifice the company made without any triggering incident.",
-        "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+        "fact": "CellGemma uses nearly 20,000 dedicated tokens for individual human genes rather than splitting gene names into sub-word pieces, allowing it to represent any cell as a compact 'cell sentence' of its active genes.",
+        "url": "https://deepmind.google/models/gemma/cellgemma/"
       },
       {
-        "fact": "The Augsburger Wunderzeichenbuch \u2014 a 1550s hand-painted catalog of omens and monsters \u2014 was lost for centuries and only rediscovered in Munich in 2007; it's now expected to sell for over $1.3 million at Christie's.",
-        "url": "https://www.thisiscolossal.com/2026/11/the-book-of-miracles-augsburger-wunderzeichenbuch/"
+        "fact": "Microcontr\u00f4land's fictional country reads four real commodity currency prices every evening at 6pm to determine regional wealth \u2014 if copper falls, the Mines region gets poorer, anger rises, and the president's approval drops.",
+        "url": "https://www.microcontroland.org/en/projet.html"
       },
       {
-        "fact": "Skeletal muscle accounts for roughly 40% of human body mass and can absorb glucose through a contraction-activated pathway entirely independent of insulin \u2014 a mechanism only now being characterized at the molecular level.",
-        "url": "https://newatlas.com/diabetes/muscles-diabetes-insulin-pathway/"
+        "fact": "Israel was reportedly 'a step away' from striking Iran this week but held back after the Trump administration declined to guarantee it would help defend Israel against any Iranian counterattack.",
+        "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
       }
     ],
     "make_something": null,
     "art_picks": [
       {
         "medium": "film",
-        "title": "Sans Soleil",
-        "creator": "Chris Marker",
-        "why": "A meditation on memory, travel, and image-making that asks whether cameras document reality or construct it \u2014 Marker's essay-film is one of the deepest explorations of how images become systems of meaning, shot through with obsessive craft and playful, digressive intelligence that feels written exactly for someone who thinks about the edge between technology and culture.",
-        "url": "https://letterboxd.com/film/sans-soleil/"
+        "title": "Technological Threat",
+        "creator": "Bill Kroyer",
+        "why": "A 1988 short that blends hand-drawn animation with early CGI to dramatize worker displacement \u2014 the aesthetic seam between analog craft and digital system is the whole point, and it holds up as a meditation on what happens when a new rendering layer arrives and rewrites the rules of an existing culture.",
+        "url": "https://www.youtube.com/watch?v=aVTFxoqPOYE"
       },
       {
         "medium": "music",
-        "title": "Vespertine",
-        "creator": "Bj\u00f6rk",
-        "why": "A complete world built from the collision of microscopic acoustic textures \u2014 ice cracking, harps, music boxes \u2014 and digital signal noise; it's what happens when someone goes unreasonably deep on intimacy as a sound-design problem, and the result is a system that generates emotion rather than just describing it.",
-        "url": "https://bjork.com/music/vespertine/"
+        "title": "Feelings",
+        "creator": "Cluster & Eno",
+        "why": "The 1977 Cluster & Eno collaboration is a clinic in what happens when systems-thinking composers approach texture as architecture \u2014 sounds arrive, drift, and self-organize, never resolved, never anxious about it. For anyone working in generative or ambient territory, it's a reference that still sounds like the future.",
+        "url": "https://www.youtube.com/watch?v=4D3fCCPYnxA"
       },
       {
         "medium": "art",
-        "title": "Night Vision (ongoing series, 2018\u2013)",
-        "creator": "Na Mira",
-        "why": "Na Mira works with radio frequencies, infrared video, and holography drawn from Korean shamanism and structural filmmaking \u2014 her practice treats invisible transmission technologies as cultural memory, which puts her squarely at the edge where hardware becomes ritual and images become systems of power.",
-        "url": "https://www.moma.org/calendar/exhibitions/5869"
+        "title": "Every Building on the Sunset Strip",
+        "creator": "Ed Ruscha",
+        "why": "A 1966 accordion-folded artist's book that exhaustively documents an entire LA street as a continuous strip \u2014 it's data visualization before the term existed, deadpan conceptualism that doubles as a portrait of a whole cultural moment's spatial logic. The systems thinking underneath the flat surface is exactly the kind of deep structure that rewards slow looking.",
+        "url": "https://www.moma.org/collection/works/13214"
       }
     ],
     "events": [
       {
-        "name": "Cristina Iglesias: Possible Matter",
-        "venue": "Gagosian, 541 West 24th Street, Chelsea",
-        "date_start": "2026-10-29",
-        "date_end": "2026-12-19",
-        "category": "museum",
-        "why": "A five-meter cast-aluminium dome with geometric glass that refracts shifting light across the gallery, alongside sculptures blending organic root imprints and coastal erosion \u2014 it's architecture, nature, and perception-warping material all in one room.",
-        "url": "https://gagosian.com/exhibitions/",
-        "date": "Oct 29 \u2013 Dec 19"
-      },
-      {
         "name": "Yoshitomo Nara",
-        "venue": "David Zwirner, 533 West 19th Street & 537 West 20th Street, Chelsea",
+        "venue": "David Zwirner, 537 West 20th Street, New York",
         "date_start": "2026-11-05",
         "date_end": "2026-12-12",
         "category": "museum",
-        "why": "His first major New York solo show in nearly a decade spans two Chelsea locations with ~100 works \u2014 new paintings, monumental bronze heads scaled up 16x from small clay originals, and early 1980s work, all built around his singular world of defiantly childlike figures that carry enormous emotional weight.",
-        "url": "https://www.davidzwirner.com/artists/yoshitomo-nara",
+        "why": "His first major New York solo show in nearly a decade, spanning new paintings, drawings, sculptures, and early works from the 1980s \u2014 Nara's flat, confrontational children carry a whole mythology of outsider interiority that hits differently at scale; closing Dec 12, so this week is last call.",
+        "url": "https://www.davidzwirner.com/exhibitions/2026/yoshitomo-nara",
         "date": "Nov 5 \u2013 Dec 12"
       },
       {
-        "name": "Na Mira: NO SMOKING",
-        "venue": "MoMA, Floor 4 (Marie-Jos\u00e9e and Henry Kravis Studio), 11 West 53rd Street, Manhattan",
-        "date_start": "2026-11-14",
-        "date_end": "2027-02-15",
-        "category": "museum",
-        "why": "A newly commissioned site-responsive installation using infrared video, radio frequencies, and holography \u2014 filmed at an Army base and missile range \u2014 that treats military imaging technology as a corrupted medium for perception and soft power; the rare show where the medium IS the argument.",
-        "url": "https://www.moma.org/calendar/exhibitions/5869",
-        "date": "Nov 14 \u2013 Feb 15"
-      },
-      {
-        "name": "Amos Eno Gallery: Material / Immaterial",
-        "venue": "Amos Eno Gallery, Brooklyn",
+        "name": "Elger Esser: Where the Sea Thinks of Land",
+        "venue": "Bruce Silverstein Gallery, 535 West 24th Street, New York",
         "date_start": "2026-12-03",
-        "date_end": "2026-12-20",
+        "date_end": "2027-02-13",
         "category": "museum",
-        "why": "A smaller, niche group show opening December 3rd that stages the tension between physical and digital materiality \u2014 exactly the fault line Willem works in \u2014 at one of Brooklyn's more adventurous independent galleries.",
-        "url": "https://www.amosenoartgallery.com/",
-        "date": "Dec 3\u201320"
+        "why": "Esser photographs coastlines and waterways with large-format film at the edge of legibility \u2014 horizon as system, light as slow accumulation \u2014 a good antidote to the digital-fast everything else in the room this month.",
+        "url": "https://www.brucesilverstein.com",
+        "date": "Dec 3 \u2013 Feb 13"
       },
       {
-        "name": "Phil Kline's Unsilent Night",
-        "venue": "Washington Square Park (procession through Greenwich Village), Manhattan",
-        "date_start": "2026-12-13",
-        "date_end": "2026-12-13",
-        "category": "concert",
-        "why": "Participants carry boomboxes or phones playing interlocking audio files that form a single piece of music only when the crowd assembles \u2014 a distributed, participatory sound-system that's been a NYC underground ritual since 1992; it's a live, public, emergent instrument.",
-        "url": "https://philkline.com/unsilent-night/",
-        "date": "Sun, Dec 13"
+        "name": "\u00c9liane Radigue: States of Listening",
+        "venue": "Dia Chelsea, 537 West 22nd Street, New York",
+        "date_start": "2026-12-04",
+        "date_end": "2027-02-13",
+        "category": "museum",
+        "why": "A posthumous restaging of Radigue's late-1960s feedback-and-tape-loop installations \u2014 sonic labyrinths where each listener follows a different thread through pulsating low-frequency tones \u2014 opening four days after her death made the whole run a living memorial; free, continuous, and structurally unlike anything else on right now.",
+        "url": "https://www.diaart.org/exhibition/exhibitions-projects/liane-radigue-states-of-listening-exhibition",
+        "date": "Dec 4 \u2013 Feb 13"
+      },
+      {
+        "name": "What Happened to Video Art? A Symposium on Artists' Moving Images",
+        "venue": "e-flux Screening Room, 172 Classon Avenue, Brooklyn",
+        "date_start": "2026-12-05",
+        "date_end": "2026-12-05",
+        "category": "museum",
+        "why": "A one-day symposium asking what became of a whole medium once institutions absorbed it \u2014 the kind of room where people are still genuinely fighting about categories, which is the only kind of art conversation worth being in.",
+        "url": "https://www.e-flux.com/screening-room",
+        "date": "Sat, Dec 5"
+      },
+      {
+        "name": "Virgil Abloh: The Codes",
+        "venue": "The Shed, 545 West 30th Street, New York",
+        "date_start": "2026-12-10",
+        "date_end": "2026-12-10",
+        "category": "museum",
+        "why": "Nearly 1,000 objects from Abloh's archive across 28,000 sq ft \u2014 fashion, art, architecture, music \u2014 the rare survey where the subject is explicitly about how systems of signification get hacked and remixed across disciplines, with his Paris office reconstructed inside.",
+        "url": "https://theshed.org",
+        "date": "Thu, Dec 10"
       }
     ]
   },

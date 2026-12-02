@@ -1,28 +1,29 @@
 {
-  "feeds": 60,
-  "mined": 48,
-  "videos": 8,
+  "feeds": 77,
+  "mined": 57,
+  "videos": 9,
   "video_titles": [
+    "Why do astronauts on the International Space Station float?",
     "Can a roll of tape really make X-rays?",
     "Scientists Said This Wave Was Impossible",
-    "Does adding helium reduce a balloon\u2019s mass?",
     "We Can See Forces Now",
     "The Assassin's Water Bottle is Really Cool",
     "The Worst Possible Swing Technique",
+    "Easily understand two-photon microscopy with this unique \"mesoscope\"",
     "Take another look: Magritte",
     "Bambu Lab P3C Review: Half the Price, Almost as Good!"
   ],
   "supplemental": false,
-  "final_items": 8,
+  "final_items": 9,
   "final_sources": [
-    "Ars Technica",
-    "Ars Technica / darioamodei.com",
-    "CIRG / Anthropic",
-    "Colossal",
-    "New Atlas / University of Cincinnati",
-    "SBS Korea",
-    "Steve Mould / YouTube"
+    "Google DeepMind",
+    "Just Security",
+    "MIT Technology Review",
+    "Quanta Magazine",
+    "Wikipedia Current Events / AP",
+    "YouTube \u2014 Applied Science",
+    "microcontroland.org"
   ],
   "had_video": true,
-  "run_at": "2026-12-01T00:19:02.672616+00:00"
+  "run_at": "2026-12-02T09:20:58.749390+00:00"
 }
