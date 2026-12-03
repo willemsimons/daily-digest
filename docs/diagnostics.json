@@ -1,6 +1,6 @@
 {
-  "feeds": 77,
-  "mined": 57,
+  "feeds": 72,
+  "mined": 51,
   "videos": 9,
   "video_titles": [
     "Why do astronauts on the International Space Station float?",
@@ -14,16 +14,16 @@
     "Bambu Lab P3C Review: Half the Price, Almost as Good!"
   ],
   "supplemental": false,
-  "final_items": 9,
+  "final_items": 8,
   "final_sources": [
-    "Google DeepMind",
+    "Ars Technica",
+    "Colossal",
+    "Great Art Explained",
     "Just Security",
-    "MIT Technology Review",
-    "Quanta Magazine",
-    "Wikipedia Current Events / AP",
-    "YouTube \u2014 Applied Science",
-    "microcontroland.org"
+    "Robin Sloan",
+    "WireGuard mailing list",
+    "filippo.io"
   ],
   "had_video": true,
-  "run_at": "2026-12-02T09:20:58.749390+00:00"
+  "run_at": "2026-12-03T13:44:29.798583+00:00"
 }
