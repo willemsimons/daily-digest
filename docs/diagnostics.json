@@ -1,11 +1,11 @@
 {
-  "feeds": 72,
-  "mined": 51,
+  "feeds": 73,
+  "mined": 52,
   "videos": 9,
   "video_titles": [
+    "This Rock is Made of Asbestos\u2026",
     "Why do astronauts on the International Space Station float?",
     "Can a roll of tape really make X-rays?",
-    "Scientists Said This Wave Was Impossible",
     "We Can See Forces Now",
     "The Assassin's Water Bottle is Really Cool",
     "The Worst Possible Swing Technique",
@@ -14,16 +14,16 @@
     "Bambu Lab P3C Review: Half the Price, Almost as Good!"
   ],
   "supplemental": false,
-  "final_items": 8,
+  "final_items": 7,
   "final_sources": [
+    "Aeon",
+    "Andrew Wang (independent research)",
     "Ars Technica",
-    "Colossal",
-    "Great Art Explained",
-    "Just Security",
-    "Robin Sloan",
-    "WireGuard mailing list",
-    "filippo.io"
+    "Cloud Security Alliance Labs",
+    "Geopolitical Futures",
+    "ScienceAlert / Alzheimer's Research & Therapy",
+    "harmonique.one"
   ],
-  "had_video": true,
-  "run_at": "2026-12-03T13:44:29.798583+00:00"
+  "had_video": false,
+  "run_at": "2026-12-04T19:53:47.363167+00:00"
 }
