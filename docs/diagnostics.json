@@ -1,14 +1,13 @@
 {
-  "feeds": 73,
-  "mined": 52,
-  "videos": 9,
+  "feeds": 63,
+  "mined": 46,
+  "videos": 8,
   "video_titles": [
     "This Rock is Made of Asbestos\u2026",
     "Why do astronauts on the International Space Station float?",
     "Can a roll of tape really make X-rays?",
     "We Can See Forces Now",
     "The Assassin's Water Bottle is Really Cool",
-    "The Worst Possible Swing Technique",
     "Easily understand two-photon microscopy with this unique \"mesoscope\"",
     "Take another look: Magritte",
     "Bambu Lab P3C Review: Half the Price, Almost as Good!"
@@ -16,14 +15,13 @@
   "supplemental": false,
   "final_items": 7,
   "final_sources": [
-    "Aeon",
-    "Andrew Wang (independent research)",
+    "Anthropic / OpenAI",
     "Ars Technica",
-    "Cloud Security Alliance Labs",
-    "Geopolitical Futures",
-    "ScienceAlert / Alzheimer's Research & Therapy",
-    "harmonique.one"
+    "Hackaday",
+    "MIT Technology Review",
+    "OpenSSH / GitHub",
+    "Reuters wire / Daily Headlines Dec 5"
   ],
   "had_video": false,
-  "run_at": "2026-12-04T19:53:47.363167+00:00"
+  "run_at": "2026-12-05T19:30:16.836553+00:00"
 }

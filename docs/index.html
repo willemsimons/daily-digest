@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>The Daily — Friday, December 4, 2026</title>
+<title>The Daily — Saturday, December 5, 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -50,139 +50,136 @@
     <h1>The Daily</h1>
     <div class="date">
       <a id="prevDay" class="navlink" aria-label="Previous day">&#8249;</a>
-      <span>Friday, December 4, 2026</span>
+      <span>Saturday, December 5, 2026</span>
       <a id="nextDay" class="navlink" aria-label="Next day">&#8250;</a>
     </div>
-    <div class="intro">AI broke cryptography&#x27;s alibi, robots are replacing soldiers, and one island fixed diabetes.</div>
+    <div class="intro">The cryptography underneath everything started cracking — here&#x27;s what actually moved.</div>
   </header>
   <section>
+        <h2>The crypto floor drops</h2>
+        
+    <article>
+      <a class="t" href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic and OpenAI Found Weaknesses in Internet Cryptography — Together</a>
+      <div class="src">Anthropic / OpenAI</div>
+      
+      <p class="b">While testing unreleased models, researchers at both labs independently found weaknesses in the underlying mathematics of cryptography currently protecting the internet — not edge cases, but structural flaws that have always existed. The vulnerabilities aren&#x27;t an immediate public threat, but the &#x27;harvest now, decrypt later&#x27; window makes this geopolitically urgent: both labs are accelerating migration of their own systems to post-quantum standards, pulling timelines from several years out to the first half of 2027.</p>
+      <div class="fb">
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22Anthropic+and+OpenAI+Found+Weaknesses+in+Internet+Cryptography+%E2%80%94+Together%22+%23cryptography+%23ai+%23security">&#9650; more</a> &nbsp;&middot;&nbsp;
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22Anthropic+and+OpenAI+Found+Weaknesses+in+Internet+Cryptography+%E2%80%94+Together%22+%23cryptography+%23ai+%23security">&#9660; less</a>
+      </div>
+    </article>
+    <article>
+      <a class="t" href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/" target="_blank" rel="noopener">Chrome Drops P-256 Certificates in March 2027 — 27.5% of TLS in Play</a>
+      <div class="src">Ars Technica</div>
+      
+      <p class="b">Google will stop trusting ECDSA P-256 CA keys in Chrome starting March 15, 2027 — the same elliptic curve math implicated in the Anthropic/OpenAI findings — and an estimated 27.5% of new TLS certificates issued last month were signed with exactly that standard. Google is pointing everyone toward CNSA 1.0 compliance and hybrid ML-KEM key agreement, and is separately advancing Merkle Tree Certificates as the longer-term trust architecture.</p>
+      <div class="fb">
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22Chrome+Drops+P-256+Certificates+in+March+2027+%E2%80%94+27.5%25+of+TLS+in+Play%22+%23cryptography+%23web+%23security">&#9650; more</a> &nbsp;&middot;&nbsp;
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22Chrome+Drops+P-256+Certificates+in+March+2027+%E2%80%94+27.5%25+of+TLS+in+Play%22+%23cryptography+%23web+%23security">&#9660; less</a>
+      </div>
+    </article>
+    <article>
+      <a class="t" href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8" target="_blank" rel="noopener">OpenSSH Switches Default Key Type — the Actual Commit</a>
+      <div class="src">OpenSSH / GitHub</div>
+      
+      <p class="b">While the press was writing about the Anthropic/OpenAI statement, OpenSSH quietly committed a default key type change to ECDSA NISTP384 — a primary source that shows the cascade hitting real infrastructure in real time, not in a roadmap.</p>
+      <div class="fb">
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22OpenSSH+Switches+Default+Key+Type+%E2%80%94+the+Actual+Commit%22+%23cryptography+%23infrastructure+%23open+source">&#9650; more</a> &nbsp;&middot;&nbsp;
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22OpenSSH+Switches+Default+Key+Type+%E2%80%94+the+Actual+Commit%22+%23cryptography+%23infrastructure+%23open+source">&#9660; less</a>
+      </div>
+    </article>
+        </section><section>
         <h2>World</h2>
         
     <article>
-      <a class="t" href="https://geopoliticalfutures.com/russias-wartime-budget-is-rewriting-the-social-contract/" target="_blank" rel="noopener">Russia&#x27;s Wartime Budget Is Rewriting the Social Contract</a>
-      <div class="src">Geopolitical Futures</div>
+      <a class="t" href="https://minitruearchivereal.substack.com/p/daily-headlines-december-5-2026" target="_blank" rel="noopener">A US F-16 Down Near the Strait of Hormuz, Pilot Rescued by Drone Boat</a>
+      <div class="src">Reuters wire / Daily Headlines Dec 5</div>
       
-      <p class="b">Putin just signed a 2027–29 budget putting 35% of federal spending — roughly $205B in 2027 alone — into defense, rising to 44% when security and law enforcement are included. The deeper structural story: Moscow is quietly offloading the cost onto businesses and ordinary Russians while dismantling the postwar social contract that bought regime loyalty. When a state reorganizes its entire fiscal architecture around permanent war, it&#x27;s no longer a posture — it&#x27;s an identity.</p>
+      <p class="b">A US F-16 went down near the Strait of Hormuz this week, with the pilot recovered by an autonomous drone boat — the kind of detail that signals where unmanned maritime rescue capability actually stands. This lands as Trump publicly declares the US is no longer seeking a deal with Iran, and tanker mine strikes in the strait continue to escalate.</p>
       <div class="fb">
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22Russia%27s+Wartime+Budget+Is+Rewriting+the+Social+Contract%22+%23geopolitics+%23russia+%23war+economy">&#9650; more</a> &nbsp;&middot;&nbsp;
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22Russia%27s+Wartime+Budget+Is+Rewriting+the+Social+Contract%22+%23geopolitics+%23russia+%23war+economy">&#9660; less</a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22A+US+F-16+Down+Near+the+Strait+of+Hormuz%2C+Pilot+Rescued+by+Drone+Boat%22+%23geopolitics+%23iran+%23military">&#9650; more</a> &nbsp;&middot;&nbsp;
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22A+US+F-16+Down+Near+the+Strait+of+Hormuz%2C+Pilot+Rescued+by+Drone+Boat%22+%23geopolitics+%23iran+%23military">&#9660; less</a>
       </div>
     </article>
     <article>
-      <a class="t" href="https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/" target="_blank" rel="noopener">Ukraine&#x27;s Robot Missions and Russian War Casualties Both Reach Record Highs</a>
-      <div class="src">Ars Technica</div>
+      <a class="t" href="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/" target="_blank" rel="noopener">AI Is Becoming the Operating System of Drug Discovery — With All the Capture That Implies</a>
+      <div class="src">MIT Technology Review</div>
       
-      <p class="b">Ukraine&#x27;s unmanned ground vehicle missions quadrupled in 2026 — from 7,500 in January to over 31,000 in October — as the country systematically substitutes autonomous systems for soldiers in frontline resupply, casualty evacuation, and kamikaze runs. Ukraine has contracted over 22,000 ground robots by July alone, aiming for 50,000 by year&#x27;s end, and has now fielded a new class of amphibious robots too. What&#x27;s happening in Ukraine is the first real-world stress test of whether autonomous logistics and warfare can offset a raw manpower deficit at scale — and so far the data says yes.</p>
+      <p class="b">MIT Tech Review&#x27;s framing isn&#x27;t hype — it&#x27;s structural capture: Anthropic is hiring biologists, buying biotech companies, and making claims about curing Alzheimer&#x27;s in under a decade, while Google&#x27;s Isomorphic Labs raised $5 billion in November and still hasn&#x27;t initiated a single human trial. The piece lands the real tension cleanly: the seven-year minimum human testing window means the &#x27;less than a decade&#x27; timeline is mathematically impossible, and yet the industry reorganization around AI platforms is happening regardless of whether the drugs arrive.</p>
       <div class="fb">
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22Ukraine%27s+Robot+Missions+and+Russian+War+Casualties+Both+Reach+Record+Highs%22+%23war+%23robotics+%23ukraine">&#9650; more</a> &nbsp;&middot;&nbsp;
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22Ukraine%27s+Robot+Missions+and+Russian+War+Casualties+Both+Reach+Record+Highs%22+%23war+%23robotics+%23ukraine">&#9660; less</a>
-      </div>
-    </article>
-        </section><section>
-        <h2>The cryptography story is stranger than it looks</h2>
-        
-    <article>
-      <a class="t" href="https://an.dywa.ng/ecc.html" target="_blank" rel="noopener">Did AI Rediscover a Cryptographic Attack NSA Had Known Since 2015?</a>
-      <div class="src">Andrew Wang (independent research)</div>
-      
-      <p class="b">The sharpest cold-water take on the NSA advisory: independent researcher Andrew Wang argues the AI &#x27;discovery&#x27; that rattled global cryptography wasn&#x27;t new at all — it may be a rediscovery of an elliptic curve weakness the NSA quietly knew about since 2015, when it dropped 256-bit ECC from its own CNSA 1.0 approved list without explanation. The implication is unnerving: Five Eyes may have held that capability for a decade, using it for targeted decryption of captured traffic, and can no longer keep it secret because LLMs can now reproduce it. That reframes the entire story — not AI breakthrough, but classified capability leak.</p>
-      <div class="fb">
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22Did+AI+Rediscover+a+Cryptographic+Attack+NSA+Had+Known+Since+2015%3F%22+%23cryptography+%23nsa+%23ai">&#9650; more</a> &nbsp;&middot;&nbsp;
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22Did+AI+Rediscover+a+Cryptographic+Attack+NSA+Had+Known+Since+2015%3F%22+%23cryptography+%23nsa+%23ai">&#9660; less</a>
-      </div>
-    </article>
-    <article>
-      <a class="t" href="https://labs.cloudsecurityalliance.org/research/csa-research-note-nsa-immediate-pqc-directive-private-disclo/" target="_blank" rel="noopener">Urgency From Undisclosed Findings: The NSA&#x27;s Immediate-PQC Advisory</a>
-      <div class="src">Cloud Security Alliance Labs</div>
-      
-      <p class="b">The clearest analytical read on what the NSA actually said versus what it conspicuously omitted: the advisory named neither the companies involved nor the specific algorithms affected, and the two official statements contain a head-scratching internal contradiction — &#x27;significant threat&#x27; and &#x27;not an immediate and widespread threat&#x27; in the same breath. Public reporting links the panic to four Anthropic lattice-cryptanalysis papers published November 30, but the independent Cryptography Incident Review Group concluded the attack &#x27;falls far short of compromising current NIST standards.&#x27; Cloudflare&#x27;s CEO Matthew Prince called it something better named &#x27;post-AI&#x27; than &#x27;post-quantum&#x27; — which is the tell that the threat model itself has fundamentally shifted, whatever the specifics.</p>
-      <div class="fb">
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22Urgency+From+Undisclosed+Findings%3A+The+NSA%27s+Immediate-PQC+Advisory%22+%23cryptography+%23ai+%23security">&#9650; more</a> &nbsp;&middot;&nbsp;
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22Urgency+From+Undisclosed+Findings%3A+The+NSA%27s+Immediate-PQC+Advisory%22+%23cryptography+%23ai+%23security">&#9660; less</a>
-      </div>
-    </article>
-    <article>
-      <a class="t" href="https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve" target="_blank" rel="noopener">I Pen Plotted secp256k1 (Bitcoin&#x27;s Elliptic Curve)</a>
-      <div class="src">harmonique.one</div>
-      
-      <p class="b">While the world was arguing about whether AI had broken elliptic curve cryptography, one person went into the drawer, found a half-finished project, and plotted Bitcoin&#x27;s actual curve secp256k1 as physical pen-plotted art — inspired by Nadir Hajouji and Steve Trettel&#x27;s mathematical visualizations, realized with Claude&#x27;s help translating the paper into code. The piece lands differently this week: these abstract formulas run invisibly in every browser session, every Signal message, and they&#x27;ve never been visible until someone made them physical. Math made material, timed perfectly.</p>
-      <div class="fb">
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22I+Pen+Plotted+secp256k1+%28Bitcoin%27s+Elliptic+Curve%29%22+%23art+%23cryptography+%23plotter">&#9650; more</a> &nbsp;&middot;&nbsp;
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22I+Pen+Plotted+secp256k1+%28Bitcoin%27s+Elliptic+Curve%29%22+%23art+%23cryptography+%23plotter">&#9660; less</a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22AI+Is+Becoming+the+Operating+System+of+Drug+Discovery+%E2%80%94+With+All+the+Capture+That+Implies%22+%23biotech+%23ai+%23pharma">&#9650; more</a> &nbsp;&middot;&nbsp;
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22AI+Is+Becoming+the+Operating+System+of+Drug+Discovery+%E2%80%94+With+All+the+Capture+That+Implies%22+%23biotech+%23ai+%23pharma">&#9660; less</a>
       </div>
     </article>
         </section><section>
-        <h2>Bodies and systems</h2>
+        <h2>Making things</h2>
         
     <article>
-      <a class="t" href="https://sciencealert.com/type-2-diabetes-linked-to-53-higher-alzheimers-risk-major-review-finds" target="_blank" rel="noopener">Type 2 Diabetes Linked to 53% Higher Alzheimer&#x27;s Risk, Major Review Finds</a>
-      <div class="src">ScienceAlert / Alzheimer&#x27;s Research &amp; Therapy</div>
+      <a class="t" href="https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/" target="_blank" rel="noopener">EpiPad: Millimeter-Wave Radar Turns Your Forearm Into a Trackpad</a>
+      <div class="src">Hackaday</div>
       
-      <p class="b">Pooling 26 studies, researchers at Curtin University now put the elevated Alzheimer&#x27;s risk for people with T2D at 53% — and separately estimated an absolute yearly incidence of 0.47% (roughly 4.7 new Alzheimer&#x27;s cases per 1,000 T2D patients annually). The underreported detail: the brain produces its own insulin, and most diabetes researchers don&#x27;t know it, which reframes T2D as a whole-body insulin dysregulation problem rather than a metabolic-only condition. Two of the most common diseases in the world may be two expressions of the same underlying dysfunction.</p>
+      <p class="b">Using a single Infineon BGT60TR13C mmWave radar board worn at the wrist, EpiPad tracks multi-finger gestures on the forearm accurately enough to function as a standard trackpad — including taps, presses, and multi-finger input — with no skin contact required. It&#x27;s still a research prototype and needs the forearm unobstructed, but the sensor itself is small enough to live inside a smartwatch, which is the obvious next form factor.</p>
       <div class="fb">
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22Type+2+Diabetes+Linked+to+53%25+Higher+Alzheimer%27s+Risk%2C+Major+Review+Finds%22+%23neuroscience+%23diabetes+%23alzheimer%27s">&#9650; more</a> &nbsp;&middot;&nbsp;
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22Type+2+Diabetes+Linked+to+53%25+Higher+Alzheimer%27s+Risk%2C+Major+Review+Finds%22+%23neuroscience+%23diabetes+%23alzheimer%27s">&#9660; less</a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22EpiPad%3A+Millimeter-Wave+Radar+Turns+Your+Forearm+Into+a+Trackpad%22+%23hardware+%23interaction+%23embodied+ui">&#9650; more</a> &nbsp;&middot;&nbsp;
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22EpiPad%3A+Millimeter-Wave+Radar+Turns+Your+Forearm+Into+a+Trackpad%22+%23hardware+%23interaction+%23embodied+ui">&#9660; less</a>
       </div>
     </article>
-        </section><section>
-        <h2>Off the map</h2>
-        
     <article>
-      <a class="t" href="https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind" target="_blank" rel="noopener">When I Vanished: What Altered States Reveal About the Shape of the Mind</a>
-      <div class="src">Aeon</div>
+      <a class="t" href="https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/" target="_blank" rel="noopener">Kneadix: One Machine That Weaves, Knits, and Braids</a>
+      <div class="src">Hackaday</div>
       
-      <p class="b">At 18, the writer&#x27;s first grand mal seizure dissolved her sense of self — narrative, name, past, future — while something remained, still aware, perfectly still, &#x27;like a packed theatre collectively hushing when the curtains open.&#x27; Years later, philosophy gave her a framework for what that pre-seizure aura revealed: that the narrative self and awareness are separable, and that the &#x27;I&#x27; is a construction running on top of something else entirely. It&#x27;s a first-person phenomenology essay that holds up — the kind that makes you sit differently in your own skull after reading it.</p>
+      <p class="b">Kneadix uses a bed of horn gears — borrowed from braiding machine architecture — that can be realigned to perform weaving, knitting, or braiding in a single motorized platform, letting you specify different fabric structures in different zones of the same piece. It&#x27;s an academic project fresh off a conference presentation, not yet open-sourced, and without the equivalent of a slicer — but the combinatorial logic of encoding three distinct textile traditions into one gear-state machine is the kind of tool-invention idea that tends to unlock whole new material possibilities.</p>
       <div class="fb">
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22When+I+Vanished%3A+What+Altered+States+Reveal+About+the+Shape+of+the+Mind%22+%23consciousness+%23phenomenology+%23essay">&#9650; more</a> &nbsp;&middot;&nbsp;
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22When+I+Vanished%3A+What+Altered+States+Reveal+About+the+Shape+of+the+Mind%22+%23consciousness+%23phenomenology+%23essay">&#9660; less</a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8D&amp;body=More+like+this%3A+%22Kneadix%3A+One+Machine+That+Weaves%2C+Knits%2C+and+Braids%22+%23fabrication+%23textiles+%23open+hardware">&#9650; more</a> &nbsp;&middot;&nbsp;
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=willemnsimons%40gmail.com&amp;su=%5Btaste%5D+%F0%9F%91%8E&amp;body=Less+like+this%3A+%22Kneadix%3A+One+Machine+That+Weaves%2C+Knits%2C+and+Braids%22+%23fabrication+%23textiles+%23open+hardware">&#9660; less</a>
       </div>
     </article>
         </section>
-  <section class="facts"><h2>Facts of the day</h2><ul><li>The NSA&#x27;s own CNSA 1.0 approved algorithm list — released in 2015 — quietly excluded 256-bit elliptic curves like Curve25519 (default in Chrome, Firefox, Signal, and WireGuard) without public explanation, which is now read as a possible tell that NSA knew of an ECC weakness a decade ago. <a href="https://an.dywa.ng/ecc.html" target="_blank" rel="noopener">→</a></li><li>Ukraine&#x27;s unmanned ground vehicle missions surged from 7,500 in January 2026 to over 31,000 in October — a 4x increase in a single year — with the country contracting more than 22,000 ground robots by July alone. <a href="https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/" target="_blank" rel="noopener">→</a></li><li>Russia&#x27;s 2027 federal budget allocates approximately 35% to defense (~$205B) and 44% when security and law enforcement are included — the highest share in the post-Soviet era. <a href="https://geopoliticalfutures.com/russias-wartime-budget-is-rewriting-the-social-contract/" target="_blank" rel="noopener">→</a></li><li>73% of browser-generated connections to Cloudflare are already post-quantum encrypted today, as of Cloudflare&#x27;s December 2026 announcement committing to full PQC migration by end of 2027. <a href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener">→</a></li></ul></section>
+  <section class="facts"><h2>Facts of the day</h2><ul><li>27.5% of all new TLS certificates issued in November 2026 were signed by Certificate Authorities using ECDSA P-256 — the exact key standard Chrome is dropping trust for in March 2027. <a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/" target="_blank" rel="noopener">→</a></li><li>Both Anthropic and OpenAI independently discovered the same cryptographic weaknesses while testing unreleased AI models — not through dedicated security research, but as a side effect of capability evaluation. <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">→</a></li><li>Google&#x27;s AI drug spinout Isomorphic Labs raised $5 billion in November 2026 and has not yet initiated a single human clinical trial in its five-year existence. <a href="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/" target="_blank" rel="noopener">→</a></li><li>A US Navy pilot downed near the Strait of Hormuz this week was recovered not by a crewed vessel but by an autonomous drone boat — a first for a combat-adjacent rescue in the theater. <a href="https://minitruearchivereal.substack.com/p/daily-headlines-december-5-2026" target="_blank" rel="noopener">→</a></li><li>EpiPad&#x27;s millimeter-wave radar can track multiple fingers on a bare forearm and distinguish taps from presses using a single sensor small enough to fit inside a standard smartwatch. <a href="https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/" target="_blank" rel="noopener">→</a></li></ul></section>
   <section><h2>For you</h2>
     <article>
       <div class="src">FILM</div>
-      <a class="t" href="https://letterboxd.com/film/sans-soleil/" target="_blank" rel="noopener">Sans Soleil</a>
-      <div class="src" style="margin-top:2px;text-transform:none;letter-spacing:0;">Chris Marker</div>
-      <p class="b" style="margin-top:8px;">A film-essay that moves like a mind — Tokyo rituals, Guinea-Bissau revolutions, and the memory of a Icelandic volcano, all threaded by a narrator processing what images can and cannot hold. The systems Marker excavates are invisible: how memory hardens into myth, how cultures encode time, how the camera becomes a feedback loop for consciousness. The physical/digital boundary collapses 40 years before it became a trope.</p>
+      <a class="t" href="https://letterboxd.com/film/jeanne-dielman-23-quai-du-commerce-1080-bruxelles/" target="_blank" rel="noopener">Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles</a>
+      <div class="src" style="margin-top:2px;text-transform:none;letter-spacing:0;">Chantal Akerman</div>
+      <p class="b" style="margin-top:8px;">A three-and-a-half-hour real-time portrait of a woman whose domestic rituals are the entire system — the feedback loop, the invisible labor, the breakdown encoded in routine long before you see it crack. The most rigorous film ever made about how a life becomes a structure, and what happens when one small variable slips.</p>
     </article>
     <article>
       <div class="src">ART</div>
-      <a class="t" href="https://www.norrcohan.com/exhibitions/tuan-andrew-nguyen4" target="_blank" rel="noopener">Sacred Forest / Rừng Thiêng</a>
-      <div class="src" style="margin-top:2px;text-transform:none;letter-spacing:0;">Tuan Andrew Nguyen</div>
-      <p class="b" style="margin-top:8px;">Vietnam War artillery shells, demined, polished, and tuned to resonant frequencies — hung from the ceiling as a kinetic forest that rings like bells. The forest becomes a site of animism, deep time, and postcolonial haunting, with a new film at its center about an eight-year-old girl guided by a spirit animal through a landscape her parents defuse for a living. The physical material and the mythological system are inseparable.</p>
+      <a class="t" href="https://www.galerielelong.com/artists/mildred-thompson" target="_blank" rel="noopener">Music of the Spheres (series)</a>
+      <div class="src" style="margin-top:2px;text-transform:none;letter-spacing:0;">Mildred Thompson</div>
+      <p class="b" style="margin-top:8px;">Thompson spent decades mapping the cosmos as abstract mark — dense, pulsing canvases that feel less like paintings and more like notations for a physics you haven&#x27;t learned yet. The Galerie Lelong show &#x27;Cosmos Calling&#x27; (through Dec 19) is a rare chance to see her Heliocentric series in person; she&#x27;s one of the great underseen systems thinkers in American abstraction.</p>
     </article>
     <article>
       <div class="src">MUSIC</div>
-      <a class="t" href="https://www.youtube.com/results?search_query=Eliane+Radigue+Trilogie+de+la+Mort" target="_blank" rel="noopener">Trilogie de la Mort</a>
-      <div class="src" style="margin-top:2px;text-transform:none;letter-spacing:0;">Éliane Radigue</div>
-      <p class="b" style="margin-top:8px;">Three slow movements, each nearly an hour, built on the ARP 2500 synthesizer — Radigue called them &#x27;sonic labyrinths&#x27; where every listener follows a different thread. The structure is Buddhist metaphysics made into vibration: dying, bardo, and rebirth as pure tone. Radigue died in 2026 at 94; this is what an obsessive who went unreasonably deep on one narrow thing sounds like from the inside.</p>
+      <a class="t" href="https://www.youtube.com/watch?v=Xw5AiRVqfqk" target="_blank" rel="noopener">Selected Ambient Works Volume II</a>
+      <div class="src" style="margin-top:2px;text-transform:none;letter-spacing:0;">Aphex Twin</div>
+      <p class="b" style="margin-top:8px;">If you haven&#x27;t sat with this one in a while, it rewards return: not ambient as background but ambient as architecture — generative textures that feel procedurally produced but were made by hand, the edge where machine logic and deep intuition become indistinguishable. Sounds like what WebGL looks like when you&#x27;re half-asleep.</p>
     </article></section>
   <section><h2>Happening in New York</h2>
     <article>
-      <a class="t" href="https://www.diaart.org/exhibition/exhibitions-projects/liane-radigue-states-of-listening-exhibition" target="_blank" rel="noopener">Éliane Radigue: States of Listening (opening + Propositions Sonores concert)</a>
-      <div class="src">Dia Chelsea, 537 West 22nd Street, New York &middot; Dec 4–5</div>
-      <p class="b" style="margin-top:8px;">Two newly restored 1970s tape-and-feedback sonic installations play continuously in the gallery for free, with the first concert — Propositions Sonores — on Dec 5 at 3:30pm, performing Vice-Versa etc. and Σ=a=b=a+b live; Radigue died earlier this year and the show doubles as a memorial.</p>
+      <a class="t" href="https://www.diaart.org/program/exhibitions-projects/eliane-radigue-states-of-listening" target="_blank" rel="noopener">Éliane Radigue: States of Listening</a>
+      <div class="src">Dia Chelsea, 537 West 22nd Street &middot; Dec 4–19</div>
+      <p class="b" style="margin-top:8px;">Co-organized with Blank Forms, this restages Radigue&#x27;s pulsating 1970s feedback and synthesizer installations — sonic systems that evolve in real time like living organisms; free admission, and the kind of experience that changes what silence sounds like afterward.</p>
     </article>
     <article>
-      <a class="t" href="https://www.norrcohan.com/exhibitions/tuan-andrew-nguyen4" target="_blank" rel="noopener">Tuan Andrew Nguyen: Sacred Forest / Rừng Thiêng</a>
-      <div class="src">Norr Cohan, 48 &amp; 52 Walker Street, TriBeCa &middot; Dec 4–19</div>
-      <p class="b" style="margin-top:8px;">Kinetic sculptures of tuned, demined artillery shells from Quảng Trị hang as a resonant forest alongside Nguyen&#x27;s new 4K film — a rare show where the material, the mythology, and the political history form one inseparable object.</p>
+      <a class="t" href="https://www.galerielelong.com/exhibitions" target="_blank" rel="noopener">Mildred Thompson: Cosmos Calling</a>
+      <div class="src">Galerie Lelong, 528 West 26th Street &middot; Dec 5–19</div>
+      <p class="b" style="margin-top:8px;">A focused look at Thompson&#x27;s cosmological abstract paintings — the Music of the Spheres canvases and Heliocentric Series — from an artist who built an entire private cosmology across decades of near-obscurity; this is the kind of deep-narrow obsession that tends to outlast everything noisier around it.</p>
+    </article>
+    <article>
+      <a class="t" href="https://norrcohan.com" target="_blank" rel="noopener">Tuan Andrew Nguyen: Sacred Forest / Rừng Thiêng</a>
+      <div class="src">Norr Cohan, 48 &amp; 52 Walker Street &middot; Dec 5–19</div>
+      <p class="b" style="margin-top:8px;">Nguyen works at the collision of myth, colonial history, and material culture — the kind of practice that uses mythology as infrastructure and storytelling as political form; two adjacent Walker Street spaces gives it room to breathe.</p>
     </article>
     <article>
       <a class="t" href="https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/" target="_blank" rel="noopener">Marina Abramović: Balkan Erotic Epic</a>
-      <div class="src">Park Avenue Armory, 643 Park Avenue, New York &middot; Dec 8–20</div>
-      <p class="b" style="margin-top:8px;">North American premiere of Abramović&#x27;s largest-scale work: a four-hour durational performance across 13 ritual scenes with nearly 50 dancers, musicians, and singers enacting Balkan mythology as a reclamation of the body — daytime installation hours also open from Dec 9.</p>
+      <div class="src">Park Avenue Armory, 643 Park Avenue &middot; Dec 8–20</div>
+      <p class="b" style="margin-top:8px;">North American premiere of Abramović&#x27;s largest-scale work to date — a four-hour durational performance across 13 ritual scenes with nearly 80 performers, drawing on Balkan mythology to reclaim the body as a site of power and transformation; also open as a daytime installation (Dec 9–19) with set, sculpture, and film.</p>
     </article>
     <article>
-      <a class="t" href="https://www.theshed.org/program" target="_blank" rel="noopener">Virgil Abloh: The Codes</a>
-      <div class="src">The Shed, 545 West 30th Street, Hudson Yards &middot; Dec 10–18</div>
-      <p class="b" style="margin-top:8px;">Nearly 1,000 archive objects across 28,000 sq ft, including a recreation of Abloh&#x27;s Paris office at Pont Neuf and an interactive media lab of raw design files — the thesis is process-as-open-source, which makes this less a retrospective and more an argument about how creative systems propagate.</p>
-    </article>
-    <article>
-      <a class="t" href="https://www.armoryonpark.org/season-events/2026-season/making-space-at-the-armory/artist-talk-marina-abramovic/" target="_blank" rel="noopener">Marina Abramović Artist Talk with Aleksandar Hemon</a>
-      <div class="src">Park Avenue Armory, Veterans Room, 643 Park Avenue &middot; Thu, Dec 10</div>
-      <p class="b" style="margin-top:8px;">Abramović in conversation with MacArthur Fellow and Bosnian-American novelist Aleksandar Hemon on Tito-era Yugoslavia and how the political and religious reality of that world became the mythological substrate of the work — the kind of talk where the context is as interesting as the art.</p>
+      <a class="t" href="https://www.theshed.org/program/327-virgil-abloh-the-codes" target="_blank" rel="noopener">Virgil Abloh: The Codes</a>
+      <div class="src">The Shed, 545 West 30th Street &middot; Dec 10–19</div>
+      <p class="b" style="margin-top:8px;">Nearly 1,000 archive objects across 28,000 sq ft, including a recreation of Abloh&#x27;s Paris studio and an interactive media lab opening his raw design files to visitors — less a posthumous monument than a live argument that process should be shared, which is the whole point.</p>
     </article></section>
   
   
@@ -190,7 +187,7 @@
   “drop crypto”, “shorter” — and tomorrow adjusts. <a href="index.html">Latest</a></footer>
   <script>
   (function() {
-    var current = "2026-12-04";
+    var current = "2026-12-05";
     fetch('manifest.json').then(function(r) { return r.json(); }).then(function(dates) {
       var i = dates.indexOf(current);
       if (i < 0) return;

@@ -1,53 +1,15 @@
 {
   "digest": {
-    "intro": "AI broke cryptography's alibi, robots are replacing soldiers, and one island fixed diabetes.",
+    "intro": "The cryptography underneath everything started cracking \u2014 here's what actually moved.",
     "sections": [
       {
-        "heading": "World",
+        "heading": "The crypto floor drops",
         "items": [
           {
-            "title": "Russia's Wartime Budget Is Rewriting the Social Contract",
-            "source": "Geopolitical Futures",
-            "url": "https://geopoliticalfutures.com/russias-wartime-budget-is-rewriting-the-social-contract/",
-            "blurb": "Putin just signed a 2027\u201329 budget putting 35% of federal spending \u2014 roughly $205B in 2027 alone \u2014 into defense, rising to 44% when security and law enforcement are included. The deeper structural story: Moscow is quietly offloading the cost onto businesses and ordinary Russians while dismantling the postwar social contract that bought regime loyalty. When a state reorganizes its entire fiscal architecture around permanent war, it's no longer a posture \u2014 it's an identity.",
-            "tags": [
-              "geopolitics",
-              "russia",
-              "war economy"
-            ]
-          },
-          {
-            "title": "Ukraine's Robot Missions and Russian War Casualties Both Reach Record Highs",
-            "source": "Ars Technica",
-            "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
-            "blurb": "Ukraine's unmanned ground vehicle missions quadrupled in 2026 \u2014 from 7,500 in January to over 31,000 in October \u2014 as the country systematically substitutes autonomous systems for soldiers in frontline resupply, casualty evacuation, and kamikaze runs. Ukraine has contracted over 22,000 ground robots by July alone, aiming for 50,000 by year's end, and has now fielded a new class of amphibious robots too. What's happening in Ukraine is the first real-world stress test of whether autonomous logistics and warfare can offset a raw manpower deficit at scale \u2014 and so far the data says yes.",
-            "tags": [
-              "war",
-              "robotics",
-              "ukraine"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "The cryptography story is stranger than it looks",
-        "items": [
-          {
-            "title": "Did AI Rediscover a Cryptographic Attack NSA Had Known Since 2015?",
-            "source": "Andrew Wang (independent research)",
-            "url": "https://an.dywa.ng/ecc.html",
-            "blurb": "The sharpest cold-water take on the NSA advisory: independent researcher Andrew Wang argues the AI 'discovery' that rattled global cryptography wasn't new at all \u2014 it may be a rediscovery of an elliptic curve weakness the NSA quietly knew about since 2015, when it dropped 256-bit ECC from its own CNSA 1.0 approved list without explanation. The implication is unnerving: Five Eyes may have held that capability for a decade, using it for targeted decryption of captured traffic, and can no longer keep it secret because LLMs can now reproduce it. That reframes the entire story \u2014 not AI breakthrough, but classified capability leak.",
-            "tags": [
-              "cryptography",
-              "nsa",
-              "ai"
-            ]
-          },
-          {
-            "title": "Urgency From Undisclosed Findings: The NSA's Immediate-PQC Advisory",
-            "source": "Cloud Security Alliance Labs",
-            "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-nsa-immediate-pqc-directive-private-disclo/",
-            "blurb": "The clearest analytical read on what the NSA actually said versus what it conspicuously omitted: the advisory named neither the companies involved nor the specific algorithms affected, and the two official statements contain a head-scratching internal contradiction \u2014 'significant threat' and 'not an immediate and widespread threat' in the same breath. Public reporting links the panic to four Anthropic lattice-cryptanalysis papers published November 30, but the independent Cryptography Incident Review Group concluded the attack 'falls far short of compromising current NIST standards.' Cloudflare's CEO Matthew Prince called it something better named 'post-AI' than 'post-quantum' \u2014 which is the tell that the threat model itself has fundamentally shifted, whatever the specifics.",
+            "title": "Anthropic and OpenAI Found Weaknesses in Internet Cryptography \u2014 Together",
+            "source": "Anthropic / OpenAI",
+            "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+            "blurb": "While testing unreleased models, researchers at both labs independently found weaknesses in the underlying mathematics of cryptography currently protecting the internet \u2014 not edge cases, but structural flaws that have always existed. The vulnerabilities aren't an immediate public threat, but the 'harvest now, decrypt later' window makes this geopolitically urgent: both labs are accelerating migration of their own systems to post-quantum standards, pulling timelines from several years out to the first half of 2027.",
             "tags": [
               "cryptography",
               "ai",
@@ -55,46 +17,79 @@
             ]
           },
           {
-            "title": "I Pen Plotted secp256k1 (Bitcoin's Elliptic Curve)",
-            "source": "harmonique.one",
-            "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-            "blurb": "While the world was arguing about whether AI had broken elliptic curve cryptography, one person went into the drawer, found a half-finished project, and plotted Bitcoin's actual curve secp256k1 as physical pen-plotted art \u2014 inspired by Nadir Hajouji and Steve Trettel's mathematical visualizations, realized with Claude's help translating the paper into code. The piece lands differently this week: these abstract formulas run invisibly in every browser session, every Signal message, and they've never been visible until someone made them physical. Math made material, timed perfectly.",
+            "title": "Chrome Drops P-256 Certificates in March 2027 \u2014 27.5% of TLS in Play",
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+            "blurb": "Google will stop trusting ECDSA P-256 CA keys in Chrome starting March 15, 2027 \u2014 the same elliptic curve math implicated in the Anthropic/OpenAI findings \u2014 and an estimated 27.5% of new TLS certificates issued last month were signed with exactly that standard. Google is pointing everyone toward CNSA 1.0 compliance and hybrid ML-KEM key agreement, and is separately advancing Merkle Tree Certificates as the longer-term trust architecture.",
             "tags": [
-              "art",
               "cryptography",
-              "plotter"
+              "web",
+              "security"
+            ]
+          },
+          {
+            "title": "OpenSSH Switches Default Key Type \u2014 the Actual Commit",
+            "source": "OpenSSH / GitHub",
+            "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+            "blurb": "While the press was writing about the Anthropic/OpenAI statement, OpenSSH quietly committed a default key type change to ECDSA NISTP384 \u2014 a primary source that shows the cascade hitting real infrastructure in real time, not in a roadmap.",
+            "tags": [
+              "cryptography",
+              "infrastructure",
+              "open source"
             ]
           }
         ]
       },
       {
-        "heading": "Bodies and systems",
+        "heading": "World",
         "items": [
           {
-            "title": "Type 2 Diabetes Linked to 53% Higher Alzheimer's Risk, Major Review Finds",
-            "source": "ScienceAlert / Alzheimer's Research & Therapy",
-            "url": "https://sciencealert.com/type-2-diabetes-linked-to-53-higher-alzheimers-risk-major-review-finds",
-            "blurb": "Pooling 26 studies, researchers at Curtin University now put the elevated Alzheimer's risk for people with T2D at 53% \u2014 and separately estimated an absolute yearly incidence of 0.47% (roughly 4.7 new Alzheimer's cases per 1,000 T2D patients annually). The underreported detail: the brain produces its own insulin, and most diabetes researchers don't know it, which reframes T2D as a whole-body insulin dysregulation problem rather than a metabolic-only condition. Two of the most common diseases in the world may be two expressions of the same underlying dysfunction.",
+            "title": "A US F-16 Down Near the Strait of Hormuz, Pilot Rescued by Drone Boat",
+            "source": "Reuters wire / Daily Headlines Dec 5",
+            "url": "https://minitruearchivereal.substack.com/p/daily-headlines-december-5-2026",
+            "blurb": "A US F-16 went down near the Strait of Hormuz this week, with the pilot recovered by an autonomous drone boat \u2014 the kind of detail that signals where unmanned maritime rescue capability actually stands. This lands as Trump publicly declares the US is no longer seeking a deal with Iran, and tanker mine strikes in the strait continue to escalate.",
             "tags": [
-              "neuroscience",
-              "diabetes",
-              "alzheimer's"
+              "geopolitics",
+              "iran",
+              "military"
+            ]
+          },
+          {
+            "title": "AI Is Becoming the Operating System of Drug Discovery \u2014 With All the Capture That Implies",
+            "source": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+            "blurb": "MIT Tech Review's framing isn't hype \u2014 it's structural capture: Anthropic is hiring biologists, buying biotech companies, and making claims about curing Alzheimer's in under a decade, while Google's Isomorphic Labs raised $5 billion in November and still hasn't initiated a single human trial. The piece lands the real tension cleanly: the seven-year minimum human testing window means the 'less than a decade' timeline is mathematically impossible, and yet the industry reorganization around AI platforms is happening regardless of whether the drugs arrive.",
+            "tags": [
+              "biotech",
+              "ai",
+              "pharma"
             ]
           }
         ]
       },
       {
-        "heading": "Off the map",
+        "heading": "Making things",
         "items": [
           {
-            "title": "When I Vanished: What Altered States Reveal About the Shape of the Mind",
-            "source": "Aeon",
-            "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-            "blurb": "At 18, the writer's first grand mal seizure dissolved her sense of self \u2014 narrative, name, past, future \u2014 while something remained, still aware, perfectly still, 'like a packed theatre collectively hushing when the curtains open.' Years later, philosophy gave her a framework for what that pre-seizure aura revealed: that the narrative self and awareness are separable, and that the 'I' is a construction running on top of something else entirely. It's a first-person phenomenology essay that holds up \u2014 the kind that makes you sit differently in your own skull after reading it.",
+            "title": "EpiPad: Millimeter-Wave Radar Turns Your Forearm Into a Trackpad",
+            "source": "Hackaday",
+            "url": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/",
+            "blurb": "Using a single Infineon BGT60TR13C mmWave radar board worn at the wrist, EpiPad tracks multi-finger gestures on the forearm accurately enough to function as a standard trackpad \u2014 including taps, presses, and multi-finger input \u2014 with no skin contact required. It's still a research prototype and needs the forearm unobstructed, but the sensor itself is small enough to live inside a smartwatch, which is the obvious next form factor.",
             "tags": [
-              "consciousness",
-              "phenomenology",
-              "essay"
+              "hardware",
+              "interaction",
+              "embodied ui"
+            ]
+          },
+          {
+            "title": "Kneadix: One Machine That Weaves, Knits, and Braids",
+            "source": "Hackaday",
+            "url": "https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/",
+            "blurb": "Kneadix uses a bed of horn gears \u2014 borrowed from braiding machine architecture \u2014 that can be realigned to perform weaving, knitting, or braiding in a single motorized platform, letting you specify different fabric structures in different zones of the same piece. It's an academic project fresh off a conference presentation, not yet open-sourced, and without the equivalent of a slicer \u2014 but the combinatorial logic of encoding three distinct textile traditions into one gear-state machine is the kind of tool-invention idea that tends to unlock whole new material possibilities.",
+            "tags": [
+              "fabrication",
+              "textiles",
+              "open hardware"
             ]
           }
         ]
@@ -102,96 +97,100 @@
     ],
     "facts": [
       {
-        "fact": "The NSA's own CNSA 1.0 approved algorithm list \u2014 released in 2015 \u2014 quietly excluded 256-bit elliptic curves like Curve25519 (default in Chrome, Firefox, Signal, and WireGuard) without public explanation, which is now read as a possible tell that NSA knew of an ECC weakness a decade ago.",
-        "url": "https://an.dywa.ng/ecc.html"
+        "fact": "27.5% of all new TLS certificates issued in November 2026 were signed by Certificate Authorities using ECDSA P-256 \u2014 the exact key standard Chrome is dropping trust for in March 2027.",
+        "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
       },
       {
-        "fact": "Ukraine's unmanned ground vehicle missions surged from 7,500 in January 2026 to over 31,000 in October \u2014 a 4x increase in a single year \u2014 with the country contracting more than 22,000 ground robots by July alone.",
-        "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/"
+        "fact": "Both Anthropic and OpenAI independently discovered the same cryptographic weaknesses while testing unreleased AI models \u2014 not through dedicated security research, but as a side effect of capability evaluation.",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
       },
       {
-        "fact": "Russia's 2027 federal budget allocates approximately 35% to defense (~$205B) and 44% when security and law enforcement are included \u2014 the highest share in the post-Soviet era.",
-        "url": "https://geopoliticalfutures.com/russias-wartime-budget-is-rewriting-the-social-contract/"
+        "fact": "Google's AI drug spinout Isomorphic Labs raised $5 billion in November 2026 and has not yet initiated a single human clinical trial in its five-year existence.",
+        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
       },
       {
-        "fact": "73% of browser-generated connections to Cloudflare are already post-quantum encrypted today, as of Cloudflare's December 2026 announcement committing to full PQC migration by end of 2027.",
-        "url": "https://blog.cloudflare.com/project-quantum-leap/"
+        "fact": "A US Navy pilot downed near the Strait of Hormuz this week was recovered not by a crewed vessel but by an autonomous drone boat \u2014 a first for a combat-adjacent rescue in the theater.",
+        "url": "https://minitruearchivereal.substack.com/p/daily-headlines-december-5-2026"
+      },
+      {
+        "fact": "EpiPad's millimeter-wave radar can track multiple fingers on a bare forearm and distinguish taps from presses using a single sensor small enough to fit inside a standard smartwatch.",
+        "url": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/"
       }
     ],
     "make_something": null,
     "art_picks": [
       {
         "medium": "film",
-        "title": "Sans Soleil",
-        "creator": "Chris Marker",
-        "why": "A film-essay that moves like a mind \u2014 Tokyo rituals, Guinea-Bissau revolutions, and the memory of a Icelandic volcano, all threaded by a narrator processing what images can and cannot hold. The systems Marker excavates are invisible: how memory hardens into myth, how cultures encode time, how the camera becomes a feedback loop for consciousness. The physical/digital boundary collapses 40 years before it became a trope.",
-        "url": "https://letterboxd.com/film/sans-soleil/"
+        "title": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
+        "creator": "Chantal Akerman",
+        "why": "A three-and-a-half-hour real-time portrait of a woman whose domestic rituals are the entire system \u2014 the feedback loop, the invisible labor, the breakdown encoded in routine long before you see it crack. The most rigorous film ever made about how a life becomes a structure, and what happens when one small variable slips.",
+        "url": "https://letterboxd.com/film/jeanne-dielman-23-quai-du-commerce-1080-bruxelles/"
       },
       {
         "medium": "art",
-        "title": "Sacred Forest / R\u1eebng Thi\u00eang",
-        "creator": "Tuan Andrew Nguyen",
-        "why": "Vietnam War artillery shells, demined, polished, and tuned to resonant frequencies \u2014 hung from the ceiling as a kinetic forest that rings like bells. The forest becomes a site of animism, deep time, and postcolonial haunting, with a new film at its center about an eight-year-old girl guided by a spirit animal through a landscape her parents defuse for a living. The physical material and the mythological system are inseparable.",
-        "url": "https://www.norrcohan.com/exhibitions/tuan-andrew-nguyen4"
+        "title": "Music of the Spheres (series)",
+        "creator": "Mildred Thompson",
+        "why": "Thompson spent decades mapping the cosmos as abstract mark \u2014 dense, pulsing canvases that feel less like paintings and more like notations for a physics you haven't learned yet. The Galerie Lelong show 'Cosmos Calling' (through Dec 19) is a rare chance to see her Heliocentric series in person; she's one of the great underseen systems thinkers in American abstraction.",
+        "url": "https://www.galerielelong.com/artists/mildred-thompson"
       },
       {
         "medium": "music",
-        "title": "Trilogie de la Mort",
-        "creator": "\u00c9liane Radigue",
-        "why": "Three slow movements, each nearly an hour, built on the ARP 2500 synthesizer \u2014 Radigue called them 'sonic labyrinths' where every listener follows a different thread. The structure is Buddhist metaphysics made into vibration: dying, bardo, and rebirth as pure tone. Radigue died in 2026 at 94; this is what an obsessive who went unreasonably deep on one narrow thing sounds like from the inside.",
-        "url": "https://www.youtube.com/results?search_query=Eliane+Radigue+Trilogie+de+la+Mort"
+        "title": "Selected Ambient Works Volume II",
+        "creator": "Aphex Twin",
+        "why": "If you haven't sat with this one in a while, it rewards return: not ambient as background but ambient as architecture \u2014 generative textures that feel procedurally produced but were made by hand, the edge where machine logic and deep intuition become indistinguishable. Sounds like what WebGL looks like when you're half-asleep.",
+        "url": "https://www.youtube.com/watch?v=Xw5AiRVqfqk"
       }
     ],
     "events": [
       {
-        "name": "\u00c9liane Radigue: States of Listening (opening + Propositions Sonores concert)",
-        "venue": "Dia Chelsea, 537 West 22nd Street, New York",
-        "date_start": "2026-12-04",
-        "date_end": "2026-12-05",
-        "category": "museum",
-        "why": "Two newly restored 1970s tape-and-feedback sonic installations play continuously in the gallery for free, with the first concert \u2014 Propositions Sonores \u2014 on Dec 5 at 3:30pm, performing Vice-Versa etc. and \u03a3=a=b=a+b live; Radigue died earlier this year and the show doubles as a memorial.",
-        "url": "https://www.diaart.org/exhibition/exhibitions-projects/liane-radigue-states-of-listening-exhibition",
-        "date": "Dec 4\u20135"
-      },
-      {
-        "name": "Tuan Andrew Nguyen: Sacred Forest / R\u1eebng Thi\u00eang",
-        "venue": "Norr Cohan, 48 & 52 Walker Street, TriBeCa",
+        "name": "\u00c9liane Radigue: States of Listening",
+        "venue": "Dia Chelsea, 537 West 22nd Street",
         "date_start": "2026-12-04",
         "date_end": "2026-12-19",
-        "category": "museum",
-        "why": "Kinetic sculptures of tuned, demined artillery shells from Qu\u1ea3ng Tr\u1ecb hang as a resonant forest alongside Nguyen's new 4K film \u2014 a rare show where the material, the mythology, and the political history form one inseparable object.",
-        "url": "https://www.norrcohan.com/exhibitions/tuan-andrew-nguyen4",
+        "category": "concert",
+        "why": "Co-organized with Blank Forms, this restages Radigue's pulsating 1970s feedback and synthesizer installations \u2014 sonic systems that evolve in real time like living organisms; free admission, and the kind of experience that changes what silence sounds like afterward.",
+        "url": "https://www.diaart.org/program/exhibitions-projects/eliane-radigue-states-of-listening",
         "date": "Dec 4\u201319"
       },
       {
+        "name": "Mildred Thompson: Cosmos Calling",
+        "venue": "Galerie Lelong, 528 West 26th Street",
+        "date_start": "2026-12-05",
+        "date_end": "2026-12-19",
+        "category": "museum",
+        "why": "A focused look at Thompson's cosmological abstract paintings \u2014 the Music of the Spheres canvases and Heliocentric Series \u2014 from an artist who built an entire private cosmology across decades of near-obscurity; this is the kind of deep-narrow obsession that tends to outlast everything noisier around it.",
+        "url": "https://www.galerielelong.com/exhibitions",
+        "date": "Dec 5\u201319"
+      },
+      {
+        "name": "Tuan Andrew Nguyen: Sacred Forest / R\u1eebng Thi\u00eang",
+        "venue": "Norr Cohan, 48 & 52 Walker Street",
+        "date_start": "2026-12-05",
+        "date_end": "2026-12-19",
+        "category": "museum",
+        "why": "Nguyen works at the collision of myth, colonial history, and material culture \u2014 the kind of practice that uses mythology as infrastructure and storytelling as political form; two adjacent Walker Street spaces gives it room to breathe.",
+        "url": "https://norrcohan.com",
+        "date": "Dec 5\u201319"
+      },
+      {
         "name": "Marina Abramovi\u0107: Balkan Erotic Epic",
-        "venue": "Park Avenue Armory, 643 Park Avenue, New York",
+        "venue": "Park Avenue Armory, 643 Park Avenue",
         "date_start": "2026-12-08",
         "date_end": "2026-12-20",
         "category": "museum",
-        "why": "North American premiere of Abramovi\u0107's largest-scale work: a four-hour durational performance across 13 ritual scenes with nearly 50 dancers, musicians, and singers enacting Balkan mythology as a reclamation of the body \u2014 daytime installation hours also open from Dec 9.",
+        "why": "North American premiere of Abramovi\u0107's largest-scale work to date \u2014 a four-hour durational performance across 13 ritual scenes with nearly 80 performers, drawing on Balkan mythology to reclaim the body as a site of power and transformation; also open as a daytime installation (Dec 9\u201319) with set, sculpture, and film.",
         "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
         "date": "Dec 8\u201320"
       },
       {
         "name": "Virgil Abloh: The Codes",
-        "venue": "The Shed, 545 West 30th Street, Hudson Yards",
+        "venue": "The Shed, 545 West 30th Street",
         "date_start": "2026-12-10",
-        "date_end": "2026-12-18",
-        "category": "popup",
-        "why": "Nearly 1,000 archive objects across 28,000 sq ft, including a recreation of Abloh's Paris office at Pont Neuf and an interactive media lab of raw design files \u2014 the thesis is process-as-open-source, which makes this less a retrospective and more an argument about how creative systems propagate.",
-        "url": "https://www.theshed.org/program",
-        "date": "Dec 10\u201318"
-      },
-      {
-        "name": "Marina Abramovi\u0107 Artist Talk with Aleksandar Hemon",
-        "venue": "Park Avenue Armory, Veterans Room, 643 Park Avenue",
-        "date_start": "2026-12-10",
-        "date_end": "2026-12-10",
-        "category": "concert",
-        "why": "Abramovi\u0107 in conversation with MacArthur Fellow and Bosnian-American novelist Aleksandar Hemon on Tito-era Yugoslavia and how the political and religious reality of that world became the mythological substrate of the work \u2014 the kind of talk where the context is as interesting as the art.",
-        "url": "https://www.armoryonpark.org/season-events/2026-season/making-space-at-the-armory/artist-talk-marina-abramovic/",
-        "date": "Thu, Dec 10"
+        "date_end": "2026-12-19",
+        "category": "museum",
+        "why": "Nearly 1,000 archive objects across 28,000 sq ft, including a recreation of Abloh's Paris studio and an interactive media lab opening his raw design files to visitors \u2014 less a posthumous monument than a live argument that process should be shared, which is the whole point.",
+        "url": "https://www.theshed.org/program/327-virgil-abloh-the-codes",
+        "date": "Dec 10\u201319"
       }
     ]
   },
