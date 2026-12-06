@@ -1,95 +1,95 @@
 {
   "digest": {
-    "intro": "The cryptography underneath everything started cracking \u2014 here's what actually moved.",
+    "intro": "Space crossed a threshold, cryptography cracked quietly, and constraint bred beauty.",
     "sections": [
-      {
-        "heading": "The crypto floor drops",
-        "items": [
-          {
-            "title": "Anthropic and OpenAI Found Weaknesses in Internet Cryptography \u2014 Together",
-            "source": "Anthropic / OpenAI",
-            "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-            "blurb": "While testing unreleased models, researchers at both labs independently found weaknesses in the underlying mathematics of cryptography currently protecting the internet \u2014 not edge cases, but structural flaws that have always existed. The vulnerabilities aren't an immediate public threat, but the 'harvest now, decrypt later' window makes this geopolitically urgent: both labs are accelerating migration of their own systems to post-quantum standards, pulling timelines from several years out to the first half of 2027.",
-            "tags": [
-              "cryptography",
-              "ai",
-              "security"
-            ]
-          },
-          {
-            "title": "Chrome Drops P-256 Certificates in March 2027 \u2014 27.5% of TLS in Play",
-            "source": "Ars Technica",
-            "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-            "blurb": "Google will stop trusting ECDSA P-256 CA keys in Chrome starting March 15, 2027 \u2014 the same elliptic curve math implicated in the Anthropic/OpenAI findings \u2014 and an estimated 27.5% of new TLS certificates issued last month were signed with exactly that standard. Google is pointing everyone toward CNSA 1.0 compliance and hybrid ML-KEM key agreement, and is separately advancing Merkle Tree Certificates as the longer-term trust architecture.",
-            "tags": [
-              "cryptography",
-              "web",
-              "security"
-            ]
-          },
-          {
-            "title": "OpenSSH Switches Default Key Type \u2014 the Actual Commit",
-            "source": "OpenSSH / GitHub",
-            "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-            "blurb": "While the press was writing about the Anthropic/OpenAI statement, OpenSSH quietly committed a default key type change to ECDSA NISTP384 \u2014 a primary source that shows the cascade hitting real infrastructure in real time, not in a roadmap.",
-            "tags": [
-              "cryptography",
-              "infrastructure",
-              "open source"
-            ]
-          }
-        ]
-      },
       {
         "heading": "World",
         "items": [
           {
-            "title": "A US F-16 Down Near the Strait of Hormuz, Pilot Rescued by Drone Boat",
-            "source": "Reuters wire / Daily Headlines Dec 5",
-            "url": "https://minitruearchivereal.substack.com/p/daily-headlines-december-5-2026",
-            "blurb": "A US F-16 went down near the Strait of Hormuz this week, with the pilot recovered by an autonomous drone boat \u2014 the kind of detail that signals where unmanned maritime rescue capability actually stands. This lands as Trump publicly declares the US is no longer seeking a deal with Iran, and tanker mine strikes in the strait continue to escalate.",
+            "title": "China Fired a Weapon from Orbit \u2014 the First Time Anyone Has",
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+            "blurb": "In October, China's Shiyan-33 satellite fired a weapon from low-Earth orbit to intercept a ground-launched missile in mid-flight \u2014 the first confirmed space-to-ground weapon discharge in history. To obscure it, China simultaneously ran a surface-to-air launch as cover. US Indo-Pacific commander Adm. Paparo said he wasn't surprised by the capability but was 'surprised by the brazenness' \u2014 the veil, he said, is now off.",
             "tags": [
               "geopolitics",
-              "iran",
-              "military"
+              "space warfare",
+              "china"
             ]
           },
           {
-            "title": "AI Is Becoming the Operating System of Drug Discovery \u2014 With All the Capture That Implies",
-            "source": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-            "blurb": "MIT Tech Review's framing isn't hype \u2014 it's structural capture: Anthropic is hiring biologists, buying biotech companies, and making claims about curing Alzheimer's in under a decade, while Google's Isomorphic Labs raised $5 billion in November and still hasn't initiated a single human trial. The piece lands the real tension cleanly: the seven-year minimum human testing window means the 'less than a decade' timeline is mathematically impossible, and yet the industry reorganization around AI platforms is happening regardless of whether the drugs arrive.",
+            "title": "OpenAI and Anthropic: We Found Cracks in Internet Cryptography",
+            "source": "Simon Willison's Weblog",
+            "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+            "blurb": "While testing unreleased models, researchers at both labs independently discovered weaknesses in the underlying mathematics of some cryptography that protects the internet \u2014 weaknesses that have always existed but were apparently too hard for humans to find. The joint statement is careful to say it's not an immediate public threat and doesn't affect post-quantum standards, but the implication is sobering: AI found a structural flaw in infrastructure billions of people depend on, before anyone else did.",
             "tags": [
-              "biotech",
               "ai",
-              "pharma"
+              "cryptography",
+              "security"
             ]
           }
         ]
       },
       {
-        "heading": "Making things",
+        "heading": "Making things under constraint",
         "items": [
           {
-            "title": "EpiPad: Millimeter-Wave Radar Turns Your Forearm Into a Trackpad",
+            "title": "A First-Person 3D Puzzle Game Running on a Commodore 64",
             "source": "Hackaday",
-            "url": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/",
-            "blurb": "Using a single Infineon BGT60TR13C mmWave radar board worn at the wrist, EpiPad tracks multi-finger gestures on the forearm accurately enough to function as a standard trackpad \u2014 including taps, presses, and multi-finger input \u2014 with no skin contact required. It's still a research prototype and needs the forearm unobstructed, but the sensor itself is small enough to live inside a smartwatch, which is the obvious next form factor.",
+            "url": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/",
+            "blurb": "LEST looks like a raycasted 3D game but is actually rendered as a 40\u00d725 grid of custom characters \u2014 the CPU never draws pixels, it finds the statistically best-fit character to represent each wall edge. The bottom half of every frame is free: it's just a mirrored duplicate character set. Claude Code was used to squeeze out optimizations a solo developer might spend years finding, which makes this as much a story about AI as a creative tool for extreme-constraint work as it is about C64 demoscene craft.",
             "tags": [
-              "hardware",
-              "interaction",
-              "embodied ui"
+              "creative coding",
+              "retro",
+              "constraint"
             ]
           },
           {
-            "title": "Kneadix: One Machine That Weaves, Knits, and Braids",
+            "title": "LAIKA's Mass-Production 3D Printing Floor",
             "source": "Hackaday",
-            "url": "https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/",
-            "blurb": "Kneadix uses a bed of horn gears \u2014 borrowed from braiding machine architecture \u2014 that can be realigned to perform weaving, knitting, or braiding in a single motorized platform, letting you specify different fabric structures in different zones of the same piece. It's an academic project fresh off a conference presentation, not yet open-sourced, and without the equivalent of a slicer \u2014 but the combinatorial logic of encoding three distinct textile traditions into one gear-state machine is the kind of tool-invention idea that tends to unlock whole new material possibilities.",
+            "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
+            "blurb": "Stop motion requires a different physical model per frame, so LAIKA uses polyjet printers \u2014 full-color, multi-material \u2014 to print faces, hair, and clothes without painting a single piece by hand. The eyes of characters require separately printed close-up eyeballs with layered detail; fur and secondary-motion parts use blended material matrices that behave like clay (memory return eliminated by material design). The whole pipeline is a master class in translating digital precision back into the physical frame, one at a time.",
             "tags": [
               "fabrication",
-              "textiles",
-              "open hardware"
+              "animation",
+              "physical/digital"
+            ]
+          },
+          {
+            "title": "LLM UI Smells and How to Avoid Them",
+            "source": "GitHub Gist",
+            "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+            "blurb": "The essay opens with a cinematography analogy: an unmotivated camera move is directorial ego, not story \u2014 and AI-generated UI does the same thing with glowing orbs, glassmorphism blur, and pulsing green dots. The root cause is distributional convergence: LLMs generate the statistical average of 'modern software,' so you get a purple gradient because that's what floats to the top of their training data. Worth reading less as a checklist and more as a philosophy of motivated visual restraint.",
+            "tags": [
+              "ui design",
+              "ai",
+              "craft"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Off the map",
+        "items": [
+          {
+            "title": "Cracking the Cryptogram in a Z\u00fcrich Law Firm's Window",
+            "source": "dogatekin.com",
+            "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+            "blurb": "Someone noticed strange symbols in frosted glass at a tram stop in Z\u00fcrich, confirmed they had word-structure and punctuation, and went fully down the rabbit hole. The symbols are 3D cutouts \u2014 readable from inside as left-to-right, mirrored for the street \u2014 which itself was a decryption clue. The essay walks you through the method with the patience of a good puzzle-room designer, eventually uncovering the artist and the text the Swiss law firm chose to live behind.",
+            "tags": [
+              "cryptography",
+              "obsession",
+              "essay"
+            ]
+          },
+          {
+            "title": "An Antikythera Field Trip",
+            "source": "Analogue Press",
+            "url": "https://analogue.press/p/an-antikythera-field-trip",
+            "blurb": "The Antikythera Mechanism sat unnoticed in an Athens museum for two years after being hauled up from a Roman shipwreck in 1900, deforming as it dried \u2014 and when an archaeologist finally spotted a gear wheel embedded in the rock in 1902, the idea of a 2,000-year-old astronomical computer was dismissed as prochronistic, literally 'belonging to a later time.' This essay visits the actual island and wreck site, holding the strangeness of an object so advanced it took us half a century just to believe what we were looking at.",
+            "tags": [
+              "archaeology",
+              "deep history",
+              "craft"
             ]
           }
         ]
@@ -97,102 +97,120 @@
     ],
     "facts": [
       {
-        "fact": "27.5% of all new TLS certificates issued in November 2026 were signed by Certificate Authorities using ECDSA P-256 \u2014 the exact key standard Chrome is dropping trust for in March 2027.",
-        "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+        "fact": "China disguised its first-ever orbital weapon test by firing a surface-to-air missile simultaneously as a decoy, according to US Pacific Command \u2014 the concealment was deliberate enough that it took weeks to confirm what had happened.",
+        "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
       },
       {
-        "fact": "Both Anthropic and OpenAI independently discovered the same cryptographic weaknesses while testing unreleased AI models \u2014 not through dedicated security research, but as a side effect of capability evaluation.",
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        "fact": "OpenAI and Anthropic researchers independently found the same cryptographic weaknesses while testing unreleased models \u2014 the flaws are mathematical, have always existed in the underlying math, and were apparently invisible to human researchers until AI started looking.",
+        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
       },
       {
-        "fact": "Google's AI drug spinout Isomorphic Labs raised $5 billion in November 2026 and has not yet initiated a single human clinical trial in its five-year existence.",
-        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+        "fact": "LEST, a first-person 3D puzzle game running on a Commodore 64, renders its entire bottom half of the 3D view for free by switching to a mirrored duplicate character set \u2014 the CPU never draws those pixels at all.",
+        "url": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/"
       },
       {
-        "fact": "A US Navy pilot downed near the Strait of Hormuz this week was recovered not by a crewed vessel but by an autonomous drone boat \u2014 a first for a combat-adjacent rescue in the theater.",
-        "url": "https://minitruearchivereal.substack.com/p/daily-headlines-december-5-2026"
+        "fact": "The Antikythera Mechanism was dismissed in 1902 as 'prochronistic' \u2014 a word meaning it belonged to a later age \u2014 and it took more than 50 years before researchers seriously accepted it as a 2,000-year-old computational device.",
+        "url": "https://analogue.press/p/an-antikythera-field-trip"
       },
       {
-        "fact": "EpiPad's millimeter-wave radar can track multiple fingers on a bare forearm and distinguish taps from presses using a single sensor small enough to fit inside a standard smartwatch.",
-        "url": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/"
+        "fact": "LAIKA's stop-motion characters have their eyes 3D-printed as separate close-up eyeballs with layered internal detail for different focal distances \u2014 a different print for every shot requiring a close-up of the face.",
+        "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/"
       }
     ],
-    "make_something": null,
+    "make_something": {
+      "prompt": "Pick a constraint so severe it feels impossible: render a moving 3D scene using only ASCII or Unicode characters in a terminal, or in a single 40\u00d725 HTML grid with no canvas. No pixels \u2014 only the character set. The rule from LEST applies: you don't need geometric accuracy, just statistical best-fit. See how far you can push the illusion before it breaks, and notice what 'close enough to look right' actually means when you're forced to decide."
+    },
     "art_picks": [
       {
         "medium": "film",
-        "title": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
-        "creator": "Chantal Akerman",
-        "why": "A three-and-a-half-hour real-time portrait of a woman whose domestic rituals are the entire system \u2014 the feedback loop, the invisible labor, the breakdown encoded in routine long before you see it crack. The most rigorous film ever made about how a life becomes a structure, and what happens when one small variable slips.",
-        "url": "https://letterboxd.com/film/jeanne-dielman-23-quai-du-commerce-1080-bruxelles/"
-      },
-      {
-        "medium": "art",
-        "title": "Music of the Spheres (series)",
-        "creator": "Mildred Thompson",
-        "why": "Thompson spent decades mapping the cosmos as abstract mark \u2014 dense, pulsing canvases that feel less like paintings and more like notations for a physics you haven't learned yet. The Galerie Lelong show 'Cosmos Calling' (through Dec 19) is a rare chance to see her Heliocentric series in person; she's one of the great underseen systems thinkers in American abstraction.",
-        "url": "https://www.galerielelong.com/artists/mildred-thompson"
+        "title": "Sans Soleil",
+        "creator": "Chris Marker",
+        "why": "A film-essay that works like a generative system \u2014 images of Japan, Guinea-Bissau, and Iceland looped through a fictional camera-woman's letters, interrogating how memory, ritual, and culture encode themselves into visual form. The alchemy between anthropology, cinema, and philosophy will make you want to build something entirely new.",
+        "url": "https://letterboxd.com/film/sans-soleil/"
       },
       {
         "medium": "music",
-        "title": "Selected Ambient Works Volume II",
-        "creator": "Aphex Twin",
-        "why": "If you haven't sat with this one in a while, it rewards return: not ambient as background but ambient as architecture \u2014 generative textures that feel procedurally produced but were made by hand, the edge where machine logic and deep intuition become indistinguishable. Sounds like what WebGL looks like when you're half-asleep.",
-        "url": "https://www.youtube.com/watch?v=Xw5AiRVqfqk"
+        "title": "I Am Sitting in a Room",
+        "creator": "Alvin Lucier",
+        "why": "A single spoken sentence played back into a room, re-recorded, repeated until the room's resonant frequencies consume the words entirely \u2014 acoustic feedback as pure compositional system. It's one of the most beautiful demonstrations of how physical space has a hidden voice, and it's impossible to hear without wanting to do something obsessively iterative yourself.",
+        "url": "https://www.youtube.com/watch?v=fAxHlLK3Oyk"
+      },
+      {
+        "medium": "art",
+        "title": "How Not to Be Seen: A Fucking Didactic Educational .MOV File",
+        "creator": "Hito Steyerl",
+        "why": "A deadpan tutorial-video-as-art-work about the systems of visibility \u2014 surveillance grids, resolution targets, camouflage \u2014 that quietly govern what can be seen and by whom. Steyerl smuggles a full critique of image infrastructure into something that looks like a PowerPoint, which is exactly the kind of category-collapsing move that hits hardest.",
+        "url": "https://www.e-flux.com/journal/how-not-to-be-seen-a-fucking-didactic-educational-mov-file/"
       }
     ],
     "events": [
       {
+        "name": "Tuan Andrew Nguyen: Sacred Forest / R\u1eebng Thi\u00eang",
+        "venue": "Norr Cohan, 48 & 52 Walker Street, Tribeca",
+        "date_start": "2026-10-30",
+        "date_end": "2026-12-19",
+        "category": "museum",
+        "why": "Nguyen's video installations move between Vietnamese mythology, colonial memory, and ecological grief \u2014 work that uses mythology as political infrastructure and treats forest spirits as witnesses to history; the kind of show that makes the boundary between cultural system and natural system feel genuinely porous.",
+        "url": "https://norrcohan.com",
+        "date": "Oct 30 \u2013 Dec 19"
+      },
+      {
+        "name": "Leoncillo and the Soul of Clay",
+        "venue": "L\u00e9vy Gorvy Dayan, 909 Madison Avenue",
+        "date_start": "2026-11-04",
+        "date_end": "2026-12-19",
+        "category": "museum",
+        "why": "A focused look at Italian sculptor Leoncillo Leonardi, whose ceramic work dissolved figurative form into gesture and material violence \u2014 obsessive craft at the edge where medium becomes message, and largely under-seen by American audiences.",
+        "url": "https://levygorvydayan.com",
+        "date": "Nov 4 \u2013 Dec 19"
+      },
+      {
         "name": "\u00c9liane Radigue: States of Listening",
         "venue": "Dia Chelsea, 537 West 22nd Street",
         "date_start": "2026-12-04",
-        "date_end": "2026-12-19",
+        "date_end": "2027-03-01",
         "category": "concert",
-        "why": "Co-organized with Blank Forms, this restages Radigue's pulsating 1970s feedback and synthesizer installations \u2014 sonic systems that evolve in real time like living organisms; free admission, and the kind of experience that changes what silence sounds like afterward.",
+        "why": "Co-organized with Blank Forms, this re-stages Radigue's pulsating 1970s sonic feedback installations with live synthesizer and acoustic performances \u2014 the room itself becomes the instrument, and the feedback loop is both the subject and the medium.",
         "url": "https://www.diaart.org/program/exhibitions-projects/eliane-radigue-states-of-listening",
-        "date": "Dec 4\u201319"
-      },
-      {
-        "name": "Mildred Thompson: Cosmos Calling",
-        "venue": "Galerie Lelong, 528 West 26th Street",
-        "date_start": "2026-12-05",
-        "date_end": "2026-12-19",
-        "category": "museum",
-        "why": "A focused look at Thompson's cosmological abstract paintings \u2014 the Music of the Spheres canvases and Heliocentric Series \u2014 from an artist who built an entire private cosmology across decades of near-obscurity; this is the kind of deep-narrow obsession that tends to outlast everything noisier around it.",
-        "url": "https://www.galerielelong.com/exhibitions",
-        "date": "Dec 5\u201319"
-      },
-      {
-        "name": "Tuan Andrew Nguyen: Sacred Forest / R\u1eebng Thi\u00eang",
-        "venue": "Norr Cohan, 48 & 52 Walker Street",
-        "date_start": "2026-12-05",
-        "date_end": "2026-12-19",
-        "category": "museum",
-        "why": "Nguyen works at the collision of myth, colonial history, and material culture \u2014 the kind of practice that uses mythology as infrastructure and storytelling as political form; two adjacent Walker Street spaces gives it room to breathe.",
-        "url": "https://norrcohan.com",
-        "date": "Dec 5\u201319"
+        "date": "Dec 4 \u2013 Mar 1"
       },
       {
         "name": "Marina Abramovi\u0107: Balkan Erotic Epic",
-        "venue": "Park Avenue Armory, 643 Park Avenue",
+        "venue": "Park Avenue Armory, 643 Park Avenue, Manhattan",
         "date_start": "2026-12-08",
         "date_end": "2026-12-20",
         "category": "museum",
-        "why": "North American premiere of Abramovi\u0107's largest-scale work to date \u2014 a four-hour durational performance across 13 ritual scenes with nearly 80 performers, drawing on Balkan mythology to reclaim the body as a site of power and transformation; also open as a daytime installation (Dec 9\u201319) with set, sculpture, and film.",
+        "why": "A four-hour, 13-scene durational performance \u2014 North American premiere \u2014 drawing on Balkan ritual, mythology, and eroticism as spiritual force, with 50 dancers, musicians, and singers occupying the Armory's vast drill hall; the daytime installation (Dec 9\u201319) gives you the set, sculptures, and film works without the full performance commitment.",
         "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
         "date": "Dec 8\u201320"
       },
       {
         "name": "Virgil Abloh: The Codes",
-        "venue": "The Shed, 545 West 30th Street",
+        "venue": "The Shed, 545 West 30th Street, Hudson Yards",
         "date_start": "2026-12-10",
-        "date_end": "2026-12-19",
+        "date_end": "2027-01-18",
         "category": "museum",
-        "why": "Nearly 1,000 archive objects across 28,000 sq ft, including a recreation of Abloh's Paris studio and an interactive media lab opening his raw design files to visitors \u2014 less a posthumous monument than a live argument that process should be shared, which is the whole point.",
-        "url": "https://www.theshed.org/program/327-virgil-abloh-the-codes",
-        "date": "Dec 10\u201319"
+        "why": "Nearly 1,000 archive objects across 28,000 sq ft \u2014 fashion, architecture, music, design \u2014 including a rebuilt recreation of Abloh's Paris office and an interactive media lab where you can open his raw design files; the whole show is built around his open-source creative philosophy, which makes it less retrospective and more a live argument about process.",
+        "url": "https://www.theshed.org/program",
+        "date": "Dec 10 \u2013 Jan 18"
       }
     ]
   },
-  "trial_sources": []
+  "trial_sources": [
+    {
+      "name": "Global Inequality and More 3.0 \u2014 Branko Milanovic",
+      "feed_url": "https://branko2f7.substack.com/feed",
+      "why": "A World Bank economist turned sharp independent analyst, Milanovic writes with rare empirical depth on geopolitics, global power shifts, and the political economy of inequality \u2014 exactly the signal-over-noise lens this reader wants on current events that actually matter."
+    },
+    {
+      "name": "Digital Native \u2014 Rex Woodbury",
+      "feed_url": "https://www.digitalnative.tech/feed",
+      "why": "Weekly long-form essays on how technology reshapes human behavior \u2014 covering taste formation, meme culture, social software, AI aesthetics, and youth identity \u2014 hitting almost every 'soft' interest cluster in this reader's profile."
+    },
+    {
+      "name": "Longevity Lifehacks",
+      "feed_url": "https://longevitylifehacks.substack.com/feed",
+      "why": "A research-first Substack that translates primary longevity science \u2014 peptides, stem cells, mitochondrial biology, epigenetic reprogramming \u2014 into credible, protocol-grounded writing without the hype of mainstream wellness content."
+    }
+  ]
 }

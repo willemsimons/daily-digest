@@ -1,6 +1,6 @@
 {
-  "feeds": 63,
-  "mined": 46,
+  "feeds": 48,
+  "mined": 52,
   "videos": 8,
   "video_titles": [
     "This Rock is Made of Asbestos\u2026",
@@ -15,13 +15,13 @@
   "supplemental": false,
   "final_items": 7,
   "final_sources": [
-    "Anthropic / OpenAI",
+    "Analogue Press",
     "Ars Technica",
+    "GitHub Gist",
     "Hackaday",
-    "MIT Technology Review",
-    "OpenSSH / GitHub",
-    "Reuters wire / Daily Headlines Dec 5"
+    "Simon Willison's Weblog",
+    "dogatekin.com"
   ],
   "had_video": false,
-  "run_at": "2026-12-05T19:30:16.836553+00:00"
+  "run_at": "2026-12-06T19:31:08.403904+00:00"
 }
