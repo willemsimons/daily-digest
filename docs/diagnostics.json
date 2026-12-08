@@ -1,29 +1,29 @@
 {
-  "feeds": 60,
-  "mined": 46,
-  "videos": 8,
+  "feeds": 72,
+  "mined": 52,
+  "videos": 7,
   "video_titles": [
     "Stealth is so much weirder than I thought...",
     "This gemstone contains one of Earth's most dangerous minerals",
     "Why do astronauts on the International Space Station float?",
+    "I went back to my old job to tear down their new 3D printer",
     "We Can See Forces Now",
-    "The Assassin's Water Bottle is Really Cool",
     "Easily understand two-photon microscopy with this unique \"mesoscope\"",
-    "Take another look: Magritte",
-    "Bambu Lab P3C Review: Half the Price, Almost as Good!"
+    "Take another look: Magritte"
   ],
   "supplemental": false,
   "final_items": 9,
   "final_sources": [
-    "AJMC",
-    "Ars Technica",
-    "Au79 Macro Research",
-    "Colossal",
-    "MIT Technology Review",
-    "fig.blue",
-    "int08h.com",
-    "jakobmaier.at"
+    "Hackaday",
+    "Just Security",
+    "Niantic Spatial",
+    "Not Even Wrong",
+    "The Public Domain Review",
+    "Thomas Fazi / Substack",
+    "University of Waterloo",
+    "YouTube \u2014 Stuff Made Here",
+    "oblomovka.com"
   ],
-  "had_video": false,
-  "run_at": "2026-12-08T00:43:57.217955+00:00"
+  "had_video": true,
+  "run_at": "2026-12-08T22:36:24.833447+00:00"
 }
