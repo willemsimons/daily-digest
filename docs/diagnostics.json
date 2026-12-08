@@ -1,11 +1,11 @@
 {
-  "feeds": 48,
-  "mined": 52,
+  "feeds": 60,
+  "mined": 46,
   "videos": 8,
   "video_titles": [
-    "This Rock is Made of Asbestos\u2026",
+    "Stealth is so much weirder than I thought...",
+    "This gemstone contains one of Earth's most dangerous minerals",
     "Why do astronauts on the International Space Station float?",
-    "Can a roll of tape really make X-rays?",
     "We Can See Forces Now",
     "The Assassin's Water Bottle is Really Cool",
     "Easily understand two-photon microscopy with this unique \"mesoscope\"",
@@ -13,15 +13,17 @@
     "Bambu Lab P3C Review: Half the Price, Almost as Good!"
   ],
   "supplemental": false,
-  "final_items": 7,
+  "final_items": 9,
   "final_sources": [
-    "Analogue Press",
+    "AJMC",
     "Ars Technica",
-    "GitHub Gist",
-    "Hackaday",
-    "Simon Willison's Weblog",
-    "dogatekin.com"
+    "Au79 Macro Research",
+    "Colossal",
+    "MIT Technology Review",
+    "fig.blue",
+    "int08h.com",
+    "jakobmaier.at"
   ],
   "had_video": false,
-  "run_at": "2026-12-06T19:31:08.403904+00:00"
+  "run_at": "2026-12-08T00:43:57.217955+00:00"
 }

@@ -1,68 +1,106 @@
 {
   "digest": {
-    "intro": "Space crossed a threshold, cryptography cracked quietly, and constraint bred beauty.",
+    "intro": "Arms races everywhere today \u2014 drugs, AI, shipping lanes, and streaming catalogs.",
     "sections": [
       {
         "heading": "World",
         "items": [
           {
-            "title": "China Fired a Weapon from Orbit \u2014 the First Time Anyone Has",
-            "source": "Ars Technica",
-            "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-            "blurb": "In October, China's Shiyan-33 satellite fired a weapon from low-Earth orbit to intercept a ground-launched missile in mid-flight \u2014 the first confirmed space-to-ground weapon discharge in history. To obscure it, China simultaneously ran a surface-to-air launch as cover. US Indo-Pacific commander Adm. Paparo said he wasn't surprised by the capability but was 'surprised by the brazenness' \u2014 the veil, he said, is now off.",
+            "title": "Hormuz Is Now a Live Mine-Warfare Zone",
+            "source": "Au79 Macro Research",
+            "url": "https://martyau79.substack.com/p/04dec2026-geopolitical-intelligence",
+            "blurb": "Trump declared no deal with Iran on December 1, and Iranian mine warfare in the Strait of Hormuz has since escalated into an active attrition conflict \u2014 tankers are striking mines, not just threatening to. EU LNG prices have hit four-year highs as a direct consequence. The strategic chokepoint isn't a future risk scenario anymore; it's this week's shipping news.",
             "tags": [
               "geopolitics",
-              "space warfare",
-              "china"
+              "energy",
+              "iran"
             ]
           },
           {
-            "title": "OpenAI and Anthropic: We Found Cracks in Internet Cryptography",
-            "source": "Simon Willison's Weblog",
-            "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-            "blurb": "While testing unreleased models, researchers at both labs independently discovered weaknesses in the underlying mathematics of some cryptography that protects the internet \u2014 weaknesses that have always existed but were apparently too hard for humans to find. The joint statement is careful to say it's not an immediate public threat and doesn't affect post-quantum standards, but the implication is sobering: AI found a structural flaw in infrastructure billions of people depend on, before anyone else did.",
+            "title": "Tesla-SpaceX Merger Collapses Over Valuation Deadlock",
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+            "blurb": "The special committees of both companies spent two months negotiating a combination that would have fused EV infrastructure, rocket launches, power generation, and AI services under one roof \u2014 and collapsed specifically on how to value Tesla relative to SpaceX. TSLA dropped 10% this morning. The interesting thing isn't the failed deal but what it reveals: even Musk can't reconcile the internal contradictions between his two largest companies.",
+            "tags": [
+              "business",
+              "space",
+              "ai"
+            ]
+          },
+          {
+            "title": "OpenAI's Chief Scientist Breaks from the Accelerationist Consensus",
+            "source": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+            "blurb": "Jakub Pachocki \u2014 who runs the lab, rarely speaks publicly, and sounds more worried each time he does \u2014 is now pushing a concrete coordination mechanism: using 'perplexity,' the proprietary metric labs already track internally, as a shared yardstick to enforce slowdown commitments between rivals. The scenario he's most afraid of isn't a rogue model but an arms race where nobody can stop because nobody stops first. That a sitting chief scientist at the leading AI lab is saying this openly is the news.",
             "tags": [
               "ai",
-              "cryptography",
-              "security"
+              "policy",
+              "safety"
             ]
           }
         ]
       },
       {
-        "heading": "Making things under constraint",
+        "heading": "Making and sensing",
         "items": [
           {
-            "title": "A First-Person 3D Puzzle Game Running on a Commodore 64",
-            "source": "Hackaday",
-            "url": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/",
-            "blurb": "LEST looks like a raycasted 3D game but is actually rendered as a 40\u00d725 grid of custom characters \u2014 the CPU never draws pixels, it finds the statistically best-fit character to represent each wall edge. The bottom half of every frame is free: it's just a mirrored duplicate character set. Claude Code was used to squeeze out optimizations a solo developer might spend years finding, which makes this as much a story about AI as a creative tool for extreme-constraint work as it is about C64 demoscene craft.",
+            "title": "They Are Vibecoding in the Field",
+            "source": "fig.blue",
+            "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+            "blurb": "At a reef conservation conference, the author noticed that field workers \u2014 people with barely reliable electricity, zero coding background, and no support staff \u2014 are using Claude to build custom coral-health annotation systems, disease classification pipelines from random GitHub models, and fundraising sites, all from a laptop with cell service. The piece is not about AI capability; it's about who gets to be a builder when the activation energy drops to near zero, and what that does to the shape of tools that actually get made.",
             "tags": [
-              "creative coding",
-              "retro",
-              "constraint"
+              "ai",
+              "tools",
+              "making"
             ]
           },
           {
-            "title": "LAIKA's Mass-Production 3D Printing Floor",
-            "source": "Hackaday",
-            "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
-            "blurb": "Stop motion requires a different physical model per frame, so LAIKA uses polyjet printers \u2014 full-color, multi-material \u2014 to print faces, hair, and clothes without painting a single piece by hand. The eyes of characters require separately printed close-up eyeballs with layered detail; fur and secondary-motion parts use blended material matrices that behave like clay (memory return eliminated by material design). The whole pipeline is a master class in translating digital precision back into the physical frame, one at a time.",
+            "title": "The P-256 Obituary",
+            "source": "int08h.com",
+            "url": "https://www.int08h.com/post/p-256-obituary/",
+            "blurb": "Written in deadpan obit format, this piece eulogizes the elliptic curve that quietly authenticated the majority of TLS handshakes, passkeys, and software updates for 29 years \u2014 born August 16, 1997, to an unexplained NSA seed value nobody ever fully trusted. The genre trick earns its keep: infrastructure mythology turns out to be the right form for honoring a thing that was everywhere and invisible, and the detail that P-256 'completed several billion handshakes that day' after its associate was accused of hiding a backdoor is genuinely funny.",
             "tags": [
-              "fabrication",
-              "animation",
-              "physical/digital"
+              "cryptography",
+              "internet history",
+              "writing"
             ]
           },
           {
-            "title": "LLM UI Smells and How to Avoid Them",
-            "source": "GitHub Gist",
-            "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-            "blurb": "The essay opens with a cinematography analogy: an unmotivated camera move is directorial ego, not story \u2014 and AI-generated UI does the same thing with glowing orbs, glassmorphism blur, and pulsing green dots. The root cause is distributional convergence: LLMs generate the statistical average of 'modern software,' so you get a purple gradient because that's what floats to the top of their training data. Worth reading less as a checklist and more as a philosophy of motivated visual restraint.",
+            "title": "Doris Salcedo's House Built from Human Hair and 0.006mm Wire",
+            "source": "Colossal",
+            "url": "https://www.thisiscolossal.com/2026/12/doris-salcedo-hair-wire-house-installation/",
+            "blurb": "Three years in the making, 'House' is a life-size gabled structure \u2014 walls, roofline, interior void \u2014 woven entirely from human hair around stainless steel wire so thin it reads as near-nothing. Salcedo's framing: 'I want to make the shadow of a non-existing house.' It holds its shape without a frame, is simultaneously transparent and fully present, and the weight-bearing corners are penumbral. It's a formal solution to an impossible problem \u2014 give volume to a ghost \u2014 and the material choice does actual work rather than just signifying.",
             "tags": [
-              "ui design",
+              "sculpture",
+              "installation",
+              "material"
+            ]
+          },
+          {
+            "title": "What Crusader Kings 3 Fans Detected Before the Admission",
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+            "blurb": "Fans sensed something was wrong with the 'Silk and Silver' DLC writing before anyone admitted anything \u2014 the tell was not factual error but texture. Game director Alexander Oltner's explanation is the actually interesting part: his personal taste 'is very close to how a lot of AI text sounds: snappy, witty, with light scene-setting and following a predictable formula,' which meant he let AI fragments through and then edited the human parts toward them rather than away. A cautionary tale not about AI use but about taste capture \u2014 when the tool starts shaping the editor's eye.",
+            "tags": [
+              "games",
               "ai",
               "craft"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Biology and the body",
+        "items": [
+          {
+            "title": "Retatrutide Beats Tirzepatide \u2014 The First Drug to Do So",
+            "source": "AJMC",
+            "url": "https://www.ajmc.com/view/retatrutide-beats-tirzepatide-on-weight-loss-in-head-to-head-trial",
+            "blurb": "In TRIUMPH-5, an 863-person Phase 3 head-to-head, Lilly's retatrutide (a triple GIP/GLP-1/glucagon agonist) produced 25.7% mean body weight loss at 80 weeks versus 20.4% for tirzepatide \u2014 first drug ever to beat Zepbound in a randomized trial. The separation was larger in people without diabetes (28.9% vs 23.5%), suggesting the glucagon receptor adds meaningful signal beyond the dual-agonist mechanism. Topline data only, not yet peer-reviewed, but the mechanistic story is new and the effect size gap is not small.",
+            "tags": [
+              "obesity",
+              "pharmacology",
+              "clinical trial"
             ]
           }
         ]
@@ -71,25 +109,14 @@
         "heading": "Off the map",
         "items": [
           {
-            "title": "Cracking the Cryptogram in a Z\u00fcrich Law Firm's Window",
-            "source": "dogatekin.com",
-            "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-            "blurb": "Someone noticed strange symbols in frosted glass at a tram stop in Z\u00fcrich, confirmed they had word-structure and punctuation, and went fully down the rabbit hole. The symbols are 3D cutouts \u2014 readable from inside as left-to-right, mirrored for the street \u2014 which itself was a decryption clue. The essay walks you through the method with the patience of a good puzzle-room designer, eventually uncovering the artist and the text the Swiss law firm chose to live behind.",
+            "title": "LoRa Mesh for an Off-Grid Alpine Hut, Done Right",
+            "source": "jakobmaier.at",
+            "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+            "blurb": "Jakob Maier used a digital elevation model to verify line-of-sight to his family's solar-only mountain hut 3km away, then built a system where an ESP32-C3 at the hut collects sensor readings over ESP-NOW and forwards them via EBYTE E32 868MHz LoRa to an ESP32 at his parents' house, which pushes to an MQTT broker and dashboard. The approach is unreasonably thorough \u2014 ping tests, elevation analysis, relay placement math \u2014 applied to the specific problem of knowing whether your family's off-grid home is warm and has power. Physical/digital infrastructure at the smallest meaningful scale.",
             "tags": [
-              "cryptography",
-              "obsession",
-              "essay"
-            ]
-          },
-          {
-            "title": "An Antikythera Field Trip",
-            "source": "Analogue Press",
-            "url": "https://analogue.press/p/an-antikythera-field-trip",
-            "blurb": "The Antikythera Mechanism sat unnoticed in an Athens museum for two years after being hauled up from a Roman shipwreck in 1900, deforming as it dried \u2014 and when an archaeologist finally spotted a gear wheel embedded in the rock in 1902, the idea of a 2,000-year-old astronomical computer was dismissed as prochronistic, literally 'belonging to a later time.' This essay visits the actual island and wreck site, holding the strangeness of an object so advanced it took us half a century just to believe what we were looking at.",
-            "tags": [
-              "archaeology",
-              "deep history",
-              "craft"
+              "hardware",
+              "radio",
+              "making"
             ]
           }
         ]
@@ -97,120 +124,102 @@
     ],
     "facts": [
       {
-        "fact": "China disguised its first-ever orbital weapon test by firing a surface-to-air missile simultaneously as a decoy, according to US Pacific Command \u2014 the concealment was deliberate enough that it took weeks to confirm what had happened.",
-        "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+        "fact": "Retatrutide's weight loss advantage over tirzepatide was larger in people without diabetes (28.9% vs 23.5%) than with it \u2014 suggesting the added glucagon receptor agonism hits differently depending on metabolic state.",
+        "url": "https://www.ajmc.com/view/retatrutide-beats-tirzepatide-on-weight-loss-in-head-to-head-trial"
       },
       {
-        "fact": "OpenAI and Anthropic researchers independently found the same cryptographic weaknesses while testing unreleased models \u2014 the flaws are mathematical, have always existed in the underlying math, and were apparently invisible to human researchers until AI started looking.",
-        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+        "fact": "P-256, the elliptic curve that secured a majority of the world's TLS connections for three decades, was delivered by an NSA cryptographer in 1997 with no explanation of its seed value \u2014 a gap in the paperwork that was never filled.",
+        "url": "https://www.int08h.com/post/p-256-obituary/"
       },
       {
-        "fact": "LEST, a first-person 3D puzzle game running on a Commodore 64, renders its entire bottom half of the 3D view for free by switching to a mirrored duplicate character set \u2014 the CPU never draws those pixels at all.",
-        "url": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/"
+        "fact": "Tidal is removing an estimated 29 million AI-generated tracks; 96% of them had never received a single listen.",
+        "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
       },
       {
-        "fact": "The Antikythera Mechanism was dismissed in 1902 as 'prochronistic' \u2014 a word meaning it belonged to a later age \u2014 and it took more than 50 years before researchers seriously accepted it as a 2,000-year-old computational device.",
-        "url": "https://analogue.press/p/an-antikythera-field-trip"
+        "fact": "CK3 game director Alexander Oltner admitted his personal writing taste 'is very close to how a lot of AI text sounds,' which caused him to edit human-written passages toward AI style rather than catching and removing the AI-generated fragments.",
+        "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
       },
       {
-        "fact": "LAIKA's stop-motion characters have their eyes 3D-printed as separate close-up eyeballs with layered internal detail for different focal distances \u2014 a different print for every shot requiring a close-up of the face.",
-        "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/"
+        "fact": "Doris Salcedo's 'House' \u2014 a life-size architectural form at White Cube \u2014 has no internal frame; its structural integrity comes entirely from human hair woven around stainless steel wire 0.006 millimeters in diameter.",
+        "url": "https://www.thisiscolossal.com/2026/12/doris-salcedo-hair-wire-house-installation/"
       }
     ],
-    "make_something": {
-      "prompt": "Pick a constraint so severe it feels impossible: render a moving 3D scene using only ASCII or Unicode characters in a terminal, or in a single 40\u00d725 HTML grid with no canvas. No pixels \u2014 only the character set. The rule from LEST applies: you don't need geometric accuracy, just statistical best-fit. See how far you can push the illusion before it breaks, and notice what 'close enough to look right' actually means when you're forced to decide."
-    },
+    "make_something": null,
     "art_picks": [
       {
         "medium": "film",
-        "title": "Sans Soleil",
-        "creator": "Chris Marker",
-        "why": "A film-essay that works like a generative system \u2014 images of Japan, Guinea-Bissau, and Iceland looped through a fictional camera-woman's letters, interrogating how memory, ritual, and culture encode themselves into visual form. The alchemy between anthropology, cinema, and philosophy will make you want to build something entirely new.",
-        "url": "https://letterboxd.com/film/sans-soleil/"
+        "title": "Powers of Ten",
+        "creator": "Charles & Ray Eames",
+        "why": "Nine minutes that collapse deep time and cosmic scale into a single continuous zoom \u2014 the most elegant systems-thinking ever put to film, and it still makes you want to go make something about invisible structure. The Eameses weren't illustrating science; they were building a new way of seeing.",
+        "url": "https://www.eamesoffice.com/the-work/powers-of-ten/"
       },
       {
         "medium": "music",
-        "title": "I Am Sitting in a Room",
-        "creator": "Alvin Lucier",
-        "why": "A single spoken sentence played back into a room, re-recorded, repeated until the room's resonant frequencies consume the words entirely \u2014 acoustic feedback as pure compositional system. It's one of the most beautiful demonstrations of how physical space has a hidden voice, and it's impossible to hear without wanting to do something obsessively iterative yourself.",
-        "url": "https://www.youtube.com/watch?v=fAxHlLK3Oyk"
+        "title": "Radiation Explorations (1961\u20131990s)",
+        "creator": "Mildred Thompson",
+        "why": "Thompson was a Black American painter and composer who spent decades in self-imposed European exile, making abstract paintings that look like her musical scores and musical scores that look like her paintings \u2014 a fully unified generative system before anyone was calling it that. The music is as obsessively structured as the visual work, and almost no one knows it.",
+        "url": "https://www.galerielelong.com/artists/mildred-thompson"
       },
       {
-        "medium": "art",
-        "title": "How Not to Be Seen: A Fucking Didactic Educational .MOV File",
-        "creator": "Hito Steyerl",
-        "why": "A deadpan tutorial-video-as-art-work about the systems of visibility \u2014 surveillance grids, resolution targets, camouflage \u2014 that quietly govern what can be seen and by whom. Steyerl smuggles a full critique of image infrastructure into something that looks like a PowerPoint, which is exactly the kind of category-collapsing move that hits hardest.",
-        "url": "https://www.e-flux.com/journal/how-not-to-be-seen-a-fucking-didactic-educational-mov-file/"
+        "medium": "film",
+        "title": "Vinyl Requiem",
+        "creator": "Pierre H\u00e9bert & Bob Ostertag",
+        "why": "A 1991 live film-performance where H\u00e9bert animates directly onto 16mm in real time while Ostertag processes sampled audio through early electronics \u2014 the whole thing is unrepeatable, a performance that dissolves the boundary between physical and digital before those words meant anything. The obsessive restriction is the whole point.",
+        "url": "https://www.pierrehebert.com/en/filmography/vinyl-requiem"
       }
     ],
     "events": [
       {
-        "name": "Tuan Andrew Nguyen: Sacred Forest / R\u1eebng Thi\u00eang",
-        "venue": "Norr Cohan, 48 & 52 Walker Street, Tribeca",
-        "date_start": "2026-10-30",
-        "date_end": "2026-12-19",
-        "category": "museum",
-        "why": "Nguyen's video installations move between Vietnamese mythology, colonial memory, and ecological grief \u2014 work that uses mythology as political infrastructure and treats forest spirits as witnesses to history; the kind of show that makes the boundary between cultural system and natural system feel genuinely porous.",
-        "url": "https://norrcohan.com",
-        "date": "Oct 30 \u2013 Dec 19"
-      },
-      {
-        "name": "Leoncillo and the Soul of Clay",
-        "venue": "L\u00e9vy Gorvy Dayan, 909 Madison Avenue",
-        "date_start": "2026-11-04",
-        "date_end": "2026-12-19",
-        "category": "museum",
-        "why": "A focused look at Italian sculptor Leoncillo Leonardi, whose ceramic work dissolved figurative form into gesture and material violence \u2014 obsessive craft at the edge where medium becomes message, and largely under-seen by American audiences.",
-        "url": "https://levygorvydayan.com",
-        "date": "Nov 4 \u2013 Dec 19"
-      },
-      {
-        "name": "\u00c9liane Radigue: States of Listening",
-        "venue": "Dia Chelsea, 537 West 22nd Street",
-        "date_start": "2026-12-04",
-        "date_end": "2027-03-01",
+        "name": "Sound On: Steve Reich at 90",
+        "venue": "David Geffen Hall at Lincoln Center, New York, NY",
+        "date_start": "2026-12-08",
+        "date_end": "2026-12-08",
         "category": "concert",
-        "why": "Co-organized with Blank Forms, this re-stages Radigue's pulsating 1970s sonic feedback installations with live synthesizer and acoustic performances \u2014 the room itself becomes the instrument, and the feedback loop is both the subject and the medium.",
-        "url": "https://www.diaart.org/program/exhibitions-projects/eliane-radigue-states-of-listening",
-        "date": "Dec 4 \u2013 Mar 1"
+        "why": "The NY Philharmonic performs Clapping Music, Double Sextet, and Tehillim in one evening to mark Reich's 90th \u2014 the founding document of minimalism as a feedback system, live, with full orchestra and Synergy Vocals.",
+        "url": "https://www.lincolncenter.org/lincoln-center-at-home/article/sound-on-steve-reich-at-90",
+        "date": "Tue, Dec 8"
       },
       {
         "name": "Marina Abramovi\u0107: Balkan Erotic Epic",
-        "venue": "Park Avenue Armory, 643 Park Avenue, Manhattan",
+        "venue": "Park Avenue Armory, 643 Park Avenue, New York, NY",
         "date_start": "2026-12-08",
         "date_end": "2026-12-20",
         "category": "museum",
-        "why": "A four-hour, 13-scene durational performance \u2014 North American premiere \u2014 drawing on Balkan ritual, mythology, and eroticism as spiritual force, with 50 dancers, musicians, and singers occupying the Armory's vast drill hall; the daytime installation (Dec 9\u201319) gives you the set, sculptures, and film works without the full performance commitment.",
-        "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
+        "why": "The North American premiere of Abramovi\u0107's largest-scale performance to date fills the Wade Thompson Drill Hall with performance, film, animation, and sculpture \u2014 ritual, mythology, and the body as system, at a scale that only the Armory can hold.",
+        "url": "https://www.armoryonpark.org",
         "date": "Dec 8\u201320"
       },
       {
-        "name": "Virgil Abloh: The Codes",
-        "venue": "The Shed, 545 West 30th Street, Hudson Yards",
-        "date_start": "2026-12-10",
-        "date_end": "2027-01-18",
+        "name": "Tuan Andrew Nguyen: Sacred Forest / R\u1eebng Thi\u00eang",
+        "venue": "Norr Cohan, 48 & 52 Walker Street, New York, NY",
+        "date_start": "2026-12-08",
+        "date_end": "2026-12-19",
         "category": "museum",
-        "why": "Nearly 1,000 archive objects across 28,000 sq ft \u2014 fashion, architecture, music, design \u2014 including a rebuilt recreation of Abloh's Paris office and an interactive media lab where you can open his raw design files; the whole show is built around his open-source creative philosophy, which makes it less retrospective and more a live argument about process.",
-        "url": "https://www.theshed.org/program",
-        "date": "Dec 10 \u2013 Jan 18"
+        "why": "A film shot in Qu\u1ea3ng Tr\u1ecb province with the Bru-V\u00e2n Ki\u1ec1u community, in which the spirit of a rare saola guides a child through a landscape of unexploded ordnance \u2014 and the sculptures surrounding it are made from the leftover war material itself; image, object, and history fused into a single system.",
+        "url": "https://norrcohan.com",
+        "date": "Dec 8\u201319"
+      },
+      {
+        "name": "Yo La Tengo: 8 Nights of Hanukkah",
+        "venue": "Bowery Ballroom, 6 Delancey Street, New York, NY",
+        "date_start": "2026-12-08",
+        "date_end": "2026-12-11",
+        "category": "concert",
+        "why": "Their 19th annual residency is one of New York's last true rituals \u2014 different setlist, different surprise guests, different openers every night; a living proof that constraint and repetition can keep generating something new.",
+        "url": "https://matadorrecords.com/blogs/news/yo-la-tengo-hanukkah-2026",
+        "date": "Dec 8\u201311"
+      },
+      {
+        "name": "Virgil Abloh: The Codes",
+        "venue": "The Shed, 545 West 30th Street, New York, NY",
+        "date_start": "2026-12-10",
+        "date_end": "2026-12-22",
+        "category": "museum",
+        "why": "Nearly 1,000 archive objects across 28,000 sq ft, including a rebuilt recreation of his Paris studio and an interactive media lab where you can open his raw design files \u2014 not a hagiography, but a genuine argument about process, mythology, and design as open-source culture.",
+        "url": "https://theshed.org",
+        "date": "Dec 10\u201322"
       }
     ]
   },
-  "trial_sources": [
-    {
-      "name": "Global Inequality and More 3.0 \u2014 Branko Milanovic",
-      "feed_url": "https://branko2f7.substack.com/feed",
-      "why": "A World Bank economist turned sharp independent analyst, Milanovic writes with rare empirical depth on geopolitics, global power shifts, and the political economy of inequality \u2014 exactly the signal-over-noise lens this reader wants on current events that actually matter."
-    },
-    {
-      "name": "Digital Native \u2014 Rex Woodbury",
-      "feed_url": "https://www.digitalnative.tech/feed",
-      "why": "Weekly long-form essays on how technology reshapes human behavior \u2014 covering taste formation, meme culture, social software, AI aesthetics, and youth identity \u2014 hitting almost every 'soft' interest cluster in this reader's profile."
-    },
-    {
-      "name": "Longevity Lifehacks",
-      "feed_url": "https://longevitylifehacks.substack.com/feed",
-      "why": "A research-first Substack that translates primary longevity science \u2014 peptides, stem cells, mitochondrial biology, epigenetic reprogramming \u2014 into credible, protocol-grounded writing without the hype of mainstream wellness content."
-    }
-  ]
+  "trial_sources": []
 }
