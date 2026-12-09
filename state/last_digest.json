@@ -1,95 +1,118 @@
 {
   "digest": {
-    "intro": "Math may have broken; the planet is being scanned; surveillance creeps forward.",
+    "intro": "Two structural ruptures, one obsessive craftsman, and a universe turned texture.",
     "sections": [
       {
         "heading": "World",
         "items": [
           {
-            "title": "Iran, China, and the Architecture of Sanctions Evasion",
-            "source": "Just Security",
-            "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/",
-            "blurb": "Chinese engineers traveled to Iran to install precision-casting equipment at a U.S.-sanctioned aerospace firm tied to Iran's armed forces \u2014 while the Treasury simultaneously removed eight Iranian-linked tankers from its sanctions list. The day's Iran coverage is a case study in how pressure campaigns hollow out: Tucker Carlson is interviewing the foreign minister, the nuclear trust gap is being relitigated publicly, and the infrastructure of evasion quietly expands.",
+            "title": "AfD Takes Executive Power in Germany \u2014 The Postwar Firewall Is Gone",
+            "source": "Euronews / multiple outlets",
+            "url": "https://www.euronews.com/video/2026/12/09/latest-news-bulletin-december-9th-2026-midday",
+            "blurb": "For the first time since World War II, the AfD holds governing executive power in a German state \u2014 Saxony-Anhalt. The 'firewall' that every other party had maintained against coalition with them has cracked, and this is the kind of precedent that doesn't un-set itself.",
             "tags": [
               "geopolitics",
+              "europe",
+              "far-right"
+            ]
+          },
+          {
+            "title": "Houthis Hit Riyadh's Kingdom Tower; US Threatens Iran with 'Devastating Response'",
+            "source": "Intelligence Original / Reuters",
+            "url": "https://intelligenceoriginal.com/2026/12/09/intelligence-briefing-9-december-2026-ai-cybersecurity-china-nato-global-security",
+            "blurb": "The Houthis striking the Kingdom Tower \u2014 Saudi Arabia's most visible landmark \u2014 marks a new phase of symbolic escalation, while Washington is simultaneously freezing Iranian elites' overseas assets. The briefing notes these threads are being treated as instruments of coordinated geopolitical pressure, not separate crises.",
+            "tags": [
+              "middle east",
+              "escalation",
+              "geopolitics"
+            ]
+          },
+          {
+            "title": "Iran Has No Oil Tankers at Sea \u2014 First Time Since ~1900",
+            "source": "WORLD Radio / Treasury Secretary Bessent",
+            "url": "https://wng.org/podcasts/wednesday-morning-news-december-9-2026-1796749625",
+            "blurb": "Treasury Secretary Bessent's framing is the number worth holding: Iran currently has zero oil tankers on the water, a condition not seen since the early 20th century. That single metric is the structural backdrop for everything happening in the Gulf right now \u2014 the Houthi strikes, the asset freezes, the US warnings.",
+            "tags": [
               "iran",
-              "sanctions"
+              "sanctions",
+              "energy"
             ]
           },
           {
-            "title": "The EU Is Sneaking Chat Control Through the Backdoor",
-            "source": "Thomas Fazi / Substack",
-            "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-            "blurb": "After years of public opposition \u2014 hundreds of thousands of petition signatures, open letters from cybersecurity experts, multiple Parliament votes \u2014 the EU Commission and Council are moving to make Chat Control permanent via a leaked draft that would let an independent administrative authority issue mass-scanning orders without a court order. The mechanism is clever: frame it as child protection, make scanning 'voluntary,' exempt end-to-end encryption for now, and define the perimeter broadly enough to expand later. The infrastructure, once built, doesn't stay narrow.",
+            "title": "Afghanistan-Pakistan Airstrikes \u2014 Two Nuclear States, Badly Underreported",
+            "source": "Reuters",
+            "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-9th-060032159.html",
+            "blurb": "Afghanistan claims 24 Pakistani killed in cross-border strikes following an attack on a Barrick mining operation; Pakistan has floated Indian involvement through Taliban links. Two nuclear-armed states trading airstrikes is receiving a fraction of the coverage it warrants.",
             "tags": [
-              "surveillance",
-              "EU",
-              "policy"
+              "south asia",
+              "conflict",
+              "nuclear"
             ]
           }
         ]
       },
       {
-        "heading": "The math singularity question",
+        "heading": "Tools and perception",
         "items": [
           {
-            "title": "Donald Knuth Near the End",
-            "source": "oblomovka.com",
-            "url": "https://www.oblomovka.com/wp/2026/12/03/donald-knuth-near-the-end/",
-            "blurb": "At his annual Christmas lecture, Knuth \u2014 who has been building TAOCP since 1962 \u2014 said that after September 1st it became hard to distinguish AI's error-finding work from \"the best graduate student I've ever had,\" and concluded: \"I can only conclude that thinking isn't as hard as we thought it was.\" He called a moratorium on errata submissions because he'd never catch up. He still refuses to use AI himself \u2014 \"I don't want my brain to rot\" \u2014 and the tension between those two positions is the whole thing.",
+            "title": "Nano Banana 3: Native Transparency, Layers, and Hex-Exact Color from Google's New Image Model",
+            "source": "Google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "blurb": "The workflow shift here is real: Nano Banana 3 outputs images with native transparent backgrounds, can decompose a flat image into separate layers (background, objects, text) while filling in the occluded content behind each one, and accepts exact hex codes for recoloring. 'Swap a poster headline without breaking the layout' or 'move a product while lighting adjusts automatically' \u2014 these are compositing operations, not prompting.",
             "tags": [
-              "AI",
-              "mathematics",
-              "craft"
+              "image generation",
+              "tools",
+              "creative workflow"
             ]
           },
           {
-            "title": "Alp\u00f6ge Claims ABC, Vojta, Riemann, and 38 More \u2014 With Sorry Placeholders",
-            "source": "University of Waterloo",
-            "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements",
-            "blurb": "The archive behind last night's claim contains 41 Lean 4 files and 7,424 lines \u2014 but every single proof closes with `sorry`, Lean's placeholder for a missing proof. So what exists right now is 41 precisely stated theorems, not proofs: the statements of ABC, effective Mordell, Vojta, and a candidate proof of the Riemann hypothesis, all carefully formalized but unverified. The University of Waterloo write-up translates each into readable notation and is the right place to understand what's actually being claimed before the community has time to digest the eventual proofs.",
+            "title": "Vega: Niantic Builds an AI That Turns Photos Into Accurate, Updating 3D Maps of the Physical World",
+            "source": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+            "blurb": "Vega ingests images, drone footage, and sensor data and outputs a neural map \u2014 a representation that knows where objects actually are, not where they plausibly might be, which is the hallucination problem that makes world models unreliable for robotics. The framing from Niantic Spatial: 'This isn't a hallucination of what could be.' The physical/digital boundary, taken seriously as an engineering problem.",
             "tags": [
-              "mathematics",
-              "AI",
-              "number theory"
-            ]
-          },
-          {
-            "title": "Woit: What the Math Singularity Actually Looks Like",
-            "source": "Not Even Wrong",
-            "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
-            "blurb": "In three weeks: claimed proofs of the Riemann hypothesis, a smooth Poincar\u00e9 disproof from OpenAI, anonymous resolution of singularities, and now Alp\u00f6ge's list. Peter Woit's sharp observation is that the singularity, in practice, looks like \"cryptic posts on X surrounded by an immense sea of garbage\" \u2014 not a legible superintelligence but an opaque one, where almost all humans are locked out until someone translates the Lean dumps into readable mathematics. He doesn't dismiss the claims; he points out we're in a regime nobody actually predicted.",
-            "tags": [
-              "mathematics",
-              "AI",
-              "skepticism"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "The physical world as computable layer",
-        "items": [
-          {
-            "title": "Vega: Niantic Spatial's Foundation Model for the Real World",
-            "source": "Niantic Spatial",
-            "url": "https://www.nianticspatial.com/blog/vega",
-            "blurb": "Vega reconstructed a 15-billion-Gaussian splat of San Francisco with street-level detail over a single weekend, and maps a 25-acre drone survey in under two minutes on one GPU. The key distinction from generative world models: no hallucination tolerance \u2014 robots need to know exactly where things are, not where they plausibly might be. This is the company that mapped the planet for Pok\u00e9mon Go now deploying that spatial graph as infrastructure for machines.",
-            "tags": [
-              "spatial AI",
-              "3D",
+              "spatial computing",
+              "3d",
               "physical-digital"
             ]
           },
           {
-            "title": "A Drone That Navigates by Silk Moth Antenna",
-            "source": "Hackaday",
-            "url": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/",
-            "blurb": "Researchers grafted actual silk moth antennae onto a quadcopter, wired the neural pathways into electroantennography sensors, and used the differential signal between the two antennae to track pheromone sources \u2014 essentially turning the drone into a giant, ungainly male silk moth. The goal isn't to keep using real antennae but to understand the biological signal-processing well enough to build synthetic equivalents. Biology as sensor, not metaphor.",
+            "title": "Stealth Is So Much Weirder Than I Thought\u2026",
+            "source": "Veritasium (YouTube)",
+            "url": "https://www.youtube.com/watch?v=A_5xGnBny0k",
+            "blurb": "Veritasium goes deep on radar invisibility \u2014 the physics of how shape, material, and signal interact in ways that are genuinely counterintuitive, well beyond 'flat surfaces scatter radar.' This is the channel at its best: a system hidden in plain sight, explained from first principles rather than military aesthetics.",
             "tags": [
-              "hardware",
-              "biomimicry",
-              "sensing"
+              "physics",
+              "systems",
+              "military tech"
+            ],
+            "thumbnail": "https://i2.ytimg.com/vi/A_5xGnBny0k/hqdefault.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Mind and scale",
+        "items": [
+          {
+            "title": "Donald Knuth, Near the End, Concludes: 'Thinking Isn't as Hard as We Thought It Was'",
+            "source": "LessWrong / Hacker News",
+            "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+            "blurb": "Knuth \u2014 the man who spent 60 years going unreasonably deep on the art of computing \u2014 told an audience that since September, AI has become indistinguishable from his best graduate student, and that he now suspects 'intelligence is only a matter of knowing so many things... more a matter of scale than people like me thought.' He also called a moratorium on errata submissions for his books because he could no longer keep up. When the craftsman's craftsman says this, it lands differently than when anyone else does.",
+            "tags": [
+              "ai",
+              "knowledge",
+              "craft"
+            ]
+          },
+          {
+            "title": "The OpenRouter State of AI 2026: Agents Went from 19% to 79% of All Tokens in Under a Year",
+            "source": "OpenRouter",
+            "url": "https://openrouter.ai/state-of-ai/2026",
+            "blurb": "The view from the routing layer that sees all traffic: in the last week of November 2026, 250 trillion tokens flowed through OpenRouter \u2014 more than the entire prior year combined. The driving factor is autonomous agents, which now send 79% of all tokens (up from 19% in December 2025), and whose average request carries 86,200 tokens versus ~3,500 for a human \u2014 a 24\u00d7 gap that is reshaping how models are priced and optimized.",
+            "tags": [
+              "ai",
+              "agents",
+              "infrastructure"
             ]
           }
         ]
@@ -98,51 +121,61 @@
         "heading": "Off the map",
         "items": [
           {
-            "title": "Talking Gloves for the Deaf and Blind (1917)",
-            "source": "The Public Domain Review",
-            "url": "https://publicdomainreview.org/collection/talking-gloves",
-            "blurb": "Before the end of World War I, American lawyer Harold T. Clark \u2014 anticipating that tens of thousands of soldiers would return with hearing and vision loss \u2014 designed a haptic encoding system built into a glove, as an alternative communication channel for those who could neither sign nor speak. With a deaf mother and blind grandfather, he was designing from proximity, not abstraction. It's a 1917 attempt to solve the same problem as today's haptic interfaces: making information legible through touch alone.",
+            "title": "Rocks Remember Their Stress \u2014 and It Makes Them Stronger",
+            "source": "Nautilus",
+            "url": "https://nautil.us/rocks-remember-their-stress-and-it-makes-them-more-resilient-1287459/",
+            "blurb": "Researchers outfitted two watermelon-sized boulders with microphones sensitive enough to capture the sound of individual microcracks, left them outside for up to three years, then brought them back to the lab to heat and stress-test them. Boulders that had already been thermally stressed in the field cracked less under the lab heat \u2014 geological material retains mechanical memory from past loading and becomes more resilient because of it. The concept that matter itself can be 'prepared' by prior stress is the kind of frame that leaks into how you think about fabrication, biological systems, and structure generally.",
             "tags": [
-              "haptics",
-              "history",
-              "communication"
+              "geology",
+              "materials",
+              "systems thinking"
             ]
           },
           {
-            "title": "[VIDEO] Tearing Down the New Formlabs Printer From the Inside",
-            "source": "YouTube \u2014 Stuff Made Here",
-            "url": "https://www.youtube.com/watch?v=Om5BiG1LgKI",
-            "blurb": "Stuff Made Here goes back to his old job specifically to disassemble Formlabs' latest hardware \u2014 the kind of access that turns a teardown into actual manufacturing truth-telling rather than speculative commentary. The channel's signature is obsessive depth on one narrow thing, with no patience for the usual PR framing.",
+            "title": "The War Thunder Forum Is Closing \u2014 And With It, the Only Place Where Players Cited Classified Military Documents to Win Arguments",
+            "source": "War Thunder",
+            "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+            "blurb": "The War Thunder forum became an accidental archive of leaked classified military specifications because players, in the heat of arguments about tank armor and missile performance, would post actual restricted documents as receipts. As of February, it's gone \u2014 all posts deleted. A genuinely irreplaceable internet artifact, closing not with a bang but with a migration-to-Discord announcement.",
             "tags": [
-              "fabrication",
-              "hardware",
-              "teardown"
-            ],
-            "thumbnail": "https://i4.ytimg.com/vi/Om5BiG1LgKI/hqdefault.jpg"
+              "internet culture",
+              "community",
+              "games"
+            ]
+          },
+          {
+            "title": "NASA's Roman Telescope: 100\u00d7 Hubble's Field of View, Unveiled This Week",
+            "source": "Colossal / NASA",
+            "url": "https://www.thisiscolossal.com/2026/12/nasa-nancy-grace-roman-telescope-first-images/",
+            "blurb": "Seven first images released at the American Geophysical Union meeting this week \u2014 the Carina Nebula Complex, the Milky Way core, a dwarf satellite galaxy, a galaxy cluster. At 100\u00d7 Hubble's field of view in a single frame, the universe stops being a collection of objects and starts becoming a texture. Worth opening full-screen.",
+            "tags": [
+              "space",
+              "imaging",
+              "visual"
+            ]
           }
         ]
       }
     ],
     "facts": [
       {
-        "fact": "Niantic's Vega model reconstructed a 15-billion-Gaussian-splat of San Francisco with street-level detail in a single weekend, on available hardware.",
-        "url": "https://www.nianticspatial.com/blog/vega"
+        "fact": "Iran currently has zero oil tankers at sea \u2014 a condition not seen since the early 20th century, according to Treasury Secretary Bessent.",
+        "url": "https://wng.org/podcasts/wednesday-morning-news-december-9-2026-1796749625"
       },
       {
-        "fact": "All 41 files in Alp\u00f6ge's claimed proof archive close with the Lean 4 keyword `sorry` \u2014 the language's built-in placeholder for a missing proof \u2014 meaning the released archive contains only statements, not proofs.",
-        "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements"
+        "fact": "OpenRouter processed 250 trillion tokens in a single week in late November 2026 \u2014 more than the entire year from December 2024 through November 2025.",
+        "url": "https://openrouter.ai/state-of-ai/2026"
       },
       {
-        "fact": "Pigeons following another pigeon's gaze detected a predator up to five times faster than those who didn't, with social gaze-transmission accounting for 28% of all predator detections in the study.",
-        "url": "https://nautil.us/how-pigeons-warn-each-other-of-danger-with-just-a-glance-1287440/"
+        "fact": "Donald Knuth has called a permanent moratorium on errata submissions for his books after AI-assisted readers found errors faster than he could process them.",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
       },
       {
-        "fact": "Donald Knuth called a moratorium on errata submissions for The Art of Computer Programming after AI began finding errors faster than he could process them \u2014 saying he'd \"never be able to catch up.\"",
-        "url": "https://www.oblomovka.com/wp/2026/12/03/donald-knuth-near-the-end/"
+        "fact": "War Thunder players have repeatedly leaked real classified military documents on the game's forum to settle arguments about vehicle performance \u2014 and the entire forum, including those posts, will be deleted in February.",
+        "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315"
       },
       {
-        "fact": "The EU's leaked Chat Control draft would allow an independent administrative authority to issue mass-scanning orders for private messages without requiring a court order, as long as part of a provider's service has been used for child sexual abuse.",
-        "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance"
+        "fact": "Rocks stressed by repeated heating and cooling develop microcracks that paradoxically make them more resistant to the next thermal stress event \u2014 researchers confirmed this by literally listening to boulders crack for up to three years.",
+        "url": "https://nautil.us/rocks-remember-their-stress-and-it-makes-them-more-resilient-1287459/"
       }
     ],
     "make_something": null,
@@ -151,74 +184,74 @@
         "medium": "film",
         "title": "Sans Soleil",
         "creator": "Chris Marker",
-        "why": "A film-essay that moves like a mind thinking out loud \u2014 Tokyo ritual, West African ceremony, Icelandic memory \u2014 building a theory of images and time that never announces itself as such. The edit IS the argument. If you're making things at the intersection of memory, systems, and perception, this one rewires something.",
+        "why": "A film-essay that refuses every genre \u2014 part travel doc, part philosophy, part hallucination \u2014 built entirely around the gap between memory, image, and time. Marker's narrator reads letters from a cameraman moving between Japan, Guinea, and the editing room; it ends with a meditation on a machine that converts images into electronic memory. For someone who works across physical/digital space and thinks about how systems encode experience, this one rewires something.",
         "url": "https://letterboxd.com/film/sans-soleil/"
       },
       {
         "medium": "art",
-        "title": "Homosapiens (The Series)",
-        "creator": "Peter Fischli & David Weiss",
-        "why": "Fischli/Weiss spent decades making deadpan objects that look like they're barely holding it together \u2014 polychrome polyurethane replicas of studio detritus so perfect they short-circuit your reality-testing. Their entire practice is a question about how the hand, the material, and the idea exist in a loop \u2014 which maps directly onto anyone building things across physical and digital registers.",
-        "url": "https://www.hauserwirth.com/artists/8/peter-fischli-david-weiss/overview"
+        "title": "Sacred Forest / R\u1eebng Thi\u00eang",
+        "creator": "Tuan Andrew Nguyen",
+        "why": "Kinetic sculptures made from reclaimed 57mm artillery shells hang ceiling-high like a forest; beneath them, a 4K film follows an eight-year-old girl through a landscape still laced with unexploded ordnance, guided by the spirit of a near-extinct animal. War remnants transmuted into animist objects \u2014 the physical carrying an invisible historical charge \u2014 this is exactly the kind of work where material, mythology, and deep time collapse into one another.",
+        "url": "https://www.norrcohan.com/gallery-exhibitions/tuan-andrew-nguyen4"
       },
       {
         "medium": "music",
-        "title": "Koyaanisqatsi (Original Soundtrack)",
-        "creator": "Philip Glass",
-        "why": "Glass built a score that is structurally inseparable from Reggio's images \u2014 the music doesn't describe the footage, it generates the system the footage runs inside. When a piece of generative or time-based work needs to feel inevitable rather than decorative, this is the template that keeps proving itself.",
-        "url": "https://www.youtube.com/watch?v=ykgcrJIECKU"
+        "title": "Vespertine",
+        "creator": "Bj\u00f6rk",
+        "why": "A complete world built from microscopic sound sources \u2014 music boxes, harps, clicking beetles, choirs buried under snow \u2014 where the system is the feeling. The production logic is as obsessive as the emotion it carries, and the album rewards the same attention you'd give a complex generative patch or a physical installation. If you haven't sat with it in a while, it hits differently once you've built things yourself.",
+        "url": "https://bjork.com/music/vespertine/"
       }
     ],
     "events": [
-      {
-        "name": "Tuan Andrew Nguyen: Sacred Forest / R\u1eebng Thi\u00eang",
-        "venue": "Norr Cohan, 48 & 52 Walker Street",
-        "date_start": "2026-10-30",
-        "date_end": "2026-12-19",
-        "category": "museum",
-        "why": "Kinetic sculptures made from reclaimed 57mm artillery shells hang from the ceiling like a forest, alongside a 4K film following an eight-year-old girl whose parents clear unexploded ordnance \u2014 war's material residue transformed into objects of animist listening; exactly the kind of unreasonably deep, ethically and formally precise work you don't see enough of.",
-        "url": "https://www.norrcohan.com/exhibitions/tuan-andrew-nguyen4",
-        "date": "Oct 30 \u2013 Dec 19"
-      },
       {
         "name": "Marina Abramovi\u0107: Balkan Erotic Epic",
         "venue": "Park Avenue Armory, 643 Park Avenue",
         "date_start": "2026-12-08",
         "date_end": "2026-12-20",
         "category": "museum",
-        "why": "North American premiere of Abramovi\u0107's largest-scale work to date \u2014 a four-hour free-roaming durational piece across 13 scenes drawn from Balkan ritual and mythology, with nearly 50 performers; the body as system, ceremony as feedback loop, presented at scale in the Armory's drill hall.",
-        "url": "https://www.armoryonpark.org/season-events/2026-season/balkan-erotic-epic/",
+        "why": "Abramovi\u0107 staging her 2005 film-and-ritual work at the Armory's Veterans Room \u2014 erotic folk ritual as spiritual system, made stranger by the military-ceremonial space it's occupying.",
+        "url": "https://www.armoryonpark.org",
         "date": "Dec 8\u201320"
       },
       {
-        "name": "Virgil Abloh: The Codes",
-        "venue": "The Shed, 545 West 30th Street",
-        "date_start": "2026-12-10",
-        "date_end": "2027-01-18",
+        "name": "Tuan Andrew Nguyen: Sacred Forest / R\u1eebng Thi\u00eang",
+        "venue": "Norr Cohan, 48 & 52 Walker Street, TriBeCa",
+        "date_start": "2026-12-09",
+        "date_end": "2026-12-19",
         "category": "museum",
-        "why": "Nearly 1,000 archive objects across 28,000 sq ft, including a rebuilt recreation of Abloh's Paris studio and an interactive media lab opening his raw design files to visitors \u2014 less hagiography, more a structural argument about process-as-product and open-source creativity as cultural philosophy.",
+        "why": "Kinetic sculpture from reclaimed Vietnam War artillery shells suspended like a forest canopy, anchored by a new film shot with a bomb-disposal community in Qu\u1ea3ng Tr\u1ecb \u2014 material that carries history in its body, not just its subject matter.",
+        "url": "https://www.norrcohan.com/gallery-exhibitions/tuan-andrew-nguyen4",
+        "date": "Dec 9\u201319"
+      },
+      {
+        "name": "Virgil Abloh: The Codes",
+        "venue": "The Shed, 545 West 30th Street, Hudson Yards",
+        "date_start": "2026-12-10",
+        "date_end": "2026-12-23",
+        "category": "museum",
+        "why": "Nearly 1,000 archive objects across 28,000 sq ft, including a rebuilt recreation of Abloh's Paris office and an interactive media lab that opens his raw design files to visitors \u2014 a show explicitly about process and open-source creative thinking, not just object-worship.",
         "url": "https://theshed.org",
-        "date": "Dec 10 \u2013 Jan 18"
+        "date": "Dec 10\u201323"
       },
       {
-        "name": "Guggenheim Rotunda Holiday Concert",
-        "venue": "Solomon R. Guggenheim Museum",
-        "date_start": "2026-12-13",
+        "name": "Not-A-Normal Holiday Show",
+        "venue": "Iron 23, 68 West 23rd Street, Chelsea",
+        "date_start": "2026-12-11",
         "date_end": "2026-12-13",
-        "category": "concert",
-        "why": "Metropolitan Opera Chorus performing inside the spiral \u2014 the architecture is explicitly part of the acoustic and spatial experience, which is a rare thing in a concert setting.",
-        "url": "https://www.guggenheim.org",
-        "date": "Sun, Dec 13"
+        "category": "popup",
+        "why": "150+ independent designers, vintage sellers, and makers across two floors \u2014 a genuinely scrappy alternative market with real visual culture density, the kind of thing where you stumble across someone who went unreasonably deep on one material or process.",
+        "url": "https://www.vibenyctours.com/post/nyc-december-2026-events-calendar",
+        "date": "Dec 11\u201313"
       },
       {
-        "name": "Ippodo Gallery: Strata \u2014 Seven Voices in Japanese Clay",
-        "venue": "Ippodo Gallery, Tribeca",
-        "date_start": "2026-12-17",
-        "date_end": "2026-12-22",
-        "category": "popup",
-        "why": "Seven Japanese ceramic artists, one material pushed in seven directions \u2014 a tight, low-noise show about what obsessive material constraint does to form.",
-        "url": "https://bronder.nyc/gallery/",
-        "date": "Dec 17\u201322"
+        "name": "esperanza spalding \u2014 Live at Zankel Hall",
+        "venue": "Zankel Hall, Carnegie Hall, 881 Seventh Avenue",
+        "date_start": "2026-12-18",
+        "date_end": "2026-12-18",
+        "category": "concert",
+        "why": "spalding performing with contemporary dance and spoken contributions \u2014 a genuinely category-blurring event from someone who has always used music as a vehicle for something bigger than a setlist.",
+        "url": "https://www.theinteriorreview.com/story/2026/11/27/this-and-that-events-parties-and-things-to-do-in-nyc-in-december-2026-with-free-events",
+        "date": "Fri, Dec 18"
       }
     ]
   },

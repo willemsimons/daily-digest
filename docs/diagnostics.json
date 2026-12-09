@@ -1,5 +1,5 @@
 {
-  "feeds": 72,
+  "feeds": 73,
   "mined": 52,
   "videos": 7,
   "video_titles": [
@@ -12,18 +12,21 @@
     "Take another look: Magritte"
   ],
   "supplemental": false,
-  "final_items": 9,
+  "final_items": 12,
   "final_sources": [
-    "Hackaday",
-    "Just Security",
-    "Niantic Spatial",
-    "Not Even Wrong",
-    "The Public Domain Review",
-    "Thomas Fazi / Substack",
-    "University of Waterloo",
-    "YouTube \u2014 Stuff Made Here",
-    "oblomovka.com"
+    "Colossal / NASA",
+    "Euronews / multiple outlets",
+    "Google",
+    "Intelligence Original / Reuters",
+    "LessWrong / Hacker News",
+    "MIT Technology Review",
+    "Nautilus",
+    "OpenRouter",
+    "Reuters",
+    "Veritasium (YouTube)",
+    "WORLD Radio / Treasury Secretary Bessent",
+    "War Thunder"
   ],
   "had_video": true,
-  "run_at": "2026-12-08T22:36:24.833447+00:00"
+  "run_at": "2026-12-09T11:39:13.551760+00:00"
 }
