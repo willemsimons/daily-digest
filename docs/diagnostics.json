@@ -1,32 +1,28 @@
 {
-  "feeds": 73,
+  "feeds": 80,
   "mined": 52,
   "videos": 7,
   "video_titles": [
+    "What produces most of the oxygen on Earth?",
     "Stealth is so much weirder than I thought...",
     "This gemstone contains one of Earth's most dangerous minerals",
-    "Why do astronauts on the International Space Station float?",
     "I went back to my old job to tear down their new 3D printer",
     "We Can See Forces Now",
     "Easily understand two-photon microscopy with this unique \"mesoscope\"",
     "Take another look: Magritte"
   ],
   "supplemental": false,
-  "final_items": 12,
+  "final_items": 9,
   "final_sources": [
-    "Colossal / NASA",
-    "Euronews / multiple outlets",
-    "Google",
-    "Intelligence Original / Reuters",
-    "LessWrong / Hacker News",
-    "MIT Technology Review",
-    "Nautilus",
-    "OpenRouter",
-    "Reuters",
-    "Veritasium (YouTube)",
-    "WORLD Radio / Treasury Secretary Bessent",
-    "War Thunder"
+    "10 Things Global News",
+    "Chris Soghoian",
+    "Facebook Research / GitHub",
+    "Hackaday",
+    "Public Domain Review",
+    "TorrentFreak",
+    "US News America",
+    "Weight Space Labs"
   ],
-  "had_video": true,
-  "run_at": "2026-12-09T11:39:13.551760+00:00"
+  "had_video": false,
+  "run_at": "2026-12-10T11:40:06.827369+00:00"
 }
