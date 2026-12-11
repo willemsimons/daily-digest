@@ -1,28 +1,31 @@
 {
-  "feeds": 80,
-  "mined": 52,
-  "videos": 7,
+  "feeds": 77,
+  "mined": 51,
+  "videos": 9,
   "video_titles": [
     "What produces most of the oxygen on Earth?",
     "Stealth is so much weirder than I thought...",
     "This gemstone contains one of Earth's most dangerous minerals",
     "I went back to my old job to tear down their new 3D printer",
+    "New Aerogel Pumps Air",
     "We Can See Forces Now",
     "Easily understand two-photon microscopy with this unique \"mesoscope\"",
+    "Merry-go-round by Mark Gertler (1916)",
     "Take another look: Magritte"
   ],
   "supplemental": false,
   "final_items": 9,
   "final_sources": [
-    "10 Things Global News",
-    "Chris Soghoian",
-    "Facebook Research / GitHub",
-    "Hackaday",
-    "Public Domain Review",
-    "TorrentFreak",
-    "US News America",
-    "Weight Space Labs"
+    "Aeon",
+    "Aeon Video",
+    "Anadolu Agency",
+    "Anthropic Alignment Science",
+    "Colossal",
+    "Google DeepMind",
+    "Robin Sloan",
+    "dera.page",
+    "eaton-works.com"
   ],
-  "had_video": false,
-  "run_at": "2026-12-10T11:40:06.827369+00:00"
+  "had_video": true,
+  "run_at": "2026-12-11T11:38:48.307580+00:00"
 }
