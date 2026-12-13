@@ -1,5 +1,5 @@
 {
-  "feeds": 67,
+  "feeds": 55,
   "mined": 47,
   "videos": 9,
   "video_titles": [
@@ -16,16 +16,16 @@
   "supplemental": false,
   "final_items": 9,
   "final_sources": [
-    "Great Art Explained (YouTube)",
-    "aa.com.tr",
-    "cryptography-letter.ai",
-    "danshapiro.com",
-    "impidev.substack.com / neilmacintyre.com",
-    "martyau79.substack.com",
-    "moreisdifferent.blog",
-    "nautil.us",
-    "rdui.app"
+    "Ars Technica",
+    "Casey Handmer / science.caseyhandmer.com",
+    "FDA / Science Bites",
+    "GitHub / OpenAI Math",
+    "MIT / Andrew Sutherland",
+    "The Guardian via NewsBreak",
+    "TinkerDifferent / Hacker News",
+    "US News America",
+    "YouTube / Steve Mould"
   ],
   "had_video": true,
-  "run_at": "2026-12-12T11:38:50.537989+00:00"
+  "run_at": "2026-12-13T11:38:58.544509+00:00"
 }
