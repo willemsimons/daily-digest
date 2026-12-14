@@ -1,7 +1,7 @@
 {
-  "feeds": 55,
-  "mined": 47,
-  "videos": 9,
+  "feeds": 36,
+  "mined": 54,
+  "videos": 8,
   "video_titles": [
     "What produces most of the oxygen on Earth?",
     "Stealth is so much weirder than I thought...",
@@ -10,22 +10,19 @@
     "A Pump With No Moving Parts",
     "We Can See Forces Now",
     "Easily understand two-photon microscopy with this unique \"mesoscope\"",
-    "Merry-go-round by Mark Gertler (1916)",
-    "Take another look: Magritte"
+    "Merry-go-round by Mark Gertler (1916)"
   ],
   "supplemental": false,
-  "final_items": 9,
+  "final_items": 7,
   "final_sources": [
-    "Ars Technica",
-    "Casey Handmer / science.caseyhandmer.com",
-    "FDA / Science Bites",
-    "GitHub / OpenAI Math",
-    "MIT / Andrew Sutherland",
-    "The Guardian via NewsBreak",
-    "TinkerDifferent / Hacker News",
-    "US News America",
-    "YouTube / Steve Mould"
+    "10 Things Global News",
+    "PMC / bioRxiv preprint",
+    "Quesma / Hacker News",
+    "Reuters / Longbridge Debrief",
+    "Sid.ai Research",
+    "Simon Willison's Weblog",
+    "colo.to / Hacker News"
   ],
-  "had_video": true,
-  "run_at": "2026-12-13T11:38:58.544509+00:00"
+  "had_video": false,
+  "run_at": "2026-12-14T11:40:50.907083+00:00"
 }

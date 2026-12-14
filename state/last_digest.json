@@ -1,95 +1,84 @@
 {
   "digest": {
-    "intro": "Two Millennium Problems fall in one week, and fraud is eating Alzheimer's science.",
+    "intro": "AI rewrites reality's substrate; Europe's supply chains burn; fermentation gets molecular.",
     "sections": [
-      {
-        "heading": "Mathematics, briefly, broke open",
-        "items": [
-          {
-            "title": "OpenAI proves the abc conjecture",
-            "source": "GitHub / OpenAI Math",
-            "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-            "blurb": "The abc conjecture \u2014 a sweeping claim about the relationship between addition and prime factorization that has resisted proof since 1985 \u2014 appears to have been cracked by an OpenAI system and formally verified in Lean. If it holds, this isn't just a math result; it's a proof that AI can operate at the frontier of human mathematics, not just assist it.",
-            "tags": [
-              "mathematics",
-              "ai",
-              "proof"
-            ]
-          },
-          {
-            "title": "The extended Riemann Hypothesis: all checks pass",
-            "source": "MIT / Andrew Sutherland",
-            "url": "https://math.mit.edu/~drew/erh/",
-            "blurb": "MIT's Andrew Sutherland independently ran verification checks on OpenAI's ERH proof \u2014 199,784 lines of Lean, built on the same machine as the abc proof, in a sandboxed environment with no network access \u2014 and every single challenge passed. The page notes carefully: whether the Lean statements say what the papers claim is a separate question, not settled by these checks. That caveat is doing a lot of work, and mathematicians will spend months on it.",
-            "tags": [
-              "mathematics",
-              "verification",
-              "ai"
-            ]
-          }
-        ]
-      },
       {
         "heading": "World",
         "items": [
           {
-            "title": "G20 Miami: Xi, Trump, Ukraine truces, and a Fed rate hike landing at once",
-            "source": "US News America",
-            "url": "https://usnewsamerica.com/the-morning-briefing-december-13-2026/",
-            "blurb": "World leaders are converging at Doral with the Fed having just hiked to 4\u20134.25% (12\u20130 vote, stocks down 3% on the week) and both Ukraine and Russia signaling holiday ceasefire willingness. MBS canceled after the Riyadh tower strike, and Iran's naval mine campaign in the Strait of Hormuz is running concurrent with all of it \u2014 the diplomatic agenda and the kinetic reality are barely in the same timezone.",
+            "title": "Serbia Munitions Blast Kills 14, Injures 1,700 \u2014 Sabotage Suspected",
+            "source": "10 Things Global News",
+            "url": "https://www.10things.news/p/10-things-global-news-14th-december",
+            "blurb": "A major explosion at a munitions factory near Belgrade has killed at least 14 people and sent roughly 1,700 to hospital \u2014 with European intelligence agencies already raising sabotage as a working hypothesis. The timing is blunt: Europe's ammunition supply chain is already stretched to near-breaking by Ukraine demand, and this factory was part of that thread. British intelligence issued a parallel warning today about escalating Russian hybrid attacks on European infrastructure, and Putin confirmed the Sarmat ICBM is now on combat duty.",
             "tags": [
               "geopolitics",
-              "g20",
-              "markets"
-            ]
-          },
-          {
-            "title": "UKAEA suspends operations after cybersecurity breach",
-            "source": "The Guardian via NewsBreak",
-            "url": "https://www.newsbreak.com/news/5067013741423-big-news-stories-overnight-sunday-december-13-2026",
-            "blurb": "The UK Atomic Energy Authority \u2014 the body running Britain's nuclear research program \u2014 has confirmed a breach severe enough to force an operational suspension. This lands against a backdrop of Russian drone campaigns targeting NATO energy infrastructure and an ongoing Iran conflict; the timing makes attribution questions immediately politically live.",
-            "tags": [
-              "security",
-              "nuclear",
-              "geopolitics"
-            ]
-          },
-          {
-            "title": "Turnkey national space programs are now for sale",
-            "source": "Ars Technica",
-            "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-            "blurb": "Umbra, a commercial radar-satellite company whose imagery verified Ukraine's strike on seven Russian strategic bombers, has started selling foreign governments not just data but entire sovereign space-radar systems. The company's sensors work through clouds and darkness, 24 hours a day \u2014 and the geopolitical implication is that ISR capability that used to require a superpower is now a line item in a medium-sized country's defense budget.",
-            "tags": [
-              "space",
-              "geopolitics",
+              "europe",
               "defense"
+            ]
+          },
+          {
+            "title": "Trump Says Putin Agreed to Holiday Ceasefire in Ukraine",
+            "source": "Reuters / Longbridge Debrief",
+            "url": "https://longbridge.com/en/news/308662860",
+            "blurb": "Trump announced that Putin has agreed to a Russia-Ukraine ceasefire for Christmas and New Year \u2014 a meaningful diplomatic signal if it holds, arriving the same week the EU unveiled its 22nd sanctions package. Worth watching against the grain of today's other Russian signals: Sarmat on combat duty, hybrid attack warnings from GCHQ, and a munitions factory in Belgrade that may have just been sabotaged.",
+            "tags": [
+              "ukraine",
+              "russia",
+              "diplomacy"
             ]
           }
         ]
       },
       {
-        "heading": "Science with a trust problem",
+        "heading": "Machine intelligence, right now",
         "items": [
           {
-            "title": "A researcher ran an AI audit on Alzheimer's literature and found image fraud in 17 of the top 200 labs",
-            "source": "Casey Handmer / science.caseyhandmer.com",
-            "url": "https://science.caseyhandmer.com/alzheimers/",
-            "blurb": "Handmer spent under $100 in LLM tokens scanning the most-cited Alzheimer's research groups and found obvious image recycling in 17 of the top 200 \u2014 not isolated sloppiness, but a systemic pattern in a field already shaken by the Sylvain Lesn\u00e9 amyloid manipulation scandal. His estimate: roughly 90% of research errors in the field remain undiscovered. This isn't a scandal about one bad actor; it's a question about whether the field's entire evidentiary base is load-bearing.",
+            "title": "GPT-6.3 Astra Builds 3D Animation from Code \u2014 Not Video Models",
+            "source": "Simon Willison's Weblog",
+            "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+            "blurb": "Willison dissects how Astra produces animated 3D work: not through a video generation model (OpenAI retired Sora earlier this year) but by chaining static image generation with procedural code \u2014 essentially reasoning its way into animation. The 'AI slop' test prompt yielded a kitten whose tears flooded Dubai, rescued by a pelican on a bicycle, complete from image assets to timed composition. For anyone working in generative 3D, the architectural move here \u2014 code as the animation substrate \u2014 is the thing to understand, because it means the ceiling is now what Astra can program, not what a diffusion model can render.",
             "tags": [
-              "science integrity",
-              "alzheimers",
-              "ai"
+              "generative 3d",
+              "ai",
+              "tools"
             ]
           },
           {
-            "title": "FDA approves orforglipron (Foundayo) \u2014 the first oral GLP-1 for type 2 diabetes",
-            "source": "FDA / Science Bites",
-            "url": "https://drlauriemarbas.substack.com/p/your-daily-science-bites-for-december-a06",
-            "blurb": "The first once-daily pill GLP-1 receptor agonist just cleared FDA review for type 2 diabetes \u2014 no injection, no cold chain, no titration pen. The drug class reshaped obesity and metabolic medicine over the past two years almost entirely via subcutaneous injection; an oral version is the access moment that could extend the same mechanism to patients who won't or can't self-inject.",
+            "title": "AI Is Writing a Full Public Internet's Worth of Text Every 15 Days",
+            "source": "Sid.ai Research",
+            "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+            "blurb": "Sid.ai's measurement paper finds that as of December 2026, LLMs have likely generated 1.7\u00d7 more tokens than all human-authored digital text in existence \u2014 indexed web, private messages, local documents combined \u2014 and are adding one full public internet's worth every fortnight. This isn't a hype claim: they define terms carefully (output tokens only, not cached/input), show methodology, and explicitly respond to Musk's uncited version of the same claim. The epistemological question it leaves hanging is the right one: if the substrate of 'what's written' is now mostly synthetic, what does searching, reading, or trusting a source even mean?",
             "tags": [
-              "medicine",
-              "glp-1",
-              "fda"
+              "ai",
+              "epistemology",
+              "measurement"
+            ]
+          },
+          {
+            "title": "One Person Turned Their Polish Hometown into a 144 km\u00b2 Playable World \u2014 by Voice",
+            "source": "Quesma / Hacker News",
+            "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+            "blurb": "A developer from Kudowa-Zdr\u00f3j, a small spa town on the Polish-Czech border, built a fully playable open-world game covering 144 km\u00b2 of real geography \u2014 using an old Echo Dot running a custom Alexa skill that tunnels to a Mac Studio via Cloudflare \u2014 and built almost the entire thing by voice. The game includes paragliding from the spa park, flying a sailplane from a Czech airfield, and his daughters walking to their grandparents' house. The comparison he makes earns its keep: Meta spent $80 billion and built something people hate; he spent $100 on Codex and half his town played it in the first week.",
+            "tags": [
+              "worldbuilding",
+              "ai tools",
+              "physical-digital"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Biology as substrate",
+        "items": [
+          {
+            "title": "Sauerkraut Metabolites Remodel Gut Immunity and Trigger GLP-1 \u2014 Mechanistic Preprint",
+            "source": "PMC / bioRxiv preprint",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13484210/",
+            "blurb": "A new preprint characterizes fermentation-derived metabolites (FDMs) across ten vegetable ferments and finds that wild green sauerkraut extracts simultaneously suppress NF-\u03baB inflammatory signaling, reduce colitis severity in vivo, improve glucose and insulin tolerance in a high-fat diet mouse model, and stimulate GLP-1 secretion in vitro \u2014 all from the same metabolite fraction. The key structural finding: conserved enrichment of aromatic and branched-chain amino acid derivatives across diverse fermented substrates, suggesting this isn't sauerkraut-specific but a feature of the fermentation process itself. Flag as preliminary \u2014 mouse model, preprint \u2014 but the multi-system reach is unusual and the GLP-1 finding opens an interesting parallel to pharmaceutical GLP-1 agonists.",
+            "tags": [
+              "fermentation",
+              "gut microbiome",
+              "metabolic health"
             ]
           }
         ]
@@ -98,145 +87,117 @@
         "heading": "Off the map",
         "items": [
           {
-            "title": "An SSH-only OS for a 1987 Mac SE \u2014 no Mac OS, bare metal, Curve25519 and all",
-            "source": "TinkerDifferent / Hacker News",
-            "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
-            "blurb": "Someone booted a Macintosh SE directly into a custom kernel that handles ADB, SCSI, WiFi, TCP/IP, and a full modern SSH stack with Curve25519/ChaCha20-Poly1305 \u2014 no Mac OS layer anywhere. The 68000 takes about a minute to do one SSH login's worth of elliptic curve arithmetic, so they extended the BlueSCSI firmware to offload the crypto to a Pico W. It runs vim, top, tmux, and apparently Claude Code in an 85\u00d732 xterm terminal on a 1987 machine.",
+            "title": "Photographic VR at 30 fps on a 90 MHz Pentium \u2014 1994",
+            "source": "colo.to / Hacker News",
+            "url": "https://colo.to/vtv.html",
+            "blurb": "In 1993, a developer at Sense8 \u2014 after being told by a US Army Major at NASA Ames that texture mapping meant flight simulators would always beat personal computers \u2014 decided the answer wasn't better rendering but captured reality: photograph the world with a Nikon Fisheye-Nikkor 6mm lens (described as 'absurdly massive'), then dewarp the spherical image in real time to reconstruct any view the user requested. By 1994 he had photographic VR running at 30 fps on a Dell Latitude P90 laptop under Windows 3.1. This is a beautiful piece of obsessive archaeology \u2014 the kind of problem-solving that only becomes visible in retrospect, when you realize it was the entire conceptual foundation for what eventually became Street View.",
             "tags": [
-              "hardware",
-              "retrocomputing",
-              "craft"
+              "vr history",
+              "rendering",
+              "archaeology"
             ]
-          },
-          {
-            "title": "A pump with no moving parts (Knudsen pump) \u2014 Steve Mould",
-            "source": "YouTube / Steve Mould",
-            "url": "https://www.youtube.com/watch?v=Qltb4iDnizw",
-            "blurb": "Mould covers the Knudsen pump \u2014 a solid-state gas pump that moves molecules using nothing but a temperature gradient across nanoscale channels, exploiting the regime where gas molecules are fewer than the channel is wide. No valves, no pistons, no seals. It's the kind of physical phenomenon that makes you rethink what 'moving' even has to mean in a machine.",
-            "tags": [
-              "physics",
-              "materials",
-              "fabrication"
-            ],
-            "thumbnail": "https://i2.ytimg.com/vi/Qltb4iDnizw/hqdefault.jpg"
           }
         ]
       }
     ],
     "facts": [
       {
-        "fact": "Andrew Sutherland's independent verification of OpenAI's ERH proof compiled 199,784 lines of Lean code on a 192-core AWS machine in a sandboxed environment with zero network access \u2014 and every check passed.",
-        "url": "https://math.mit.edu/~drew/erh/"
+        "fact": "As of December 2026, LLMs are generating the equivalent of the entire indexed public internet's text output every 15 days \u2014 and have already produced 1.7\u00d7 more tokens than all human-authored digital text ever written.",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text"
       },
       {
-        "fact": "After developers adopted autonomous coding agents, lines of code produced rose 2,450% while releases rose only 30%, per a National Bureau of Economic Research study.",
-        "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+        "fact": "The 1994 VTV photographic VR system achieved real-time spherical image dewarping at 30 fps on a 90 MHz laptop running Windows 3.1 \u2014 using a fisheye lens so large it had to be borrowed from Intel.",
+        "url": "https://colo.to/vtv.html"
       },
       {
-        "fact": "Casey Handmer's AI image-fraud scan of Alzheimer's research cost under $100 in tokens and found probable image recycling in 17 of the top 200 most-cited research groups.",
-        "url": "https://science.caseyhandmer.com/alzheimers/"
+        "fact": "Wild green sauerkraut metabolite extracts stimulated GLP-1 secretion in vitro while simultaneously suppressing NF-\u03baB inflammation and improving glucose tolerance in a high-fat diet mouse model \u2014 all from the same fraction.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13484210/"
       },
       {
-        "fact": "Umbra's radar satellites verified that seven Russian strategic bombers were destroyed in Ukraine's airfield strike by detecting them as 'splats of ash' \u2014 the satellites image through clouds and darkness at any hour.",
-        "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
+        "fact": "OpenAI's GPT-6.3 Astra produces animated video not through a video generation model \u2014 Sora was retired earlier in 2026 \u2014 but by chaining static image generation with procedurally authored code.",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
       },
       {
-        "fact": "The 68000 processor in a 1987 Macintosh SE takes approximately one full minute to compute the elliptic-curve arithmetic required for a single modern SSH login.",
-        "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/"
+        "fact": "The Serbian munitions factory explosion near Belgrade injured approximately 1,700 people in a single blast \u2014 with European intelligence agencies investigating sabotage at a facility central to the continent's stretched ammunition supply chain.",
+        "url": "https://www.10things.news/p/10-things-global-news-14th-december"
       }
     ],
     "make_something": null,
     "art_picks": [
       {
         "medium": "film",
-        "title": "Chris Marker: Sans Soleil",
-        "creator": "Chris Marker",
-        "why": "A film-essay that moves between Tokyo, Guinea-Bissau, and memory itself \u2014 Marker treats images as a system for constructing time and identity, not narrative. The edit feels less like cinema than a mind thinking out loud; once it gets inside you it doesn't leave.",
-        "url": "https://letterboxd.com/film/sans-soleil/"
-      },
-      {
-        "medium": "art",
-        "title": "Vera Moln\u00e1r: Perp\u00e9tuel Mouvement",
-        "creator": "Vera Moln\u00e1r",
-        "why": "Moln\u00e1r spent decades alone with early plotters writing code to generate systematic deviations from order \u2014 not randomness, but controlled imperfection. Her drawings feel alive precisely because she understood that systems reveal more about humanity when they almost break than when they don't.",
-        "url": "https://www.artnet.com/artists/vera-molnar/"
+        "title": "Barry Lyndon",
+        "creator": "Stanley Kubrick",
+        "why": "Every frame is a Dutch master painting that moves \u2014 Kubrick shot it entirely with natural light and NASA lenses, building an 18th-century world so obsessively constructed it becomes a meditation on status, ritual, and the arbitrary violence of class. The system is the subject.",
+        "url": "https://letterboxd.com/film/barry-lyndon/"
       },
       {
         "medium": "music",
-        "title": "Laminal",
-        "creator": "Visible Cloaks",
-        "why": "Visible Cloaks build music the way you build shaders \u2014 layered, generative, with a material consciousness about texture and perceptual edge. Laminal is as interested in the physics of listening as in melody, and sits squarely at the edge where composition becomes environment.",
-        "url": "https://visiblecloaks.bandcamp.com/album/laminal"
+        "title": "Vespertine",
+        "creator": "Bj\u00f6rk",
+        "why": "One of the most architecturally designed records ever made \u2014 micro-beats built from found domestic sounds (harps, music boxes, cutlery), layered into something that feels like private consciousness rendered in spatial audio. The score for interior worlds.",
+        "url": "https://bjork.com/music/vespertine/"
+      },
+      {
+        "medium": "art",
+        "title": "Haegue Yang: Through",
+        "creator": "Haegue Yang",
+        "why": "Yang's work turns humble industrial materials \u2014 Venetian blinds, smell, light, bells \u2014 into systems that activate the viewer's body and senses rather than just their eyes. Her Dia Beacon installation is on through 2028 and genuinely worth the Hudson Valley trip: physical/digital sensory collapse, in real space.",
+        "url": "https://www.diaart.org/visit/visit-our-locations-sites/dia-beacon-beacon-new-york"
       }
     ],
     "events": [
       {
-        "name": "Tuan Andrew Nguyen: Sacred Forest / R\u1eebng Thi\u00eang",
-        "venue": "Norr Cohan, 48 & 52 Walker St, TriBeCa",
-        "date_start": "2026-12-13",
-        "date_end": "2026-12-19",
-        "category": "museum",
-        "why": "Artillery shells tuned to resonant frequencies hang as kinetic mobiles above a 4K film following a child through a UXO-riddled forest in Qu\u1ea3ng Tr\u1ecb \u2014 war's material remnants turned into instruments of remembrance; the physical-to-digital-to-mythological pipeline here is exactly your territory.",
-        "url": "https://www.norrcohan.com/exhibitions/tuan-andrew-nguyen4",
-        "date": "Dec 13\u201319"
+        "name": "Virgil Abloh: The Codes",
+        "venue": "The Shed, 545 W 30th Street, Hudson Yards",
+        "date_start": "2026-12-10",
+        "date_end": "2027-01-18",
+        "category": "popup",
+        "why": "28,000 sq ft of archive material including a rebuilt recreation of his Paris office and an open media lab with raw design files \u2014 less a fashion retrospective than a dissection of how one person used design as a theory of culture and access.",
+        "url": "https://www.theshed.org/program/602-virgil-abloh-the-codes",
+        "date": "Dec 10 \u2013 Jan 18"
       },
       {
         "name": "Steffani Jemison: Cant",
-        "venue": "The Kitchen, 163 Bank St, West Village",
-        "date_start": "2026-12-13",
-        "date_end": "2026-12-22",
+        "venue": "The Kitchen, 163B Bank Street, West Village",
+        "date_start": "2026-12-14",
+        "date_end": "2027-02-06",
         "category": "museum",
-        "why": "Jemison's first NYC institutional solo in a decade uses lenticular prints, sculpture, found theatrical backdrops, and sound to collapse historical distance \u2014 it's explicitly about how restriction and autonomy operate in space, with performance series to follow.",
-        "url": "https://thekitchen.org/calendar/",
-        "date": "Dec 13\u201322"
+        "why": "Jemison's first institutional NYC solo in nearly a decade uses sound, sculpture, and lenticular prints as a system for exploring restriction and autonomy \u2014 a found theatrical backdrop divides the whole space, collapsing historical time.",
+        "url": "https://thekitchen.org",
+        "date": "Dec 14 \u2013 Feb 6"
       },
       {
-        "name": "Kehinde Wiley: What the Light Becomes",
-        "venue": "Sean Kelly Gallery, 475 Tenth Ave, Chelsea",
-        "date_start": "2026-12-13",
-        "date_end": "2026-12-23",
+        "name": "Cristina Iglesias: Possible Matter",
+        "venue": "Hauser & Wirth, 542 W 22nd Street, Chelsea",
+        "date_start": "2026-12-14",
+        "date_end": "2026-12-19",
         "category": "museum",
-        "why": "Wiley stopped strangers on NYC streets and inserted them into the visual rhetoric of old-master portraiture \u2014 the show is explicitly about how the same person is seen in different lights, and includes a film following the sitters; the last week to catch it.",
-        "url": "https://www.skny.com/exhibitions/kehinde-wiley3",
-        "date": "Dec 13\u201323"
+        "why": "A five-meter cast-aluminum dome installation uses geometric glass to refract shifting light through the gallery \u2014 industrial material turned into living atmosphere, right at the edge of architecture and natural process.",
+        "url": "https://www.hauserwirth.com",
+        "date": "Dec 14\u201319"
       },
       {
-        "name": "Guggenheim Rotunda Holiday Concert (Works & Process)",
-        "venue": "Solomon R. Guggenheim Museum, 1071 5th Ave, Upper East Side",
-        "date_start": "2026-12-13",
-        "date_end": "2026-12-13",
-        "category": "concert",
-        "why": "Metropolitan Opera Chorus performing inside Wright's spiral rotunda \u2014 the architecture is unavoidably the instrument here, which is the only reason a holiday concert earns a slot; the building turns sound into something spatial.",
-        "url": "https://www.guggenheim.org/event/works-process",
-        "date": "Sun, Dec 13"
-      },
-      {
-        "name": "Not-A-Normal Holiday Show (Weekend 2)",
-        "venue": "Iron 23, 29 West 23rd St, Flatiron",
+        "name": "Esperanza Spalding \u2014 Live at Zankel Hall",
+        "venue": "Carnegie Hall \u2013 Zankel Hall, 881 7th Avenue",
         "date_start": "2026-12-18",
-        "date_end": "2026-12-20",
-        "category": "popup",
-        "why": "150+ independent designers, vintage dealers, and artists across two floors \u2014 the antidote to every generic holiday market, with a fully different vendor lineup from weekend one; worth a pass for the density of niche object-makers in one room.",
-        "url": "https://www.normalnewyork.com/event-calendar",
-        "date": "Dec 18\u201320"
+        "date_end": "2026-12-18",
+        "category": "concert",
+        "why": "One night, late \u2014 Spalding's late-career work fuses composition, improvisation, and what she calls 'sonic mythology'; Zankel at 9pm is the right scale for music this interior.",
+        "url": "https://www.carnegiehall.org",
+        "date": "Fri, Dec 18"
+      },
+      {
+        "name": "Kubrick Retrospective \u2014 Eyes Wide Shut (35mm)",
+        "venue": "Museum of the Moving Image, 36-01 35th Ave, Astoria",
+        "date_start": "2026-12-18",
+        "date_end": "2026-12-18",
+        "category": "museum",
+        "why": "The full Kubrick corpus on film, presented by Criterion \u2014 Eyes Wide Shut in particular rewards the big screen, where its ritual geometry and status-anxiety dreamworld actually land as intended.",
+        "url": "https://movingimage.org",
+        "date": "Fri, Dec 18"
       }
     ]
   },
-  "trial_sources": [
-    {
-      "name": "Global Inequality and More 3.0 \u2014 Branko Milanovic",
-      "feed_url": "https://branko2f7.substack.com/feed",
-      "why": "Former World Bank lead economist writing short, intellectually fearless posts at the intersection of geopolitics, global capitalism, and history of economic thought \u2014 the rare expert who writes like a thinker, not a pundit."
-    },
-    {
-      "name": "Cybercultural \u2014 Richard MacManus",
-      "feed_url": "https://cybercultural.com/feed.xml",
-      "why": "Founder of ReadWriteWeb reconstructing the cultural history of the internet year by year \u2014 social software origins, platform formation, RSS wars \u2014 primary-source depth that feeds directly into the reader's interest in why communication tools reshape culture."
-    },
-    {
-      "name": "StayCurious Metabolism \u2014 Nick Norwitz MD PhD",
-      "feed_url": "https://staycuriousmetabolism.substack.com/feed",
-      "why": "Harvard/Oxford MD-PhD who reads the actual primary literature on peptides, metabolic health, longevity, and diabetes and translates it without hype \u2014 the credible, scientifically literate voice missing from most biohacking coverage."
-    }
-  ]
+  "trial_sources": []
 }
