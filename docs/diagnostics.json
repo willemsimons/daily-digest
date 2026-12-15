@@ -1,28 +1,27 @@
 {
-  "feeds": 36,
-  "mined": 54,
-  "videos": 8,
+  "feeds": 60,
+  "mined": 49,
+  "videos": 7,
   "video_titles": [
     "What produces most of the oxygen on Earth?",
     "Stealth is so much weirder than I thought...",
     "This gemstone contains one of Earth's most dangerous minerals",
     "I went back to my old job to tear down their new 3D printer",
     "A Pump With No Moving Parts",
-    "We Can See Forces Now",
     "Easily understand two-photon microscopy with this unique \"mesoscope\"",
     "Merry-go-round by Mark Gertler (1916)"
   ],
   "supplemental": false,
-  "final_items": 7,
+  "final_items": 9,
   "final_sources": [
     "10 Things Global News",
-    "PMC / bioRxiv preprint",
-    "Quesma / Hacker News",
-    "Reuters / Longbridge Debrief",
-    "Sid.ai Research",
-    "Simon Willison's Weblog",
-    "colo.to / Hacker News"
+    "Aeon",
+    "Anadolu Agency",
+    "GitHub (ds-kimi)",
+    "MIT Mathematics",
+    "MIT Technology Review",
+    "Oxide Computer (RFD)"
   ],
   "had_video": false,
-  "run_at": "2026-12-14T11:40:50.907083+00:00"
+  "run_at": "2026-12-15T11:39:33.532259+00:00"
 }
