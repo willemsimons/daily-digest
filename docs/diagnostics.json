@@ -1,27 +1,29 @@
 {
-  "feeds": 60,
-  "mined": 49,
+  "feeds": 75,
+  "mined": 45,
   "videos": 7,
   "video_titles": [
+    "Why does everything important run on Linux?",
     "What produces most of the oxygen on Earth?",
     "Stealth is so much weirder than I thought...",
-    "This gemstone contains one of Earth's most dangerous minerals",
     "I went back to my old job to tear down their new 3D printer",
     "A Pump With No Moving Parts",
-    "Easily understand two-photon microscopy with this unique \"mesoscope\"",
+    "The Swan",
     "Merry-go-round by Mark Gertler (1916)"
   ],
   "supplemental": false,
   "final_items": 9,
   "final_sources": [
     "10 Things Global News",
-    "Aeon",
-    "Anadolu Agency",
-    "GitHub (ds-kimi)",
-    "MIT Mathematics",
-    "MIT Technology Review",
-    "Oxide Computer (RFD)"
+    "Ars Technica",
+    "Au79 Macro Research / Substack",
+    "GitHub / preprint",
+    "Globe TV",
+    "Krebs on Security",
+    "Robin Sloan",
+    "Rtings / YouTube",
+    "comma.ai"
   ],
-  "had_video": false,
-  "run_at": "2026-12-15T11:39:33.532259+00:00"
+  "had_video": true,
+  "run_at": "2026-12-16T11:38:29.111184+00:00"
 }
