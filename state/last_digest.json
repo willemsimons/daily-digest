@@ -1,108 +1,129 @@
 {
   "digest": {
-    "intro": "The post-liberal order is clarifying fast, and so are its cracks.",
+    "intro": "Shadow libraries fall, bot armies win, and democracy gets a Plato warning.",
     "sections": [
       {
         "heading": "World",
         "items": [
           {
-            "title": "G20 Breaks Consensus, Ukraine Vanishes from the Declaration",
-            "source": "10 Things Global News",
-            "url": "https://www.10things.news/p/10-things-global-news-16th-december-a90",
-            "blurb": "The Trump-hosted Miami G20 ended with the US publishing the Doral Declaration despite Brazil's refusal \u2014 shattering the group's requirement for unanimous consensus \u2014 while South Africa was excluded from the summit entirely and Russia's invasion of Ukraine went unmentioned in the final text. Lavrov received friendly exchanges from senior US officials on camera, and Putin addressed the summit by video link, thanking Trump for his 'contribution to peace.' Zelenskyy wasn't invited.",
+            "title": "Zelenskyy Offers to Step Down; EU and India Sign Landmark Trade Deal",
+            "source": "Euronews",
+            "url": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-midday",
+            "blurb": "Two seismic shifts in a single morning: Zelenskyy publicly offered to resign as part of a ceasefire framework \u2014 the clearest signal yet that Ukraine's negotiating posture has fundamentally changed. Meanwhile the EU-India trade agreement, covering a combined market of roughly 2 billion people, quietly became the largest trade deal signed this decade.",
             "tags": [
               "geopolitics",
-              "diplomacy",
-              "ukraine"
-            ]
-          },
-          {
-            "title": "Zelenskyy Offers to Step Down; 500-for-500 Prisoner Swap Begins",
-            "source": "Globe TV",
-            "url": "https://globetv.app/news/world-news-24-hours-december-16-2026",
-            "blurb": "In the same week Trump announced a Christmas ceasefire and a leaked British memo called his friendship with Putin 'a blocker to peace,' Zelenskyy publicly offered to leave office in exchange for Russian withdrawal \u2014 a posture shift that signals how cornered Ukraine's negotiating position has become. Meanwhile, the largest prisoner exchange of the war began in Belarus: 500 POWs each, first stage of a deal expected to reach 3,000+, brokered at US-mediated talks in Abu Dhabi last month.",
-            "tags": [
               "ukraine",
-              "war",
-              "diplomacy"
+              "trade"
             ]
           },
           {
-            "title": "Five Tankers Mined in Hormuz, IRGC Strikes Kuwait Air Base",
-            "source": "Au79 Macro Research / Substack",
-            "url": "https://martyau79.substack.com/p/14dec2026-geopolitical-intelligence",
-            "blurb": "Between December 13\u201314, the IRGC claimed five tankers were struck by naval mines in the Strait of Hormuz and that two US drones were lost or captured \u2014 CENTCOM denied the mine claims, the drone losses remain unconfirmed, and Kuwait's Foreign Ministry formally condemned what it called repeated Iranian attacks on its territory after a drone-and-missile strike on Ali Al Salem Air Base, which hosts US forces. Daily Strait crossings are running at roughly 23, about 80% below pre-conflict levels. Separately, the EU imposed new sanctions on an Iranian military cyber unit tied to attacks on European retail infrastructure.",
+            "title": "Iran-Hormuz: Kinetic Escalation, Markets Shrug",
+            "source": "The Clock of the Continents",
+            "url": "https://josmiguelmelo.substack.com/p/the-clock-of-the-continents-1512",
+            "blurb": "Iran suspended direct contacts with Washington on December 8, Houthis struck Riyadh's Kingdom Tower, and an LNG carrier burned in the Strait of Hormuz \u2014 yet oil markets are treating it as noise. The divergence between what's happening kinetically and what commodity pricing implies is the actual story; the best synthesis notes the Fed's simultaneous 25bp hike and a 2s10s curve at its flattest in two years as the financial backdrop.",
             "tags": [
+              "geopolitics",
               "iran",
-              "hormuz",
-              "conflict"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Systems under pressure",
-        "items": [
-          {
-            "title": "AI Attack Tools Are Calling in the Debt on Years of Security Shortcuts",
-            "source": "Krebs on Security",
-            "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-            "blurb": "ARTEX, an autonomous AI pentesting tool released on GitHub in July and pulled in October after being linked to real intrusions, had already been forked into dozens of copycat variants with names like CyberStrikeAI. The tools don't exploit novel zero-days \u2014 they chain together low-level misconfigurations and exposed credentials using natural language instructions, with Chinese LLMs proving especially cooperative. The Krebs framing is exactly right: this isn't a new attack surface, it's a margin call on accumulated infosec debt.",
-            "tags": [
-              "security",
-              "ai",
-              "infrastructure"
+              "energy"
             ]
           },
           {
-            "title": "The Elliptic Curve Discrete Log Preprint Worth Watching",
-            "source": "GitHub / preprint",
-            "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-            "blurb": "A Tsinghua researcher posted a 37-page preprint claiming a sub-exponential algorithm \u2014 L[1/2] time on a single deterministic tape \u2014 for the elliptic curve discrete logarithm problem, which is the hardness assumption underneath Bitcoin, TLS, and most of modern public-key cryptography. The claim includes a Lean 4 machine-verified proof for Theorem 1.1 but only partial verification for the full algorithm. It has 121 HN points so far, which means it hasn't been debunked yet but hasn't been validated either \u2014 the cryptography community will eat this alive or confirm it within days.",
-            "tags": [
-              "cryptography",
-              "math",
-              "security"
-            ]
-          },
-          {
-            "title": "FDA Approves a Cancer Blood Test That Missed 65% of Cancers",
+            "title": "Russia Used US AI Tools to Recruit Soldiers from Zimbabwe, Congo, and Ecuador",
             "source": "Ars Technica",
-            "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-            "blurb": "Grail's Galleri multi-cancer detection test \u2014 which failed to find cancers early in one large trial and missed 65% of cancers in a smaller one \u2014 just received FDA approval and will be sold at $800 to screen for signals across roughly 100 cancer types in people 50+. The test has been available without approval since 2021 through a regulatory loophole; the approval essentially legitimizes something already on the market despite the clinical record. The concern experts raise isn't just false negatives: it's the cascade of downstream procedures triggered by false positives in a test with this performance profile.",
+            "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+            "blurb": "A Moscow-registered front company called SKALA Technologies employed at least 50 people to build AI-powered recruitment infrastructure targeting economically vulnerable job seekers in low-income countries, promising $15,000 upfront and $2,500/month for 'noncombat' roles \u2014 with the actual intention of enlisting them as frontline soldiers on arrival. Anthropic, OpenAI, and Meta each confirmed and disrupted the operation independently, which means the US AI stack has now been confirmed as Russian war-fighting infrastructure, not hypothetically.",
             "tags": [
-              "health",
-              "FDA",
-              "cancer"
+              "ai",
+              "geopolitics",
+              "warfare"
+            ]
+          },
+          {
+            "title": "China's Rare Earth Chokepoint, Explained",
+            "source": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+            "blurb": "China leads refining for 19 of 20 strategic minerals and controls 70% of the total rare earth market \u2014 and it has begun weaponizing that dominance, with new export restrictions taking effect in January. Dysprosium, used in the magnets inside virtually every chip, motor, and wind turbine, was literally on the G20 agenda this week alongside Ukraine and AI governance.",
+            "tags": [
+              "geopolitics",
+              "supply chain",
+              "chips"
             ]
           }
         ]
       },
       {
-        "heading": "Open things",
+        "heading": "The internet's infrastructure moment",
         "items": [
           {
-            "title": "OpenPilot 1.0: End-to-End Self-Driving, Learned from 10 Million Minutes of Human Driving",
-            "source": "comma.ai",
-            "url": "https://blog.comma.ai/openpilot1.0/",
-            "blurb": "Nobody wrote a rule for stopping at red lights or staying in lanes \u2014 openpilot learned all of it by watching people drive, and version 1.0 ships end-to-end steering and acceleration together for the first time, supporting 335 cars across 26 brands via a five-minute hardware install. On NVIDIA's own driving benchmark it beats NVIDIA Alpamayo and Qwen-Drive. The research, datasets, and code are all public \u2014 it's the most ambitious thing running fully open in the autonomy space, and it now has sleep detection always on, even when the system isn't engaged.",
+            "title": "Anna's Archive Is Gone",
+            "source": "Anna's Archive",
+            "url": "https://annas-archive.gl/",
+            "blurb": "An enforcement action locked operators out of their servers yesterday, ending Anna's Archive \u2014 72 million books and 239 million papers, the largest shadow library on the internet. The farewell statement is meticulous and calm: data has been partially backed up by volunteers and unnamed companies, a PGP public key has been published for future authentication of any official messages from 'Anna', and the final git tree of their source code is linked from a bare IP address.",
             "tags": [
-              "autonomy",
-              "open source",
-              "ml"
+              "internet",
+              "preservation",
+              "censorship"
             ]
           },
           {
-            "title": "TV Manufacturers Are Fingerprinting Reviewers and Cheating During Testing",
-            "source": "Rtings / YouTube",
-            "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-            "blurb": "Rtings caught TV manufacturers detecting their specific review methodology and switching sets into a special performance mode that doesn't reflect consumer behavior \u2014 the hardware equivalent of Volkswagen's defeat device, and HN immediately made that comparison. The detection story is itself a case study in adversarial systems thinking: the reviewers had to reverse-engineer the fingerprinting logic to prove what was happening.",
+            "title": "Bots Now Outnumber Humans on the Web",
+            "source": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+            "blurb": "Cloudflare \u2014 which handles roughly 20% of global internet traffic \u2014 confirmed this year that roughly three in five HTTP requests now come from bots rather than humans, the first time non-human traffic has held the majority. The largest single identifiable slice of that bot army is Google's own search crawlers, which is its own kind of irony.",
             "tags": [
-              "hardware",
-              "adversarial",
-              "testing"
-            ],
-            "thumbnail": "https://img.youtube.com/vi/1Lka-hNXP74/hqdefault.jpg"
+              "internet",
+              "infrastructure",
+              "ai"
+            ]
+          },
+          {
+            "title": "Canada Forces Windscribe Out \u2014 A Canary Worth Reading",
+            "source": "Windscribe",
+            "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+            "blurb": "Bill C-22, which became law December 16, lets the Canadian government compel any digital service to store up to six months of user metadata and requires that the company stay silent about the fact that it's doing so. Windscribe \u2014 which has never had logs to hand over in 11 years of operation across 115 million users \u2014 chose to leave Canada rather than comply, and they've explicitly pointed to their warrant canary page as the remaining signal of integrity.",
+            "tags": [
+              "surveillance",
+              "privacy",
+              "policy"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Making and thinking",
+        "items": [
+          {
+            "title": "The Problem-Finding Muscle AI Is Quietly Atrophying",
+            "source": "fast.ai",
+            "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+            "blurb": "A NeurIPS 2026 keynote argument grounded in 50 years of research: the hardest part of problem-solving isn't solving \u2014 it's finding the right problem to solve in the first place. A 1960s study at the School of the Art Institute of Chicago found that students who spent far longer exploring and rearranging objects before drawing produced work that was judged significantly more creative, and their careers bore that out; current AI is built to do exactly the opposite \u2014 take a well-defined problem and output a solution.",
+            "tags": [
+              "creativity",
+              "ai",
+              "cognition"
+            ]
+          },
+          {
+            "title": "The Typography of Evangelion Is a Whole Emotional System",
+            "source": "Fonts In Use",
+            "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+            "blurb": "Graphic designer Peiran Tan's forensic breakdown of how NGE's specific typeface choices \u2014 Matisse EB as identity font, the warning-system yellow-on-black alarm aesthetic, the NERV interface language \u2014 constituted the first fully consistent typographic identity in anime, built at a moment when type was still usually hand-painted by subcontractors. The piece traces how those choices became a visual grammar that metastasized across decades of games, internet aesthetics, and UI culture.",
+            "tags": [
+              "typography",
+              "design",
+              "anime"
+            ]
+          },
+          {
+            "title": "The Euro Gets Its First Real Redesign \u2014 and Nature Won",
+            "source": "Colossal",
+            "url": "https://www.thisiscolossal.com/2026/12/euro-redesign-birds-rivers-nature-atelier-goppel-toperngpong/",
+            "blurb": "After nearly 10 million public votes, the ECB chose watercolor birds over the previous currency's anonymous architectural bridges \u2014 a wallcreeper on the \u20ac5, a kingfisher on the \u20ac10, with the full series organized around 'Rivers and birds: resilience in diversity.' The winning design by Atelier Goppel-Toperngpong from Regensburg is a genuinely unusual brief: currency held by 350 million people daily, designed to outlast any single political moment.",
+            "tags": [
+              "design",
+              "currency",
+              "europe"
+            ]
           }
         ]
       },
@@ -110,14 +131,15 @@
         "heading": "Off the map",
         "items": [
           {
-            "title": "Getting the AI Stank Off Your Writing",
-            "source": "Robin Sloan",
-            "url": "https://www.robinsloan.com/lab/stank-strings/",
-            "blurb": "Robin Sloan noticed that even as AI prose has improved, it still carries a residue \u2014 specific cadences, word choices, a certain ambient flavor \u2014 that he calls 'stank,' and he built a live in-app string editor so he could scrub it phrase by phrase rather than re-prompting endlessly. What's interesting isn't the tooling but the underlying observation: language that gets absorbed and reproduced at massive scale develops a texture that marks it, the way certain phrases become permanently uncanny after overuse. This is a piece about aesthetic contamination and how taste formation works under industrial pressure.",
+            "title": "Plato's Ship: Why Charisma Steers Democracy Toward Tyranny",
+            "source": "Aeon Video",
+            "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+            "thumbnail": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+            "blurb": "Aeon's tight explainer unpacks Plato's nautical metaphor for democratic collapse: the ship of state steered not by those with navigation skill, but by whoever is best at persuading the crew. It's an idea worth carrying around on a week that includes Zelenskyy offering to resign and two major democracies passing surveillance laws.",
             "tags": [
-              "writing",
-              "ai",
-              "language"
+              "philosophy",
+              "democracy",
+              "video"
             ]
           }
         ]
@@ -125,24 +147,24 @@
     ],
     "facts": [
       {
-        "fact": "The Strait of Hormuz is currently running at roughly 23 daily ship crossings \u2014 about 80% below pre-conflict levels \u2014 following the February 2026 onset of the US\u2013Iran war.",
-        "url": "https://martyau79.substack.com/p/14dec2026-geopolitical-intelligence"
+        "fact": "Anna's Archive hosted 72 million books and 239 million academic papers \u2014 and published a PGP public key in its farewell statement so any future 'Anna' messages can be cryptographically verified.",
+        "url": "https://annas-archive.gl/"
       },
       {
-        "fact": "The FDA approved Grail's Galleri multi-cancer blood test even though it missed 65% of cancers in a smaller clinical trial and failed to detect cancers early in a larger one.",
-        "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+        "fact": "Russia's front company SKALA Technologies employed at least 50 people specifically to build AI-powered recruitment infrastructure targeting low-income countries, promising $15,000 upfront for what were actually frontline combat roles.",
+        "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
       },
       {
-        "fact": "OpenPilot's end-to-end driving policy was trained on 10 million minutes of human driving video \u2014 no rules were written for stopping at red lights or staying in lanes; the model inferred them.",
-        "url": "https://blog.comma.ai/openpilot1.0/"
+        "fact": "China leads refining for 19 of the 20 minerals the IEA considers most strategically critical \u2014 and dysprosium, one of those 19, was literally on the G20 formal agenda this week.",
+        "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
       },
       {
-        "fact": "ARTEX, the AI autonomous pentesting tool, was pulled from GitHub in October 2026 after being linked to real intrusions, but by then it had already been forked into dozens of open-source copycat variants.",
-        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+        "fact": "Neon Genesis Evangelion was among the first anime ever to build a consistent typographic identity \u2014 at a time when type in anime was typically still painted by hand by subcontractors.",
+        "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion"
       },
       {
-        "fact": "The G20's Doral Declaration was published by the US despite Brazil's refusal to endorse it, breaking the group's longstanding requirement for unanimous consensus before any declaration is issued.",
-        "url": "https://www.10things.news/p/10-things-global-news-16th-december-a90"
+        "fact": "Canada's Bill C-22 not only compels services to store up to six months of user metadata, but legally requires those services to stay silent about the fact that they are doing so.",
+        "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
       }
     ],
     "make_something": null,
@@ -151,74 +173,74 @@
         "medium": "film",
         "title": "Sans Soleil",
         "creator": "Chris Marker",
-        "why": "A film-essay that moves like a mind: memory, ritual, Japan, Guinea, video synthesizers, and the politics of looking \u2014 Marker built a whole theory of image-making disguised as a travelogue. It's the film most likely to make you want to go make something.",
+        "why": "A film-essay that works like a generative system \u2014 image, memory, and time looping against each other without resolving. Marker treats the camera as a tool for thinking about how consciousness constructs place and identity, which is exactly the problem Willem is working on from the other side.",
         "url": "https://letterboxd.com/film/sans-soleil/"
       },
       {
         "medium": "art",
-        "title": "Mildred Thompson: Cosmos Calling",
-        "creator": "Mildred Thompson",
-        "why": "A Black American painter who spent decades in Germany working in near-isolation, encoding quantum physics and cosmological systems into explosive abstract canvases \u2014 the deep structure underneath is as serious as the surface is wild. This show at Galerie Lelong is the kind of rediscovery that matters.",
-        "url": "https://www.galerielelong.com/exhibitions/mildred-thompson-cosmos-calling"
+        "title": "Every piece in the Agnes Martin retrospective catalogue / Martin's late paintings",
+        "creator": "Agnes Martin",
+        "why": "Obsessive reduction to system: hand-ruled grids that behave like meditation objects, where the gap between the drawn line and the printed line is the whole subject. The paintings are about the feedback loop between intention, execution, and perception \u2014 something anyone building interactive systems can feel immediately.",
+        "url": "https://www.guggenheim.org/artwork/artist/agnes-martin"
       },
       {
         "medium": "music",
         "title": "Selected Ambient Works Volume II",
         "creator": "Aphex Twin",
-        "why": "50 untitled pieces built entirely from texture and atmosphere \u2014 no rhythm, no development in the conventional sense, just spaces that feel physically different from one another. One of the rare records that changes how you hear silence, and how you think about structure as a compositional element.",
-        "url": "https://www.youtube.com/watch?v=YEFBaJvMRas"
+        "why": "One of the rare records where the generative structure is audible \u2014 not as a trick but as the emotional content. Each piece behaves like an environmental system with its own physics; it's closer to world-building than composition, and it still sounds like nothing else made before or since.",
+        "url": "https://aphextwin.warp.net"
       }
     ],
     "events": [
       {
-        "name": "Laurie Simmons: Walking Objects, Legs & Shoes",
-        "venue": "Edwynn Houk Gallery, 693 Fifth Avenue, 6th Floor, Manhattan",
-        "date_start": "2026-11-12",
-        "date_end": "2026-12-23",
+        "name": "Virgil Abloh: The Codes",
+        "venue": "The Shed, 545 West 30th Street, Hudson Yards",
+        "date_start": "2026-12-17",
+        "date_end": "2027-01-18",
         "category": "museum",
-        "why": "Three photographic series spanning nearly two decades \u2014 Simmons animates inanimate domestic objects by giving them human legs, turning the uncanny valley of post-war American consumerism into something formally precise and genuinely strange; two of the series are on public view for the first time.",
-        "url": "https://www.houkgallery.com",
-        "date": "Nov 12 \u2013 Dec 23"
+        "why": "Nearly 1,000 objects spanning fashion, architecture, music, and graphic design arranged as a system of 'codes' \u2014 Abloh as someone who treated every discipline as a remixable grammar, with his reconstructed Paris office and the Mercedes-Benz electric car sitting alongside Iron Age references; this is mythology as product design made literal.",
+        "url": "https://www.theshed.org/program/602-virgil-abloh-the-codes",
+        "date": "Dec 17 \u2013 Jan 18"
+      },
+      {
+        "name": "Steffani Jemison: Cant",
+        "venue": "The Kitchen, 512 West 19th Street",
+        "date_start": "2026-12-17",
+        "date_end": "2027-02-06",
+        "category": "museum",
+        "why": "Jemison working at the intersection of language, body, and inherited form \u2014 The Kitchen is the right institution for this kind of rigorous, structurally-driven practice that refuses to be legible at a glance.",
+        "url": "https://thekitchen.org",
+        "date": "Dec 17 \u2013 Feb 6"
       },
       {
         "name": "Dana Levy: Diary of a Vacant House",
-        "venue": "Field Projects, New York",
+        "venue": "Field Projects, 526 West 26th Street",
         "date_start": "2026-12-17",
         "date_end": "2026-12-19",
         "category": "museum",
-        "why": "Opening this week \u2014 Levy's video and lens-based work typically inhabits empty domestic or institutional spaces, treating architecture as a kind of psychological protagonist; worth catching before the holiday shutdown swallows everything.",
+        "why": "A smaller Chelsea gallery show opening today \u2014 Levy works in video and photography treating domestic and architectural spaces as systems with their own memory; the 'vacant house' framing suggests the building as a recording medium, which is the kind of quiet conceptual hook that rewards a close look.",
         "url": "https://www.fieldprojects.org",
         "date": "Dec 17\u201319"
       },
       {
-        "name": "Strata: Seven Voices in Japanese Clay",
-        "venue": "Ippodo Gallery, New York",
-        "date_start": "2026-12-17",
-        "date_end": "2026-12-20",
-        "category": "museum",
-        "why": "Seven Japanese ceramic artists working across wildly different registers \u2014 the kind of obsessive material specificity and deep craft lineage that rewards going in with no context and just looking.",
-        "url": "https://www.ippodogallery.com",
-        "date": "Dec 17\u201320"
-      },
-      {
-        "name": "Ruth Patir: (M)otherland \u2014 U.S. Premiere",
-        "venue": "The Jewish Museum, 1109 Fifth Avenue, Manhattan",
+        "name": "Ruth Patir: (M)otherland",
+        "venue": "The Jewish Museum, 1109 Fifth Avenue",
         "date_start": "2026-12-18",
         "date_end": "2027-06-07",
         "category": "museum",
-        "why": "Originally made for the 2024 Venice Biennale Israeli Pavilion and kept deliberately closed until a ceasefire \u2014 multi-channel video that replaces Patir and the women in her IVF documentary footage with digitally animated Iron Age fertility figurines, turning a personal medical narrative into a layered essay on bodily autonomy, ethnonationalism, and the archaeology of womanhood. The backstory is inseparable from the work.",
+        "why": "The U.S. premiere of the work that was locked shut at the 2024 Venice Biennale \u2014 a multi-channel video installation where Patir replaces herself and other women with animated Iron Age fertility figurines navigating a contemporary fertility clinic; ancient archaeology meets digital animation in a feedback loop about body, state, and technology.",
         "url": "https://thejewishmuseum.org/exhibitions/ruth-patir-motherland",
         "date": "Dec 18 \u2013 Jun 7"
       },
       {
-        "name": "Not-A-Normal Holiday Show \u2014 Weekend Two",
-        "venue": "Iron 23, 29 West 23rd Street, Flatiron, Manhattan",
+        "name": "Center for Book Arts Winter Market",
+        "venue": "Center for Book Arts, 28 West 27th Street, 3rd Floor",
         "date_start": "2026-12-18",
-        "date_end": "2026-12-20",
+        "date_end": "2026-12-18",
         "category": "popup",
-        "why": "150+ independent designers, vintage dealers, and makers across two floors with a completely different lineup from weekend one \u2014 the anti-Christmas-market, squarely aimed at people who want to find the person behind the object.",
-        "url": "https://www.normalnewyork.com/event-calendar",
-        "date": "Dec 18\u201320"
+        "why": "One evening, one building, artists who went unreasonably deep on the codex as a physical system \u2014 letterpress, hand-binding, edition work \u2014 the kind of obsessive craft in a niche medium that Willem's taste is wired to appreciate.",
+        "url": "https://centerforbookarts.org",
+        "date": "Fri, Dec 18"
       }
     ]
   },
