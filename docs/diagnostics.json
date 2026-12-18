@@ -1,6 +1,6 @@
 {
-  "feeds": 80,
-  "mined": 54,
+  "feeds": 79,
+  "mined": 56,
   "videos": 7,
   "video_titles": [
     "Why does everything important run on Linux?",
@@ -12,19 +12,18 @@
     "Merry-go-round by Mark Gertler (1916)"
   ],
   "supplemental": false,
-  "final_items": 11,
+  "final_items": 10,
   "final_sources": [
-    "Aeon Video",
-    "Anna's Archive",
+    "10 Things Global News",
+    "Anthropic",
     "Ars Technica",
-    "Colossal",
     "Euronews",
-    "Fonts In Use",
-    "MIT Technology Review",
-    "The Clock of the Continents",
-    "Windscribe",
-    "fast.ai"
+    "GitHub",
+    "Koozarch",
+    "Living Mechanisms",
+    "UCLA Health",
+    "gr.inc"
   ],
-  "had_video": true,
-  "run_at": "2026-12-17T11:38:10.846904+00:00"
+  "had_video": false,
+  "run_at": "2026-12-18T11:37:42.240964+00:00"
 }

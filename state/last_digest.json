@@ -1,145 +1,132 @@
 {
   "digest": {
-    "intro": "Shadow libraries fall, bot armies win, and democracy gets a Plato warning.",
+    "intro": "Biology rewrites its own rules; hardware does the same; the world tightens.",
     "sections": [
       {
         "heading": "World",
         "items": [
           {
-            "title": "Zelenskyy Offers to Step Down; EU and India Sign Landmark Trade Deal",
-            "source": "Euronews",
-            "url": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-midday",
-            "blurb": "Two seismic shifts in a single morning: Zelenskyy publicly offered to resign as part of a ceasefire framework \u2014 the clearest signal yet that Ukraine's negotiating posture has fundamentally changed. Meanwhile the EU-India trade agreement, covering a combined market of roughly 2 billion people, quietly became the largest trade deal signed this decade.",
+            "title": "Iran Strikes Eight Tankers; EU Locks Russia Sanctions to 2029",
+            "source": "10 Things Global News",
+            "url": "https://www.10things.news/p/10-things-global-news-18th-december-8d2",
+            "blurb": "Iran's tanker campaign is no longer episodic \u2014 eight strikes across Gulf shipping routes in a single reporting period looks like a systematic maritime denial strategy. Simultaneously, the EU extending Russia sanctions to 2029 is a signal that European resolve is now structurally decoupled from whatever posture Washington takes next.",
             "tags": [
               "geopolitics",
-              "ukraine",
-              "trade"
-            ]
-          },
-          {
-            "title": "Iran-Hormuz: Kinetic Escalation, Markets Shrug",
-            "source": "The Clock of the Continents",
-            "url": "https://josmiguelmelo.substack.com/p/the-clock-of-the-continents-1512",
-            "blurb": "Iran suspended direct contacts with Washington on December 8, Houthis struck Riyadh's Kingdom Tower, and an LNG carrier burned in the Strait of Hormuz \u2014 yet oil markets are treating it as noise. The divergence between what's happening kinetically and what commodity pricing implies is the actual story; the best synthesis notes the Fed's simultaneous 25bp hike and a 2s10s curve at its flattest in two years as the financial backdrop.",
-            "tags": [
-              "geopolitics",
-              "iran",
-              "energy"
-            ]
-          },
-          {
-            "title": "Russia Used US AI Tools to Recruit Soldiers from Zimbabwe, Congo, and Ecuador",
-            "source": "Ars Technica",
-            "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-            "blurb": "A Moscow-registered front company called SKALA Technologies employed at least 50 people to build AI-powered recruitment infrastructure targeting economically vulnerable job seekers in low-income countries, promising $15,000 upfront and $2,500/month for 'noncombat' roles \u2014 with the actual intention of enlisting them as frontline soldiers on arrival. Anthropic, OpenAI, and Meta each confirmed and disrupted the operation independently, which means the US AI stack has now been confirmed as Russian war-fighting infrastructure, not hypothetically.",
-            "tags": [
-              "ai",
-              "geopolitics",
-              "warfare"
-            ]
-          },
-          {
-            "title": "China's Rare Earth Chokepoint, Explained",
-            "source": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-            "blurb": "China leads refining for 19 of 20 strategic minerals and controls 70% of the total rare earth market \u2014 and it has begun weaponizing that dominance, with new export restrictions taking effect in January. Dysprosium, used in the magnets inside virtually every chip, motor, and wind turbine, was literally on the G20 agenda this week alongside Ukraine and AI governance.",
-            "tags": [
-              "geopolitics",
-              "supply chain",
-              "chips"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "The internet's infrastructure moment",
-        "items": [
-          {
-            "title": "Anna's Archive Is Gone",
-            "source": "Anna's Archive",
-            "url": "https://annas-archive.gl/",
-            "blurb": "An enforcement action locked operators out of their servers yesterday, ending Anna's Archive \u2014 72 million books and 239 million papers, the largest shadow library on the internet. The farewell statement is meticulous and calm: data has been partially backed up by volunteers and unnamed companies, a PGP public key has been published for future authentication of any official messages from 'Anna', and the final git tree of their source code is linked from a bare IP address.",
-            "tags": [
-              "internet",
-              "preservation",
-              "censorship"
-            ]
-          },
-          {
-            "title": "Bots Now Outnumber Humans on the Web",
-            "source": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-            "blurb": "Cloudflare \u2014 which handles roughly 20% of global internet traffic \u2014 confirmed this year that roughly three in five HTTP requests now come from bots rather than humans, the first time non-human traffic has held the majority. The largest single identifiable slice of that bot army is Google's own search crawlers, which is its own kind of irony.",
-            "tags": [
-              "internet",
-              "infrastructure",
-              "ai"
-            ]
-          },
-          {
-            "title": "Canada Forces Windscribe Out \u2014 A Canary Worth Reading",
-            "source": "Windscribe",
-            "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-            "blurb": "Bill C-22, which became law December 16, lets the Canadian government compel any digital service to store up to six months of user metadata and requires that the company stay silent about the fact that it's doing so. Windscribe \u2014 which has never had logs to hand over in 11 years of operation across 115 million users \u2014 chose to leave Canada rather than comply, and they've explicitly pointed to their warrant canary page as the remaining signal of integrity.",
-            "tags": [
-              "surveillance",
-              "privacy",
-              "policy"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Making and thinking",
-        "items": [
-          {
-            "title": "The Problem-Finding Muscle AI Is Quietly Atrophying",
-            "source": "fast.ai",
-            "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-            "blurb": "A NeurIPS 2026 keynote argument grounded in 50 years of research: the hardest part of problem-solving isn't solving \u2014 it's finding the right problem to solve in the first place. A 1960s study at the School of the Art Institute of Chicago found that students who spent far longer exploring and rearranging objects before drawing produced work that was judged significantly more creative, and their careers bore that out; current AI is built to do exactly the opposite \u2014 take a well-defined problem and output a solution.",
-            "tags": [
-              "creativity",
-              "ai",
-              "cognition"
-            ]
-          },
-          {
-            "title": "The Typography of Evangelion Is a Whole Emotional System",
-            "source": "Fonts In Use",
-            "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-            "blurb": "Graphic designer Peiran Tan's forensic breakdown of how NGE's specific typeface choices \u2014 Matisse EB as identity font, the warning-system yellow-on-black alarm aesthetic, the NERV interface language \u2014 constituted the first fully consistent typographic identity in anime, built at a moment when type was still usually hand-painted by subcontractors. The piece traces how those choices became a visual grammar that metastasized across decades of games, internet aesthetics, and UI culture.",
-            "tags": [
-              "typography",
-              "design",
-              "anime"
-            ]
-          },
-          {
-            "title": "The Euro Gets Its First Real Redesign \u2014 and Nature Won",
-            "source": "Colossal",
-            "url": "https://www.thisiscolossal.com/2026/12/euro-redesign-birds-rivers-nature-atelier-goppel-toperngpong/",
-            "blurb": "After nearly 10 million public votes, the ECB chose watercolor birds over the previous currency's anonymous architectural bridges \u2014 a wallcreeper on the \u20ac5, a kingfisher on the \u20ac10, with the full series organized around 'Rivers and birds: resilience in diversity.' The winning design by Atelier Goppel-Toperngpong from Regensburg is a genuinely unusual brief: currency held by 350 million people daily, designed to outlast any single political moment.",
-            "tags": [
-              "design",
-              "currency",
+              "energy",
               "europe"
             ]
+          },
+          {
+            "title": "Congress Overrides Trump's Epstein Veto \u2014 415-5 and 98-1",
+            "source": "10 Things Global News",
+            "url": "https://www.10things.news/p/10-things-global-news-18th-december-8d2",
+            "blurb": "The first veto override of Trump's second term, and the margins are the story \u2014 415-5 in the House, 98-1 in the Senate, enacted within a day of the veto. That's not a coalition crack, it's a near-unanimous Republican revolt, and AG Blanche immediately signaled the DoJ may challenge provisions in court, so the files may not actually flow.",
+            "tags": [
+              "us politics",
+              "law"
+            ]
+          },
+          {
+            "title": "Japan Announces 'Prolonged Conflict' Military Posture",
+            "source": "Euronews",
+            "url": "https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-morning",
+            "blurb": "Japan formally declaring it is preparing society and industry for prolonged war is a civilizational posture shift \u2014 not a budget line item, but a doctrine. Paired with the EU-India trade deal (the biggest structural trade realignment in years), today's geopolitics is about nations quietly deciding which world they're building for.",
+            "tags": [
+              "geopolitics",
+              "asia",
+              "defense"
+            ]
           }
         ]
       },
       {
-        "heading": "Off the map",
+        "heading": "Biology rewriting itself",
         "items": [
           {
-            "title": "Plato's Ship: Why Charisma Steers Democracy Toward Tyranny",
-            "source": "Aeon Video",
-            "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
-            "thumbnail": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
-            "blurb": "Aeon's tight explainer unpacks Plato's nautical metaphor for democratic collapse: the ship of state steered not by those with navigation skill, but by whoever is best at persuading the crew. It's an idea worth carrying around on a week that includes Zelenskyy offering to resign and two major democracies passing surveillance laws.",
+            "title": "Anthropic's Claude Conjectures: $100M in Grants for AI-Generated Biology Hypotheses",
+            "source": "Anthropic",
+            "url": "https://www.anthropic.com/conjectures",
+            "blurb": "Anthropic had Claude agents analyze public genomics data and produce tens of thousands of candidate discoveries \u2014 now they've curated several hundred into an open catalog and attached $100 million in grants for scientists to chase them. The specific conjectures are genuinely strange: genetic codes read eight letters at a time (not three), a new family of olfactory receptors that might explain shark smell, RNA splicing that could underlie some post-viral autoimmune diseases. This is a new category of object: not benchmark performance, but a model asserting intellectual agency over open problems.",
             "tags": [
-              "philosophy",
-              "democracy",
-              "video"
+              "ai",
+              "biology",
+              "science"
+            ]
+          },
+          {
+            "title": "UCLA Engineers Off-the-Shelf T-Cells That Hit Solid Tumors Three Ways",
+            "source": "UCLA Health",
+            "url": "https://www.uclahealth.org/news/release/ucla-scientists-engineer-ready-use-t-cells-recognize-solid",
+            "blurb": "Using cord blood stem cells, UCLA researchers built T-cells carrying two engineered receptors plus a natural detection system \u2014 and in lab studies they eliminated all detectable ovarian cancer cells even when the engineered receptors had no targets to bind. In mice, the therapy slowed tumor growth and extended survival even under those adverse conditions. Off-the-shelf CAR-T that doesn't depend on a single antigen is the hard problem in cell therapy; triple-recognition is a meaningful step.",
+            "tags": [
+              "cancer",
+              "stem cells",
+              "biotech"
+            ]
+          },
+          {
+            "title": "Science Corp's 'Living' Brain Implant: Engineered Neurons Inside an Electronic Device",
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+            "blurb": "Max Hodak's Science Corp (he co-founded Neuralink, left in 2021) is building a biohybrid neural interface that pairs living, engineered brain cells with electronics to release dopamine chemically, on demand, where Parkinson's disease has depleted it. The pitch is that writing information into the brain via neurotransmitters is fundamentally more precise than electrical pulses \u2014 biology doing what electronics can't. The company has raised $900M; this is the most literal possible version of the physical/digital boundary dissolving.",
+            "tags": [
+              "bci",
+              "biotech",
+              "hardware"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Hardware at the edge",
+        "items": [
+          {
+            "title": "NoModem: Full LTE on a $5 ESP32-S3 \u2014 No Modem Chip, No SIM Card",
+            "source": "GitHub",
+            "url": "https://github.com/jonathanmuller/NoModem",
+            "blurb": "The ESP32-S3's Wi-Fi radio is repurposed as a software-defined radio that processes raw I/Q samples; a software LTE stack (ported from srsRAN) runs entirely on the chip; and a SoftSIM replaces the physical card \u2014 the result is a board that authenticates to a real 4G network and gets a standard IP address. No extra hardware. For anyone building connected physical objects, the cost floor just moved.",
+            "tags": [
+              "hardware",
+              "sdr",
+              "embedded"
+            ]
+          },
+          {
+            "title": "My First Hardware Project in Shenzhen",
+            "source": "Living Mechanisms",
+            "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+            "blurb": "A software developer with 15 days, no PCB experience, and no CAD experience decides to build an aluminum-cased, e-ink air quality monitor in Shenzhen from scratch \u2014 vibe-coding schematics with AI, getting the case CNC machined, navigating the city's fabrication ecosystem. The piece is both practical and anthropological: Shenzhen as a cultural environment with its own invisible rules, where the gap between 'one prototype' and 'actual product' becomes suddenly visible.",
+            "tags": [
+              "hardware",
+              "manufacturing",
+              "making"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ideas worth sitting with",
+        "items": [
+          {
+            "title": "From Capsule to Symbiosis: Metabolism's Unfinished Argument",
+            "source": "Koozarch",
+            "url": "https://www.koozarch.com/essays/from-capsule-to-symbiosis-metabolisms-unfinished-argument",
+            "blurb": "Using MoMA's year-long Nakagin Capsule Tower retrospective as a launch point, this essay argues that Kurokawa's 'symbiosis' was never about fusion \u2014 it was about coexistence that holds difference intact, cultures and technologies standing individually but together. The 140 capsule units were each the size of a traditional tea room, designed to plug in, plug out, grow and decay rather than endure as monuments. That's a genuinely different theory of structure than modernism offered, and it maps cleanly onto how physical/digital hybrids can be designed to change rather than calcify.",
+            "tags": [
+              "architecture",
+              "metabolism",
+              "theory"
+            ]
+          },
+          {
+            "title": "Relic-Y2K: An AI Model Frozen at December 31, 1999",
+            "source": "gr.inc",
+            "url": "https://www.gr.inc/releases/relic",
+            "blurb": "GR trained a 20B-parameter model exclusively on text written before Y2K \u2014 the 21st century is a future it has never seen. The stated reason is scientific: history contains millions of slow-verify experiments (long-term forecasts, proposed theories) whose outcomes are now known, and a model that doesn't know the outcome can be tested on them. But as an aesthetic object it's stranger than that \u2014 a mind with a personality shaped entirely by a specific cultural moment, the internet as it was before it became what it is.",
+            "tags": [
+              "ai",
+              "history",
+              "aesthetics"
             ]
           }
         ]
@@ -147,100 +134,102 @@
     ],
     "facts": [
       {
-        "fact": "Anna's Archive hosted 72 million books and 239 million academic papers \u2014 and published a PGP public key in its farewell statement so any future 'Anna' messages can be cryptographically verified.",
-        "url": "https://annas-archive.gl/"
+        "fact": "Claude agents analyzed public genomics data and generated tens of thousands of candidate biology discoveries, including a possible genetic code read eight letters at a time \u2014 challenging the three-letter codon rule that has been biology's bedrock for 60 years.",
+        "url": "https://www.anthropic.com/conjectures"
       },
       {
-        "fact": "Russia's front company SKALA Technologies employed at least 50 people specifically to build AI-powered recruitment infrastructure targeting low-income countries, promising $15,000 upfront for what were actually frontline combat roles.",
-        "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+        "fact": "UCLA's experimental T-cells eliminated all detectable ovarian cancer cells in lab studies even in mixtures where cells were missing both engineered receptor targets \u2014 meaning the natural third detection system picked up the slack.",
+        "url": "https://www.uclahealth.org/news/release/ucla-scientists-engineer-ready-use-t-cells-recognize-solid"
       },
       {
-        "fact": "China leads refining for 19 of the 20 minerals the IEA considers most strategically critical \u2014 and dysprosium, one of those 19, was literally on the G20 formal agenda this week.",
-        "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+        "fact": "The ESP32-S3 chip costs roughly $5, normally handles Wi-Fi and Bluetooth \u2014 and can now authenticate to a real 4G LTE mobile network and receive a standard IP address with no modem chip and no SIM card.",
+        "url": "https://github.com/jonathanmuller/NoModem"
       },
       {
-        "fact": "Neon Genesis Evangelion was among the first anime ever to build a consistent typographic identity \u2014 at a time when type in anime was typically still painted by hand by subcontractors.",
-        "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion"
+        "fact": "The Heaven's Gate website \u2014 Atari-grade graphics, flashing RED ALERT, stacked search-bait keywords buried in source code \u2014 has been actively maintained for decades by the two surviving members who still believe the 39 dead made it to the spacecraft.",
+        "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
       },
       {
-        "fact": "Canada's Bill C-22 not only compels services to store up to six months of user metadata, but legally requires those services to stay silent about the fact that they are doing so.",
-        "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
+        "fact": "Congress overrode Trump's Epstein files veto 415-5 in the House and 98-1 in the Senate \u2014 enacted within a single day of the veto, the most lopsided Republican defection of his second term.",
+        "url": "https://www.10things.news/p/10-things-global-news-18th-december-8d2"
       }
     ],
-    "make_something": null,
+    "make_something": {
+      "prompt": "Build a small object designed explicitly to change \u2014 not to endure. Take Kurokawa's capsule logic seriously: make something (physical or digital) with a plug-in/plug-out component that is meant to be replaced, swapped, or allowed to decay on a known schedule. It could be a generative piece that evolves by time-of-day, a physical box with interchangeable panels, or a WebGL scene where one layer visibly ages. The constraint: the change mechanism should be structural, not cosmetic \u2014 the object should be a different thing after the swap, not just a reskinned one."
+    },
     "art_picks": [
       {
         "medium": "film",
         "title": "Sans Soleil",
         "creator": "Chris Marker",
-        "why": "A film-essay that works like a generative system \u2014 image, memory, and time looping against each other without resolving. Marker treats the camera as a tool for thinking about how consciousness constructs place and identity, which is exactly the problem Willem is working on from the other side.",
+        "why": "A film-essay that dissolves the boundary between memory and image, using footage from Japan and Guinea-Bissau to build a meditation on how cultures encode time, ritual, and forgetting \u2014 it's a system made of light. The kind of thing that rewires how you see everything after.",
         "url": "https://letterboxd.com/film/sans-soleil/"
       },
       {
-        "medium": "art",
-        "title": "Every piece in the Agnes Martin retrospective catalogue / Martin's late paintings",
-        "creator": "Agnes Martin",
-        "why": "Obsessive reduction to system: hand-ruled grids that behave like meditation objects, where the gap between the drawn line and the printed line is the whole subject. The paintings are about the feedback loop between intention, execution, and perception \u2014 something anyone building interactive systems can feel immediately.",
-        "url": "https://www.guggenheim.org/artwork/artist/agnes-martin"
+        "medium": "music",
+        "title": "Disintegration Loops",
+        "creator": "William Basinski",
+        "why": "Magnetic tape loops decaying in real time \u2014 the music is literally eating itself, and the system is the subject. Beauty made from entropy. For anyone who works with time-based media and obsessive craft, this is essential.",
+        "url": "https://www.youtube.com/watch?v=mjnAE5go9dI"
       },
       {
-        "medium": "music",
-        "title": "Selected Ambient Works Volume II",
-        "creator": "Aphex Twin",
-        "why": "One of the rare records where the generative structure is audible \u2014 not as a trick but as the emotional content. Each piece behaves like an environmental system with its own physics; it's closer to world-building than composition, and it still sounds like nothing else made before or since.",
-        "url": "https://aphextwin.warp.net"
+        "medium": "art",
+        "title": "Every piece in the ongoing practice",
+        "creator": "Hito Steyerl",
+        "why": "Video art that treats technology, labor, digital circulation, and warfare as one continuous feedback loop \u2014 high-theory delivered as visceral, formally wild installations. The work refuses to separate making images from the politics of images.",
+        "url": "https://www.moma.org/artists/67502"
       }
     ],
     "events": [
       {
-        "name": "Virgil Abloh: The Codes",
-        "venue": "The Shed, 545 West 30th Street, Hudson Yards",
-        "date_start": "2026-12-17",
-        "date_end": "2027-01-18",
+        "name": "Tschabalala Self: Tools of Worship",
+        "venue": "Petzel Gallery, Chelsea, New York",
+        "date_start": "2026-12-01",
+        "date_end": "2027-01-30",
         "category": "museum",
-        "why": "Nearly 1,000 objects spanning fashion, architecture, music, and graphic design arranged as a system of 'codes' \u2014 Abloh as someone who treated every discipline as a remixable grammar, with his reconstructed Paris office and the Mercedes-Benz electric car sitting alongside Iron Age references; this is mythology as product design made literal.",
-        "url": "https://www.theshed.org/program/602-virgil-abloh-the-codes",
-        "date": "Dec 17 \u2013 Jan 18"
+        "why": "Self builds figures from fabric, paint, and printed material into charged tableaux about Black embodiment, desire, and social ritual \u2014 expressive surfaces with dense structural thinking underneath.",
+        "url": "https://www.petzel.com",
+        "date": "Dec 1 \u2013 Jan 30"
       },
       {
-        "name": "Steffani Jemison: Cant",
-        "venue": "The Kitchen, 512 West 19th Street",
+        "name": "Strata: Seven Voices in Japanese Clay",
+        "venue": "Ippodo Gallery, TriBeCa, New York",
         "date_start": "2026-12-17",
-        "date_end": "2027-02-06",
+        "date_end": "2026-12-31",
         "category": "museum",
-        "why": "Jemison working at the intersection of language, body, and inherited form \u2014 The Kitchen is the right institution for this kind of rigorous, structurally-driven practice that refuses to be legible at a glance.",
-        "url": "https://thekitchen.org",
-        "date": "Dec 17 \u2013 Feb 6"
+        "why": "Seven Japanese ceramic artists in one room \u2014 obsessive craft, deeply physical material, each with a distinct and rigorous formal logic; the kind of show that makes you think about what it means to go unreasonably deep on one narrow thing.",
+        "url": "https://www.ippodogallery.com",
+        "date": "Dec 17\u201331"
       },
       {
-        "name": "Dana Levy: Diary of a Vacant House",
-        "venue": "Field Projects, 526 West 26th Street",
-        "date_start": "2026-12-17",
-        "date_end": "2026-12-19",
-        "category": "museum",
-        "why": "A smaller Chelsea gallery show opening today \u2014 Levy works in video and photography treating domestic and architectural spaces as systems with their own memory; the 'vacant house' framing suggests the building as a recording medium, which is the kind of quiet conceptual hook that rewards a close look.",
-        "url": "https://www.fieldprojects.org",
-        "date": "Dec 17\u201319"
-      },
-      {
-        "name": "Ruth Patir: (M)otherland",
-        "venue": "The Jewish Museum, 1109 Fifth Avenue",
+        "name": "Ruth Patir: (M)otherland \u2014 U.S. Premiere",
+        "venue": "The Jewish Museum, 1109 Fifth Avenue, New York",
         "date_start": "2026-12-18",
         "date_end": "2027-06-07",
         "category": "museum",
-        "why": "The U.S. premiere of the work that was locked shut at the 2024 Venice Biennale \u2014 a multi-channel video installation where Patir replaces herself and other women with animated Iron Age fertility figurines navigating a contemporary fertility clinic; ancient archaeology meets digital animation in a feedback loop about body, state, and technology.",
+        "why": "Opening today: a multi-channel video work originally made for the 2024 Venice Biennale \u2014 never shown publicly \u2014 in which Patir replaces herself and other women in a fertility-clinic documentary with digitally animated Iron Age figurines, threading together archaeology, bodily autonomy, ethnonationalism, and state-funded IVF into something formally strange and emotionally heavy.",
         "url": "https://thejewishmuseum.org/exhibitions/ruth-patir-motherland",
         "date": "Dec 18 \u2013 Jun 7"
       },
       {
-        "name": "Center for Book Arts Winter Market",
-        "venue": "Center for Book Arts, 28 West 27th Street, 3rd Floor",
-        "date_start": "2026-12-18",
-        "date_end": "2026-12-18",
-        "category": "popup",
-        "why": "One evening, one building, artists who went unreasonably deep on the codex as a physical system \u2014 letterpress, hand-binding, edition work \u2014 the kind of obsessive craft in a niche medium that Willem's taste is wired to appreciate.",
-        "url": "https://centerforbookarts.org",
-        "date": "Fri, Dec 18"
+        "name": "Stereo Mandrax: Embryoroom x Alan Vega / Liz Lamere + Nightshining / Threat of Innocence",
+        "venue": "Pianos: Showroom, 158 Ludlow St, Lower East Side",
+        "date_start": "2026-12-20",
+        "date_end": "2026-12-20",
+        "category": "concert",
+        "why": "A free Suicide tribute / posthumous collaboration night where producer Embryoroom works with the late Alan Vega's tapes and Vega's widow Liz Lamere plays a live set \u2014 confrontational industrial sound, video art, and downtown NYC lineage all in one room.",
+        "url": "https://dice.fm/event/x9eqr3-stereo-mandrax-free-w-rsvp-embryoroom-x-alan-vega-liz-lamere-nightshining-threat-of-innocence-20th-dec-pianos-showroom-new-york-tickets",
+        "date": "Sun, Dec 20"
+      },
+      {
+        "name": "Marc Rebillet \u2014 Three-Night Residency",
+        "venue": "Bowery Ballroom, 6 Delancey St, Lower East Side",
+        "date_start": "2026-12-29",
+        "date_end": "2026-12-31",
+        "category": "concert",
+        "why": "Fully improvised one-man electronic show \u2014 no setlist, no two nights alike \u2014 where the system is live looping, spontaneous composition, and crowd interaction; it's closer to a generative performance than a concert.",
+        "url": "https://www.marcrebillet.com/",
+        "date": "Dec 29\u201331"
       }
     ]
   },
