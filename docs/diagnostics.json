@@ -1,29 +1,28 @@
 {
-  "feeds": 79,
-  "mined": 56,
-  "videos": 7,
+  "feeds": 68,
+  "mined": 52,
+  "videos": 8,
   "video_titles": [
     "Why does everything important run on Linux?",
     "What produces most of the oxygen on Earth?",
     "Stealth is so much weirder than I thought...",
     "I went back to my old job to tear down their new 3D printer",
     "A Pump With No Moving Parts",
+    "Rembrandt: Great Art Explained",
     "The Swan",
     "Merry-go-round by Mark Gertler (1916)"
   ],
   "supplemental": false,
-  "final_items": 10,
+  "final_items": 8,
   "final_sources": [
-    "10 Things Global News",
     "Anthropic",
     "Ars Technica",
+    "Colossal",
     "Euronews",
-    "GitHub",
-    "Koozarch",
-    "Living Mechanisms",
-    "UCLA Health",
-    "gr.inc"
+    "KioskNews Daily Briefing",
+    "YouTube \u2014 Great Art Explained",
+    "modulovalue blog"
   ],
-  "had_video": false,
-  "run_at": "2026-12-18T11:37:42.240964+00:00"
+  "had_video": true,
+  "run_at": "2026-12-19T11:37:28.920855+00:00"
 }
