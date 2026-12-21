@@ -1,6 +1,6 @@
 {
-  "feeds": 57,
-  "mined": 46,
+  "feeds": 37,
+  "mined": 50,
   "videos": 9,
   "video_titles": [
     "Why does everything important run on Linux?",
@@ -14,18 +14,17 @@
     "I Investigated the Biggest Myth in 3D Printing"
   ],
   "supplemental": false,
-  "final_items": 9,
+  "final_items": 8,
   "final_sources": [
-    "Au79 Macro Research",
-    "CNC Kitchen",
-    "Euronews",
-    "GitHub",
-    "Hackaday",
-    "Hacker News",
-    "idlewords (Maciej Ceg\u0142owski)",
-    "quin.fyi",
-    "righto.com"
+    "Aeon Essays",
+    "Ars Technica",
+    "OpenAI Safety",
+    "Peter Vijeh",
+    "SciTechDaily / Science",
+    "Sebastian Raschka",
+    "Tokyo Brief",
+    "paul.koeck.dev"
   ],
-  "had_video": true,
-  "run_at": "2026-12-20T11:37:35.586985+00:00"
+  "had_video": false,
+  "run_at": "2026-12-21T11:37:48.438368+00:00"
 }
