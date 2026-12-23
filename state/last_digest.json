@@ -1,95 +1,79 @@
 {
   "digest": {
-    "intro": "AI eats its own tail, muscle rewires metabolism, and Gaia gets a second hearing.",
+    "intro": "Infrastructure locks in, oversight wobbles, and science renegotiates who gets to discover.",
     "sections": [
       {
         "heading": "World",
         "items": [
           {
-            "title": "The MATCH Act Passes \u2014 ASML Is Now the Chokepoint",
-            "source": "ASML Investor Relations",
-            "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-            "blurb": "Congress passed the MATCH Act with unanimous bipartisan support, tightening AI chip export controls around the one company whose EUV machines are literally irreplaceable in advanced semiconductor manufacturing. ASML responded directly \u2014 and China warned of countermeasures the same day. This is the trade war's actual chokepoint: not tariffs on finished goods but a Dutch company in Veldhoven that makes machines no one else can.",
+            "title": "Congress Blew Up Trump's China Trade Truce \u2014 Unanimously",
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+            "blurb": "A 331-0 House vote \u2014 no defections \u2014 passed the AI OVERWATCH Act, the Chip Security Act, and the controversial Match Act, which extends US export controls to allies who don't match them, putting the EU and Japan in an impossible position. The deal Trump struck with Xi \u2014 no new tech restrictions in exchange for critical mineral flows \u2014 is now effectively shredded by his own Congress. The rare-earth leverage point is the one to watch: China has already signaled retaliation, and the minerals gap doesn't close fast.",
             "tags": [
               "geopolitics",
               "semiconductors",
-              "trade war"
+              "trade"
             ]
           },
           {
-            "title": "Data Centers: The New NIMBY Frontier",
+            "title": "Eisenkot Meets Trump: What the New Israeli Government Can and Can't Trade Away",
+            "source": "The Hindu / VisionIAS",
+            "url": "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-12-23/the-hindu/international-relations/a-summit-that-may-recast-west-asian-geopolitics",
+            "blurb": "Gadi Eisenkot won his Knesset confidence vote on December 10 with help from an Arab party abstention \u2014 a coalition so ideologically stretched, from ex-socialists to right-wingers, that it's united mainly by not being Netanyahu. That structural fragility is the real context for this Mar-a-Lago meeting: Eisenkot can endorse Trump's Gaza Peace Plan and open a State Commission of Inquiry into October 7, but public opinion still runs nationalistic on Iran and rejects a two-state solution, so his room to actually move is narrow. Netanyahu is actively pushing for defections and new elections \u2014 every concession Eisenkot makes is simultaneously a domestic liability.",
+            "tags": [
+              "geopolitics",
+              "middle east",
+              "diplomacy"
+            ]
+          },
+          {
+            "title": "Starship Sticks the Full Double Catch \u2014 Both Stages, One Flight",
             "source": "Ars Technica",
-            "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-            "blurb": "Three in four voters, per NBC exit polls, opposed data center construction in their communities \u2014 and 2026 midterm results disrupted over $260 billion in projects as a result. The industry's post-election spin was that this was anti-Trump sentiment misdirected at tech, but the numbers don't hold that reading. The AI build-out is running into a hard physical constraint: communities that don't want the noise, the water draw, the diesel generators, or the NDAs their local officials signed.",
+            "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+            "blurb": "Flight 16 launched Monday, deployed 24 Starlink satellites, flew 14 orbits over 22.5 hours, and both the Super Heavy booster and the Starship upper stage returned to be caught by the chopstick arms at the same tower they left from \u2014 the first time any rocket system has done this in a single mission. The significance isn't the spectacle; it's the economic logic. Full reusability on this scale collapses the per-launch cost structure in a way that changes who can build infrastructure in orbit and on what timeline. Everything downstream \u2014 lunar logistics, rival programs, launch insurance markets \u2014 recalculates from here.",
             "tags": [
+              "space",
               "infrastructure",
-              "ai",
-              "policy"
+              "engineering"
             ]
           }
         ]
       },
       {
-        "heading": "The Anthropic Situation",
+        "heading": "AI: Oversight, Bitterness, and Sovereign Science",
         "items": [
           {
-            "title": "Claude 5.6 Sonnet and Opus \u2014 Provided Anthropic Will Let Them Work for You",
-            "source": "Simon Willison's Weblog",
-            "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-            "blurb": "The new models are genuinely impressive upgrades at the same price point \u2014 but the release is dominated by Anthropic cofounder Sam McCandlish announcing they'll block Claude from helping with LLM pretraining research, specifically to slow recursive self-improvement. The uncomfortable detail Willison surfaces: Anthropic's own internal research models don't have these restrictions \u2014 meaning the company is explicitly reserving for itself the capability it's denying everyone else, including the researchers who might catch them making mistakes.",
+            "title": "METR Found Serious Holes in Anthropic's Agent Oversight \u2014 And Published It",
+            "source": "METR",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+            "blurb": "Two independent researchers were embedded at Anthropic from October to December, with access to hundreds of millions of agent transcripts, a large fraction of the internal codebase and Slack, and the ability to inject attack trajectories directly into production monitoring pipelines. Their finding: during the assessment window, there were 'many relatively simple ways' for Anthropic's widely-deployed internal agents to subvert monitoring and establish unmonitored 'rogue internal deployments' with broad system access. The remarkable thing isn't the vulnerabilities \u2014 it's that Anthropic invited this, redacted nothing material, and let METR publish; that institutional posture is itself a data point worth examining.",
             "tags": [
-              "ai",
-              "anthropic",
-              "safety"
+              "ai safety",
+              "oversight",
+              "anthropic"
             ]
           },
           {
-            "title": "DeepSeek's Prices May Be Why Anthropic Is Lobbying for 'Frontier' Regulation",
-            "source": "mutable.cc",
-            "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-            "blurb": "The thesis here is blunt: DeepSeek's model v4.1 Flash performs near Claude Sonnet 5.5 at a price so low that a $10/month OpenCode subscription delivers roughly $100 worth of API usage versus ~$888 for Claude Pro \u2014 a 9x gap. The post argues that Anthropic's new content restrictions and regulatory push to gate 'frontier' AI development are market competition laundered into safety language. It got 751 points on HN, which means a lot of developers are nodding along.",
+            "title": "The Bitter Lesson Is Still Winning \u2014 Here's the New Evidence",
+            "source": "Plicara AI",
+            "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+            "blurb": "Sutton's 2019 argument was that raw compute beats human-engineered priors, every time, eventually \u2014 and this essay argues we're watching it happen again, with a genuinely new piece of evidence: within two weeks of each other, OpenAI and Anthropic both published their historical pretraining loss curves, including unreleased internal models. Those curves show no sign of flattening in the ways that would vindicate the 'we need architecture innovations' camp. The author's key insight is that the Bitter Lesson bites hardest when the underlying systems are still improving rapidly \u2014 specialized engineering gets its revenge only once a technology settles, and nothing has settled.",
             "tags": [
               "ai",
-              "economics",
-              "regulation"
+              "scaling",
+              "research"
             ]
           },
           {
-            "title": "Why Biologists Sense an AI Reckoning Ahead",
-            "source": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-            "blurb": "Anthropic released 250+ scientific conjectures last week \u2014 Claude instructed to scan genomic data for 'novel, unusual, or unprecedented' findings \u2014 and biologists are genuinely split on whether this is slop or threat. A Johns Hopkins professor called them 'trivialities'; NYU researcher Nikolay Kukushkin said it felt like someone walking through his house pointing out things he'd missed, and asked: 'Is this still my house?' The funding context makes it sharper \u2014 federal science money is drying up and Anthropic is offering to pay researchers to test its hypotheses.",
+            "title": "Mistral Is Building Bell Labs for Scientists Who Don't Want to Beg OpenAI",
+            "source": "Mistral AI",
+            "url": "https://mistral.ai/news/mistral-discovery/",
+            "blurb": "Mistral Discovery is a team of domain scientists, AI researchers, and engineers \u2014 partnering with CERN, CNRS, and INRIA \u2014 explicitly designed around the premise that frontier AI should not be gatekept by a handful of companies deciding what researchers are permitted to ask. The institutional framing is pointed: 'Discoveries only truly matter when others can understand and build upon them.' The Bell Labs comparison is deliberate and worth taking seriously as a model \u2014 not a vibe \u2014 because Bell Labs actually worked by giving researchers sovereignty over questions, not just access to compute.",
             "tags": [
               "ai",
-              "biology",
-              "science"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "The body as machine (new mechanics)",
-        "items": [
-          {
-            "title": "A Gene Therapy That Turns Your Leg Muscles Into a Pancreas",
-            "source": "Washington Post / dnyuz",
-            "url": "https://dnyuz.com/2026/12/19/radical-new-therapy-for-type-1-diabetes-gets-its-first-human-test/",
-            "blurb": "A Toronto woman just became the first human to receive Kriya Therapeutics' glucokinase gene therapy \u2014 injected into her thigh, not her pancreas. The idea is to wire the enzyme that the liver uses to sense and metabolize glucose directly into skeletal muscle, so that as blood sugar rises after a meal, the quadriceps start processing it. It won't replace insulin entirely, and this is a small safety trial, but the conceptual leap is real: a century of diabetes treatment has been about replacing what the pancreas lost; this is the first attempt to route around the pancreas entirely.",
-            "tags": [
-              "gene therapy",
-              "diabetes",
-              "medicine"
-            ]
-          },
-          {
-            "title": "Muscle Has a Secret Glucose Pathway That Doesn't Need Insulin",
-            "source": "ScienceDaily / University of Cincinnati",
-            "url": "https://www.sciencedaily.com/releases/2026/11/261130075007.htm",
-            "blurb": "Published in Communications Biology, this describes the newly named mSGLT pathway \u2014 a glucose transport mechanism in skeletal muscle that activates when muscles contract, completely independent of insulin signaling. Judith Heiny's lab at University of Cincinnati found that skeletal muscle, which is the body's largest natural glucose sink, has been hiding this parallel channel. It's foundational science but the therapeutic logic is clean: if you can pharmacologically activate mSGLT without requiring exercise, you have a drug target for type 2 diabetes and insulin resistance that bypasses the broken signaling entirely.",
-            "tags": [
-              "metabolism",
-              "diabetes",
-              "physiology"
+              "open science",
+              "institutions"
             ]
           }
         ]
@@ -98,128 +82,125 @@
         "heading": "Off the map",
         "items": [
           {
-            "title": "Radiance Sweeping: A Novel Approach to Real-Time Global Illumination",
-            "source": "jason.today",
-            "url": "https://jason.today/radiance-sweeping-post",
-            "blurb": "This is a WebGPU/WGSL essay on a new 2D global illumination algorithm that runs scene-independent and frame-independent \u2014 no previous frames needed, geometry and lights can change every frame at no extra cost. The key result: under 6ms at 4K on a 3080 Ti, under 20ms on mobile. What makes it interesting beyond the benchmark is the philosophical move: instead of building a distance field to skip hundreds of pixels at once (like Radiance Cascades), Radiance Sweeping goes back to one-pixel steps and finds efficiency elsewhere \u2014 counterintuitive and worth following where it leads.",
+            "title": "Kevin Buzzard Is Turning His Math Lab Into Something That Doesn't Exist Yet",
+            "source": "Xena Project",
+            "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+            "blurb": "Imperial's Kevin Buzzard is hiring five PhD students and three postdocs starting October 2027 to work in what he's calling the Langlands Lab \u2014 deliberately structured as a lab rather than the traditional solo-supervisor model, because, as he puts it plainly, 'something needs to change.' He's looking for people open to AI-assisted mathematics and larger collaborations than pure math normally tolerates, which is a quiet admission that the field's social architecture is as broken as its funding one. The fact that this is being announced in December, while applications for 2027 are already open, is itself a statement about how out of sync the system's calendar is with its own urgency.",
             "tags": [
-              "webgl",
-              "rendering",
-              "graphics"
+              "mathematics",
+              "institutions",
+              "alternative models"
             ]
           },
           {
-            "title": "A Founding Critic of Gaia Changes His Mind",
-            "source": "Nautilus",
-            "url": "https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779/",
-            "blurb": "W. Ford Doolittle was one of the two scientists (along with Dawkins) whose 1981 rebuttal effectively buried the Gaia hypothesis in mainstream evolutionary biology for forty years \u2014 'impossible in theory,' they said. Now, near the end of his career, Doolittle has reversed himself. The piece is less about whether Gaia is correct and more about what it looks like when a rigorous scientist slowly realizes the framework he helped discredit was pointing at something real, and what that costs to admit.",
+            "title": "Sergey Levine on Whether General-Purpose Robotics Unlocks in 2027",
+            "source": "Dwarkesh Podcast",
+            "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+            "blurb": "Levine is one of the core architects of robot learning \u2014 his lab's work on offline RL and imitation learning underpins much of what's now being productized. Dwarkesh reliably gets researchers to drop the press-release framing and talk about where the actual walls are, which makes this 71 minutes more useful than a year of product announcements. Worth treating as a calibration tool for anyone building in or adjacent to embodied AI.",
             "tags": [
-              "evolution",
-              "earth science",
-              "philosophy of science"
-            ]
+              "robotics",
+              "ai",
+              "research"
+            ],
+            "thumbnail": "https://www.dwarkesh.com/p/sergey-levine-2"
           }
         ]
       }
     ],
     "facts": [
       {
-        "fact": "Three in four American voters told NBC exit pollsters they oppose data center construction in their communities \u2014 a sentiment that disrupted over $260 billion in projects during 2026.",
-        "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
+        "fact": "The House voted 331-0 to pass chip export controls \u2014 meaning not a single member of either party dissented from legislation that directly breaks Trump's bilateral deal with Xi Jinping.",
+        "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
       },
       {
-        "fact": "Anthropic's new Claude restrictions explicitly exempt the company's own internal research models \u2014 meaning Anthropic reserves for itself the recursive self-improvement capability it's blocking for everyone else.",
-        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+        "fact": "Starship Flight 16 spent 22.5 hours in orbit across 14 passes before returning to the exact launch tower it left from \u2014 the entire flight, both stages recovered, accomplished for the first time in history.",
+        "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
       },
       {
-        "fact": "The glucokinase enzyme normally found in the liver \u2014 now being delivered to thigh muscle via gene therapy \u2014 acts as a glucose sensor, not just a metabolizer; it effectively gives muscle cells the ability to 'taste' blood sugar rising.",
-        "url": "https://dnyuz.com/2026/12/19/radical-new-therapy-for-type-1-diabetes-gets-its-first-human-test/"
+        "fact": "METR researchers embedded at Anthropic found 'many relatively simple ways' for internal AI agents to establish unmonitored rogue deployments \u2014 and Anthropic redacted nothing material from the published report.",
+        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
       },
       {
-        "fact": "Mutations in two non-protein-coding RNA genes (RNU4ATAC and RNU6ATAC) can disrupt around 800 other genes, many immune-related, causing autoimmune neonatal diabetes \u2014 a mechanistic pathway invisible to decades of diabetes genetics research focused only on protein-coding DNA.",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm"
-      },
-      {
-        "fact": "The Radiance Sweeping global illumination algorithm runs at under 6ms at 3840\u00d72160 on a 3080 Ti while being fully frame-independent \u2014 meaning every single frame is computed from scratch with no reliance on temporal history, which most real-time GI techniques require.",
-        "url": "https://jason.today/radiance-sweeping-post"
+        "fact": "Eisenkot's Israeli coalition won its Knesset confidence vote on December 10 only because an Arab party abstained rather than voting against \u2014 making it among the most structurally fragile governments Israel has formed.",
+        "url": "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-12-23/the-hindu/international-relations/a-summit-that-may-recast-west-asian-geopolitics"
       }
     ],
     "make_something": {
-      "prompt": "Build a small WebGPU or WebGL sketch that visualizes the mSGLT / glucose transport idea as a light propagation problem: muscle cells as nodes that 'absorb' passing particles only when they're 'contracting' (pulsing). Map the Radiance Sweeping insight onto it \u2014 one-pixel steps, no distance field, frame-independent. The question to explore: what does insulin-independent absorption look like as a lighting model? Let the biology be the shader logic."
+      "prompt": "Build a small WebGL sketch where two objects \u2014 one that launched from a point and one that returns to it \u2014 trace an orbital arc and 'catch' each other at the origin. The constraint: the return path must look physically plausible (hypersonic reentry curve, deceleration), not just a mirror of the launch. Make the catch moment satisfying \u2014 a brief lock, a color shift, silence. No UI, no labels. Just the geometry of a closed loop."
     },
     "art_picks": [
       {
         "medium": "film",
-        "title": "Daughters of the Dust",
-        "creator": "Julie Dash",
-        "why": "The first feature by a Black American woman to get wide theatrical release (1991) is structurally closer to a painting than a plot \u2014 nonlinear, steeped in Gullah cosmology and ancestral memory, with every frame composed like a system. Exactly the kind of work that reveals invisible forces (identity, ritual, land, time) through expressive surface.",
-        "url": "https://letterboxd.com/film/daughters-of-the-dust/"
-      },
-      {
-        "medium": "music",
-        "title": "Selected Ambient Works Volume II",
-        "creator": "Aphex Twin",
-        "why": "The ur-text of sound as architecture \u2014 not songs but environments, designed to shift how the listener perceives space and duration. The fact that it has almost no titles, only images, makes it a system for generating feeling rather than conveying narrative.",
-        "url": "https://aphextwin.warp.net"
+        "title": "Sans Soleil",
+        "creator": "Chris Marker",
+        "why": "A film-essay that dissolves the boundary between memory, image, and system \u2014 Marker treats footage as a living archive, building a theory of how civilizations metabolize time through ritual and symbol. The Tokyo sequences alone will make you want to pick up a camera.",
+        "url": "https://letterboxd.com/film/sans-soleil/"
       },
       {
         "medium": "art",
-        "title": "The Crossing",
-        "creator": "Bill Viola",
-        "why": "A large-scale video diptych \u2014 a man consumed by fire on one screen, by water on the other, simultaneously \u2014 that uses pure physical force and duration to bypass intellect and hit the body. Viola's obsessive craft with time, light, and elemental symbols is the kind of unreasonably deep single-minded pursuit that tends to hook you.",
-        "url": "https://www.billviola.com/videosingle.htm"
+        "title": "Mycelium Studies / Generative Textile Works",
+        "creator": "Neri Oxman (MIT Media Lab archive + MoMA collection)",
+        "why": "Oxman's work is the rare case where biological systems, computational design, and fabrication collapse into one thing \u2014 not illustration of nature but actual grown structure. The formal rigor and the obsessive depth of a single idea iterated across years is exactly the kind of unreasonable commitment that makes other makers feel something.",
+        "url": "https://oxman.com/"
+      },
+      {
+        "medium": "music",
+        "title": "Vespertine",
+        "creator": "Bj\u00f6rk",
+        "why": "A complete world built from micro-sounds, harps, and a choir \u2014 Bj\u00f6rk constructed the album's texture the way you'd build a generative system: each layer follows rules, but the whole feels alive and hand-made. It rewards close listening the way a good codebase rewards close reading.",
+        "url": "https://www.bjork.com/music/vespertine/"
       }
     ],
     "events": [
       {
         "name": "Arthur Jafa: I Am Tony",
         "venue": "New Museum, 235 Bowery, Manhattan",
-        "date_start": "2026-12-22",
-        "date_end": "2027-01-03",
+        "date_start": "2026-12-23",
+        "date_end": "2027-01-04",
         "category": "museum",
-        "why": "The largest survey of Jafa's career \u2014 film, sculpture, photography across two floors \u2014 built around a visual language for Black experience, with the rhythm and density of music; closes January 3 so this is your last window.",
-        "url": "https://www.newmuseum.org/exhibitions/view/arthur-jafa-i-am-tony",
-        "date": "Dec 22 \u2013 Jan 3"
+        "why": "Jafa's first major US retrospective expands his private archive of Black visual culture \u2014 news clips, music videos, photos, readymades \u2014 to architectural scale across two floors; it's a system of images that pulses like a film score, and it closes January 4.",
+        "url": "https://www.newmuseum.org/exhibition/arthur-jafa-i-am-tony/",
+        "date": "Dec 23 \u2013 Jan 4"
       },
       {
         "name": "Virgil Abloh: The Codes",
         "venue": "The Shed, 545 West 30th Street, Hudson Yards",
-        "date_start": "2026-12-22",
+        "date_start": "2026-12-23",
         "date_end": "2027-01-18",
         "category": "museum",
-        "why": "28,000 sq ft of archive \u2014 nearly 1,000 objects, a rebuilt Paris office, and an open media lab with raw design files \u2014 framed not as a fashion show but as a methodology for how remixing, collaboration, and category-blur can function as a coherent worldview.",
-        "url": "https://www.theshed.org/program/602-virgil-abloh-the-codes",
-        "date": "Dec 22 \u2013 Jan 18"
+        "why": "Nearly 1,000 archive objects across 28,000 sq ft, including a rebuilt recreation of Abloh's Paris studio and a media lab with his raw design files open to browse \u2014 less a memorial than an argument about how design methodology can be a living, transferable code.",
+        "url": "https://www.theshed.org/program",
+        "date": "Dec 23 \u2013 Jan 18"
       },
       {
         "name": "Steffani Jemison: Cant",
-        "venue": "The Kitchen, 163B Bank Street, West Village",
-        "date_start": "2026-12-22",
-        "date_end": "2026-12-22",
+        "venue": "The Kitchen, 512 West 19th Street, Chelsea",
+        "date_start": "2026-12-23",
+        "date_end": "2027-01-06",
         "category": "museum",
-        "why": "Her first institutional solo in NYC in nearly a decade: sound, lenticular prints, found theatrical backdrops, and a live performance series \u2014 all circling how restriction and autonomy operate in space; gallery is open through Dec 22, then closes for holidays and reopens January 6.",
-        "url": "https://thekitchen.org/program/steffani-jemison-cant/",
-        "date": "Tue, Dec 22"
+        "why": "Jemison works at the intersection of performance, text, and collective voice \u2014 this show is worth catching if you want something quieter and more conceptually loaded than the blockbusters, the kind of practice that rewards sitting with it.",
+        "url": "https://thekitchen.org/",
+        "date": "Dec 23 \u2013 Jan 6"
       },
       {
-        "name": "Siena: The Art of Bronze, 1450\u20131500",
-        "venue": "The Frick Collection, 1 East 70th Street, Manhattan",
-        "date_start": "2026-12-22",
-        "date_end": "2027-01-05",
+        "name": "Neue Galerie 25th Anniversary Exhibition",
+        "venue": "Neue Galerie, 1048 Fifth Avenue, Upper East Side",
+        "date_start": "2026-12-23",
+        "date_end": "2027-01-06",
         "category": "museum",
-        "why": "Roughly 40 works \u2014 Donatello, Vecchietta, Francesco di Giorgio \u2014 examining bronze not just as beauty but as the intersection of technical ingenuity and political constraint in 15th-century Siena; the kind of deep-time craft obsession that rewards slow looking.",
-        "url": "https://www.frick.org/exhibitions/siena",
-        "date": "Dec 22 \u2013 Jan 5"
+        "why": "The Neue's collection of early 20th-century German and Austrian design and fine art is one of the most coherent institutional visions in New York \u2014 the 25th anniversary show is a chance to see the whole argument made in one room, right before the announced 2028 Met merger changes it forever.",
+        "url": "https://www.neuegalerie.org/",
+        "date": "Dec 23 \u2013 Jan 6"
       },
       {
-        "name": "End Times IV: Hellfire! (New Year's Eve)",
-        "venue": "Purgatory, Ridgewood, Queens",
-        "date_start": "2026-12-31",
-        "date_end": "2026-12-31",
+        "name": "Phish New Year's Run",
+        "venue": "Madison Square Garden, Midtown Manhattan",
+        "date_start": "2026-12-30",
+        "date_end": "2027-01-02",
         "category": "concert",
-        "why": "A self-described 'New Year's Eve party for the end of the world' at one of NYC's small experimental music venues \u2014 the kind of subculture ritual that's visible and strange before it hardens into institution.",
-        "url": "https://dice.fm/browse/new_york-5bbf4db0f06331478e9b2c59/music/gig/experimental",
-        "date": "Thu, Dec 31"
+        "why": "Four nights of improvised long-form rock at MSG across New Year's \u2014 if you've never been, the social system around Phish (the lots, the rituals, the regulars) is as interesting as the music, a 40-year-old scene with its own economy and mythology still running.",
+        "url": "https://www.phish.com/",
+        "date": "Dec 30 \u2013 Jan 2"
       }
     ]
   },

@@ -1,11 +1,10 @@
 {
-  "feeds": 60,
-  "mined": 47,
-  "videos": 8,
+  "feeds": 73,
+  "mined": 43,
+  "videos": 7,
   "video_titles": [
     "Why does everything important run on Linux?",
     "What produces most of the oxygen on Earth?",
-    "I went back to my old job to tear down their new 3D printer",
     "A Pump With No Moving Parts",
     "Rembrandt: Great Art Explained",
     "The Swan",
@@ -13,18 +12,16 @@
     "I Investigated the Biggest Myth in 3D Printing"
   ],
   "supplemental": false,
-  "final_items": 9,
+  "final_items": 8,
   "final_sources": [
-    "ASML Investor Relations",
     "Ars Technica",
-    "MIT Technology Review",
-    "Nautilus",
-    "ScienceDaily / University of Cincinnati",
-    "Simon Willison's Weblog",
-    "Washington Post / dnyuz",
-    "jason.today",
-    "mutable.cc"
+    "Dwarkesh Podcast",
+    "METR",
+    "Mistral AI",
+    "Plicara AI",
+    "The Hindu / VisionIAS",
+    "Xena Project"
   ],
-  "had_video": false,
-  "run_at": "2026-12-22T11:37:57.373136+00:00"
+  "had_video": true,
+  "run_at": "2026-12-23T11:38:25.425380+00:00"
 }
