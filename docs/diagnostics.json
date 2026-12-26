@@ -1,6 +1,6 @@
 {
-  "feeds": 61,
-  "mined": 60,
+  "feeds": 38,
+  "mined": 53,
   "videos": 4,
   "video_titles": [
     "Why does everything important run on Linux?",
@@ -9,18 +9,16 @@
     "I Investigated the Biggest Myth in 3D Printing"
   ],
   "supplemental": false,
-  "final_items": 9,
+  "final_items": 7,
   "final_sources": [
-    "Calif.io Security Research",
-    "Colossal",
-    "Euronews",
-    "Globe TV",
-    "Robin Sloan",
-    "Semafor",
-    "VectorWire / Nvidia",
-    "mackgrenfell.com",
-    "oss-security / Openwall"
+    "Anadolu Agency",
+    "Anadolu Agency / Reuters",
+    "Azimuth / John Carlos Baez",
+    "LessWrong",
+    "Levi's Blog / HN",
+    "Reuters / Globe TV",
+    "YouTube"
   ],
-  "had_video": false,
-  "run_at": "2026-12-25T11:38:30.724058+00:00"
+  "had_video": true,
+  "run_at": "2026-12-26T11:37:45.579279+00:00"
 }
