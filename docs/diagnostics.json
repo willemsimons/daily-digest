@@ -1,6 +1,6 @@
 {
-  "feeds": 38,
-  "mined": 53,
+  "feeds": 33,
+  "mined": 48,
   "videos": 4,
   "video_titles": [
     "Why does everything important run on Linux?",
@@ -9,16 +9,17 @@
     "I Investigated the Biggest Myth in 3D Printing"
   ],
   "supplemental": false,
-  "final_items": 7,
+  "final_items": 8,
   "final_sources": [
-    "Anadolu Agency",
-    "Anadolu Agency / Reuters",
-    "Azimuth / John Carlos Baez",
-    "LessWrong",
-    "Levi's Blog / HN",
-    "Reuters / Globe TV",
-    "YouTube"
+    "Archaeology Magazine",
+    "Au79 Macro Research + Anadolu Agency",
+    "Epoch AI",
+    "Latent Spaces / Substack",
+    "MIT Media Lab",
+    "Nippon.com",
+    "Research preprint",
+    "Reuters via Yahoo News"
   ],
-  "had_video": true,
-  "run_at": "2026-12-26T11:37:45.579279+00:00"
+  "had_video": false,
+  "run_at": "2026-12-27T11:39:45.845736+00:00"
 }
