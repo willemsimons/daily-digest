@@ -1,95 +1,84 @@
 {
   "digest": {
-    "intro": "Three theaters hot, one mosaic quiet, and compute meets its limits.",
+    "intro": "The U.S. bombs Cuba for the first time since 1961, and nothing else holds still.",
     "sections": [
       {
         "heading": "World",
         "items": [
           {
-            "title": "Russia, Iran, Hezbollah, Iraq, Cuba \u2014 Five Escalations, One Morning",
-            "source": "Au79 Macro Research + Anadolu Agency",
-            "url": "https://martyau79.substack.com/p/26dec2026-geopolitical-intelligence",
-            "blurb": "Russia ended its Christmas ceasefire and hit ten Ukrainian regions within hours of expiration. Simultaneously: Iran claims three to four tankers struck mines in Hormuz (the US disputes this), India confirms an attack that injured three of its crew near Oman, Israel killed Hezbollah's chief of staff in Lebanon, Iraq ordered maximum nationwide military readiness, and US Air Force tankers staged in Florida as Trump weighs Cuba action. The convergence of all three major theaters \u2014 plus a biosecurity footnote of three confirmed MERS-CoV cases in Xinjiang \u2014 in a single 24-hour window is the kind of simultaneity that tends to get remembered.",
+            "title": "The U.S. Just Bombed Cuba",
+            "source": "Wikipedia (live)",
+            "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+            "blurb": "On December 28, F-35s dropped 32 precision-guided munitions on drone and missile production facilities in Havana Harbor \u2014 the most direct U.S. military action against Cuba since the Bay of Pigs in 1961. The attack is part of a broader escalation called Operation Southern Spear that began after 32 Cuban soldiers were killed in a U.S. Venezuela operation earlier this year. Thirteen Caribbean nations had offered to mediate; bipartisan congressional opposition was already on record when the bombs fell.",
+            "tags": [
+              "geopolitics",
+              "military",
+              "cuba"
+            ]
+          },
+          {
+            "title": "Three Hot Fronts at Once: Cuba, Lebanon, Ukraine",
+            "source": "Nicholas Kondisenko / Substack",
+            "url": "https://nicholaskondisenko.substack.com/p/global-affairs-briefing-28-december",
+            "blurb": "A clean triage of today's simultaneous crises: Israel killed a senior Hezbollah commander (Abu Issa) in strikes Lebanon's president called a sovereignty violation; Ukraine's intelligence warns of a major Russian attack before New Year's after the Christmas ceasefire expired; a Russian drone entered and crashed in Polish airspace, the kind of incident that keeps NATO planners awake. The Cuba story is the headline but it's not the only fire.",
             "tags": [
               "geopolitics",
               "conflict",
-              "escalation"
-            ]
-          },
-          {
-            "title": "China Finishes Its Trade Barrier Investigation \u2014 and Files the Results Away",
-            "source": "Reuters via Yahoo News",
-            "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-27th-110015373.html",
-            "blurb": "Beijing wrapped its US trade barrier probe days after extending the trade truce, then withheld the conclusions. Completing an investigation without publishing findings is a classic coercive ambiguity move: the threat stays live, the pressure is maintained, and China enters 2027 negotiations holding a loaded document. It signals careful leverage management rather than either confrontation or concession.",
-            "tags": [
-              "trade",
-              "china",
-              "geopolitics"
+              "global"
             ]
           }
         ]
       },
       {
-        "heading": "Ideas worth the detour",
+        "heading": "The machine closes",
         "items": [
           {
-            "title": "The Bitter Lesson of Biology: Why Compute Can't Just Win Here",
-            "source": "Latent Spaces / Substack",
-            "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-            "blurb": "Aaron Feller takes direct aim at Amodei and Hassabis's claim that AI will compress a century of biology into a decade, tracing it back to Rich Sutton's 'Bitter Lesson' \u2014 the ML dogma that compute plus scale always beats hand-engineered knowledge. The counter-argument is specific: roughly 19,000\u201320,000 human protein-coding genes exist, and a large fraction still have unknown function; the validation loop requires wet-lab physics, not more GPUs; and biology's ground truth doesn't scale the way a chess engine's does. Sharp enough that the technical community gave it 400+ HN points.",
+            "title": "Pulling Up the Ladder, Locking Down the Future",
+            "source": "Josh Strange",
+            "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+            "blurb": "A sharp, undecorated argument: the Darios and Sams got to the AI frontier using open technology, open research, open culture \u2014 and are now using regulatory capture and capability moats to make sure no one follows. Strange notes Anthropic already blocked agent access to Amazon with zero explanation, and frames the broader pattern as incumbents pulling the ladder up behind them. The tone is a former believer's disillusionment, which makes it hit harder than a pure polemic.",
             "tags": [
               "ai",
-              "biology",
-              "science"
+              "power",
+              "open source"
             ]
           },
           {
-            "title": "gyurareru: Japan Coins a Verb for Being Made Obsolete by AI",
-            "source": "Nippon.com",
-            "url": "https://www.nippon.com/en/articles/-/58275",
-            "blurb": "Sanseid\u014d, the Japanese dictionary publisher, named gyurareru (\u30ae\u30e5\u3089\u308c\u308b) its word of the year \u2014 a passive verb built from the second syllable of 'singularity' plus the Japanese suffix -rareru, meaning to have something unwelcome done to you. The example sentences are bleak and funny: 'No matter how much programming you learn, AI's still going to make you obsolete.' Language crystallizing around a new fear before the fear has fully arrived is always a leading indicator worth noting.",
-            "tags": [
-              "language",
-              "ai",
-              "culture"
-            ]
-          },
-          {
-            "title": "Frontier AI Runs on a Laptop ~11 Months After It Runs on a Cluster",
-            "source": "Epoch AI",
-            "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-            "blurb": "Epoch's empirical tracking shows open-weight models under 40 billion parameters reach frontier capability an average of 11.2 months after the closed frontier sets the benchmark \u2014 and that gap is holding steady. The nuance is in where it's narrower: small open models are only 5\u20137 months behind on agentic coding and STEM reasoning, but 28 months behind on offline factual recall. Meta's Muse Glimmer 1.5 (30B, released December 18) already sits near Claude Opus 4.6 performance from February 2026, running on a 48GB MacBook Pro.",
+            "title": "Agentic Engineering: What Still Doesn't Work",
+            "source": "Simon Willison / Armin Ronacher",
+            "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+            "blurb": "Ronacher's year-end is the rare piece that refuses both hype and dismissal \u2014 he's building in the space while watching most of his former colleagues opt out entirely, and he thinks that's a catastrophic loss. His specific concern: the people with the deepest technical judgment and the most hard-won skepticism are the ones leaving the conversation just as it matters most, and the open-source communities who won the last software freedom fight aren't showing up for this one.",
             "tags": [
               "ai",
-              "open source",
-              "inference"
+              "engineering",
+              "open source"
             ]
           }
         ]
       },
       {
-        "heading": "Making things",
+        "heading": "Deep substrate",
         "items": [
           {
-            "title": "Procedural Floral Fill for Arbitrary Shapes \u2014 MIT Media Lab",
-            "source": "MIT Media Lab",
-            "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-            "blurb": "A new algorithm that packs any arbitrary boundary \u2014 including letterforms \u2014 with dense, non-overlapping, procedurally generated floral patterns using Poisson disk sampling for anchor placement and Voronoi diagrams to bound each ornamental element. The aesthetic target is explicitly the decorative tradition of medieval manuscripts, Chinese ceramics, and Islamic tilework: high spatial frequency, planar, plastic. The core ideas are designed to generalize beyond florals to most ornamental pattern types \u2014 which means CNC toolpaths, textile fill, and generative texture are all obvious next destinations.",
+            "title": "New Practical Collisions on SHA-512",
+            "source": "IACR ePrint",
+            "url": "https://eprint.iacr.org/2026/3595",
+            "blurb": "Researchers just demonstrated the first practical standard-IV collision attacks on 37- and 38-step SHA-512, at complexities of 2^52.39 and 2^53.58 compressions respectively \u2014 verified with concrete colliding message pairs. Full 80-step SHA-512 isn't broken, but every attack on step-reduced variants narrows the security margin and rewrites what cryptographers thought they knew about how much buffer was left. SHA-512 is in TLS, git, package managers, and most of the quiet infrastructure the world runs on.",
             "tags": [
-              "generative",
-              "algorithms",
-              "art"
+              "cryptography",
+              "security",
+              "infrastructure"
             ]
           },
           {
-            "title": "WorldFlow: Video Generation in Semantic Space, Not Pixel Space",
-            "source": "Research preprint",
-            "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-            "blurb": "WorldFlow separates 'what is happening in the world' from 'what it looks like on screen' \u2014 a text-conditioned flow model first generates latent world states in V-JEPA representation space, then a second-stage model renders those into actual video frames. The claimed benefit is better temporal coherence, because the generative model is operating on semantic structure rather than pixel noise. The same world-state can then be rendered into depth maps, optical flow, or other modalities without rerunning the main generation \u2014 which matters for anyone building tools rather than just demos.",
+            "title": "Riemann-8K: Mining a 17-Million-Line Proof for AI Training Data",
+            "source": "arXiv",
+            "url": "https://arxiv.org/abs/2612.32252",
+            "blurb": "Levent Alp\u00f6ge's November proof of the Riemann Hypothesis \u2014 developed with Claude and spanning 17 million lines of Lean \u2014 turns out to be a goldmine as training data: researchers replayed intermediate proof steps to generate 8,058 formally verified demonstrations from 4,139 theorems. Fine-tuning on this pushed Qwen3.8-27B's pass@4 on miniF2F from 39% to 70%, with over three-quarters of the gain coming from theorems the model had previously failed on entirely. Solving a 167-year-old problem as a byproduct made the system dramatically better at solving future hard problems.",
             "tags": [
-              "video generation",
               "ai",
-              "generative"
+              "mathematics",
+              "formal proof"
             ]
           }
         ]
@@ -98,13 +87,13 @@
         "heading": "Off the map",
         "items": [
           {
-            "title": "The Floor Where Aristotle Taught Alexander the Great",
-            "source": "Archaeology Magazine",
-            "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-            "blurb": "Archaeologists at Mieza in northern Greece uncovered a 150-square-meter pebble mosaic \u2014 the largest Classical-era pavement known \u2014 in the gymnasium where Aristotle ran his curriculum for the young Alexander and other Macedonian youths in the mid-4th century BCE. The floor is a central white flower radiating into lilies, roses, crocuses, irises, and daffodils, bordered by a Greek key pattern that matches a gold and ivory shield owned by Alexander's father Philip II, with four half-woman, half-flower figures in the corners. It's a 2,300-year-old decorative object from a specific room where the future of the known world was being educated, and it's gorgeous.",
+            "title": "A Neural Network Running Inside Super Mario Bros. via Arbitrary Code Execution",
+            "source": "echo.ls",
+            "url": "https://echo.ls/smb1-ace/",
+            "blurb": "On Christmas Day, a speedrunner discovered a memory corruption bug in World 1-2 that allows arbitrary 6502 instructions to be injected into NES RAM using only controller inputs \u2014 and someone immediately used it to load a working neural network into the running game. The network is a quantized 4-input perceptron that reads SMB1 RAM live and beats World 1-1 autonomously; a follow-up crammed a 1-layer GPT-like Transformer (D=4, 8-token context window) into 1,797 of the NES's 2,048 bytes of CPU RAM, allocated across 8 non-contiguous segments. The NES as an accidental compute substrate, operated via joystick.",
             "tags": [
-              "archaeology",
-              "history",
+              "hardware",
+              "systems",
               "craft"
             ]
           }
@@ -113,118 +102,102 @@
     ],
     "facts": [
       {
-        "fact": "Out of roughly 19,000\u201320,000 human protein-coding genes, a large fraction still have no known function \u2014 and yet AI is being asked to cure all disease within a decade.",
-        "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"
+        "fact": "The last direct U.S. military action against Cuba before today's strikes was the Bay of Pigs invasion in 1961 \u2014 a 65-year gap.",
+        "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
       },
       {
-        "fact": "The pebble mosaic found at Mieza \u2014 where Aristotle taught Alexander \u2014 is three times larger than a similar pavement found in the royal palace at Aigai, and both appear to have been designed by the same artist.",
-        "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
+        "fact": "The entire GPT-like Transformer loaded into Super Mario Bros. fits in 1,797 bytes \u2014 251 bytes smaller than the NES's total CPU RAM of 2,048 bytes.",
+        "url": "https://echo.ls/smb1-ace/"
       },
       {
-        "fact": "Meta's Muse Glimmer 1.5 (30B parameters) sets a new record for under-40B models on the ECI benchmark, landing near Claude Opus 4.6 performance from February 2026 \u2014 and runs on a consumer MacBook Pro.",
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        "fact": "The new SHA-512 collision at 38 steps requires only 7.06 GiB of computation \u2014 a practical attack a researcher could run on a laptop.",
+        "url": "https://eprint.iacr.org/2026/3595"
       },
       {
-        "fact": "The WHO confirmed three human MERS-CoV cases in Urumqi, Xinjiang on December 24 \u2014 one fatal, source undetermined, with a 99.87% genomic match to a Kazakhstan camel sequence.",
-        "url": "https://martyau79.substack.com/p/26dec2026-geopolitical-intelligence"
+        "fact": "Levent Alp\u00f6ge's Lean proof of the Riemann Hypothesis spans more than 17 million lines \u2014 by far the longest formal mathematical proof ever produced.",
+        "url": "https://arxiv.org/abs/2612.32252"
       },
       {
-        "fact": "The Japanese word gyurareru is built from the second syllable of 'singularity' plus the passive suffix -rareru, and was named Sanseid\u014d's word of the year for 2026 \u2014 it means specifically to have your work or livelihood taken by AI.",
-        "url": "https://www.nippon.com/en/articles/-/58275"
+        "fact": "32 Cuban soldiers were killed in a U.S. operation in Venezuela on January 3, 2026 \u2014 a fact that preceded and arguably triggered today's escalation toward Cuba.",
+        "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
       }
     ],
     "make_something": null,
     "art_picks": [
       {
         "medium": "film",
-        "title": "Walkabout",
-        "creator": "Nicolas Roeg",
-        "why": "A survival story that works as a pure system: two world-models collide in the Australian outback and neither can read the other's signals. Roeg's editing is structural \u2014 time, ritual, and perception folded into one another \u2014 and the film keeps asking what it means to know an environment versus be legible to it.",
-        "url": "https://letterboxd.com/film/walkabout/"
-      },
-      {
-        "medium": "art",
-        "title": "Sol LeWitt \u2014 Wall Drawings",
-        "creator": "Sol LeWitt",
-        "why": "The instructions ARE the work; the execution is always someone else's. LeWitt turned authorship into a protocol and a wall into an argument about where art actually lives \u2014 in the system or the surface. The MASS MoCA installation is the most complete place to encounter this, but the concept travels anywhere.",
-        "url": "https://massmoca.org/sol-lewitt/"
+        "title": "Sans Soleil",
+        "creator": "Chris Marker",
+        "why": "A film-essay that treats memory, ritual, and image itself as systems \u2014 the whole thing is about how cultures construct reality through the pictures they keep. Jafa's archive obsession and Marker's are the same impulse, forty years apart.",
+        "url": "https://letterboxd.com/film/sans-soleil/"
       },
       {
         "medium": "music",
-        "title": "Vespertine",
-        "creator": "Bj\u00f6rk",
-        "why": "One of the most architecturally deliberate albums made \u2014 microbeats, music boxes, harps, and choirs assembled like a physical environment you inhabit rather than a sequence you listen through. It's domestic scale made epic, the digital and the organic sewn into each other so completely the seam disappears.",
-        "url": "https://bjork.com/music/vespertine"
+        "title": "KICK i / KICK ii / KICK iii",
+        "creator": "Arca",
+        "why": "Body-as-glitch-system, identity as constantly recompiling code \u2014 expressive surface with deep structural violence underneath. The trilogy plays like a generative 3D render that also happens to be a confessional. Exactly the physical-digital edge you work at.",
+        "url": "https://www.youtube.com/watch?v=YFVhlwnHv2c"
+      },
+      {
+        "medium": "art",
+        "title": "Agnes Martin: Her Life and Art",
+        "creator": "Agnes Martin",
+        "why": "Martin spent decades reducing painting to ruled lines and wash \u2014 the grid as a feedback loop for perception, not decoration. The work is about the invisible system that holds a surface together, which is the same question you're asking in generative 3D.",
+        "url": "https://www.guggenheim.org/artwork/artist/agnes-martin"
       }
     ],
     "events": [
       {
+        "name": "Arthur Jafa: I Am Tony",
+        "venue": "New Museum, 235 Bowery, Manhattan",
+        "date_start": "2026-12-28",
+        "date_end": "2027-01-03",
+        "category": "museum",
+        "why": "Last week of Jafa's first US survey \u2014 forty years of image-hoarding turned into an architectural archive; his filmic language uses Black popular music as structural grammar, which is exactly the 'systems made visible in culture' vein you live in.",
+        "url": "https://www.newmuseum.org/exhibition/arthur-jafa-i-am-tony/",
+        "date": "Dec 28 \u2013 Jan 3"
+      },
+      {
         "name": "Virgil Abloh: The Codes",
-        "venue": "The Shed, 545 West 30th Street, Hudson Yards",
-        "date_start": "2026-12-27",
-        "date_end": "2027-01-10",
+        "venue": "The Shed, 545 W 30th St, Hudson Yards",
+        "date_start": "2026-12-28",
+        "date_end": "2027-01-18",
         "category": "museum",
-        "why": "Nearly 1,000 objects from Abloh's archive across 28,000 sq ft \u2014 fashion, architecture, music, unreleased prototypes, and a recreation of his Paris office \u2014 framed around his open-source design philosophy; it's a show about process and remix as world-building, not a hagiography.",
-        "url": "https://www.theshed.org/program",
-        "date": "Dec 27 \u2013 Jan 10"
+        "why": "Nearly 1,000 objects across 28,000 sq ft including his raw design files in an interactive media lab and a recreation of his Paris office \u2014 less retrospective hagiography, more an excavation of how one person used mythology, remixing, and status symbols as a design methodology.",
+        "url": "https://www.theshed.org/program/304-virgil-abloh-the-codes",
+        "date": "Dec 28 \u2013 Jan 18"
       },
       {
-        "name": "Krasner and Pollock: Past Continuous",
-        "venue": "The Metropolitan Museum of Art, Gallery 899 (Tisch Galleries), Fifth Avenue at 82nd St",
-        "date_start": "2026-12-27",
-        "date_end": "2027-01-10",
+        "name": "Steffani Jemison: Cant",
+        "venue": "The Kitchen, 512 W 19th St, Chelsea",
+        "date_start": "2026-12-28",
+        "date_end": "2027-02-06",
         "category": "museum",
-        "why": "The first major dual survey of Krasner and Pollock in over 20 years \u2014 120+ works run in parallel, foregrounding Krasner as an equal rather than a footnote; the curatorial conceit (two feedback loops entangled across decades) is exactly the kind of structural argument that earns exhibition format.",
-        "url": "https://www.metmuseum.org/exhibitions/krasner-pollock-past-continuous",
-        "date": "Dec 27 \u2013 Jan 10"
+        "why": "Jemison works in the gap between language, performance, and image \u2014 'Cant' (double meaning: tilted/insincere speech) is an installation about how people use coded language to signal belonging and exclude; invisible social systems made totally visceral.",
+        "url": "https://thekitchen.org",
+        "date": "Dec 28 \u2013 Feb 6"
       },
       {
-        "name": "Shin Gallery: Terrain",
-        "venue": "Shin Gallery, 322 Grand Street, Lower East Side",
-        "date_start": "2026-12-27",
-        "date_end": "2027-01-10",
+        "name": "Yannie Yiyang Gu & Yena Seo-Yeon Park: Tip of the Tongue",
+        "venue": "FLOHAUS Gallery, New York",
+        "date_start": "2026-12-28",
+        "date_end": "2027-01-13",
         "category": "museum",
-        "why": "A group show running through mid-January at one of the LES's most quietly rigorous spaces \u2014 worth checking against their current program listing for the specific artists, but Shin consistently programs work that sits at the edge of object and environment.",
-        "url": "https://www.shingallery.com",
-        "date": "Dec 27 \u2013 Jan 10"
+        "why": "A two-person show whose title alone signals the territory \u2014 the word just out of reach, the threshold between intention and expression \u2014 small gallery, specific vision, the kind of precise two-artist pairing that tends to be more electrically charged than a solo show.",
+        "url": "https://artguide.artforum.com/exhibitions/new-york/",
+        "date": "Dec 28 \u2013 Jan 13"
       },
       {
-        "name": "Tempest Gallery: Zakariya Abdul-Qadir \u2014 SiteSeer",
-        "venue": "Tempest Gallery, Brooklyn",
-        "date_start": "2026-12-27",
-        "date_end": "2027-01-09",
-        "category": "museum",
-        "why": "A solo show by Abdul-Qadir running into early January \u2014 the title alone signals work about perception and site; a small gallery that picks carefully, worth the trip if you're doing a Brooklyn run.",
-        "url": "https://www.tempestgallery.art",
-        "date": "Dec 27 \u2013 Jan 9"
-      },
-      {
-        "name": "Phish New Year's Run \u2014 100th MSG Show",
-        "venue": "Madison Square Garden, 4 Pennsylvania Plaza",
-        "date_start": "2026-12-30",
-        "date_end": "2027-01-02",
+        "name": "ETERNIA Closing: Sasha, DJ Vibe, Clive Henry, Analog Soul",
+        "venue": "Refuge, 366 Ten Eyck St, East Williamsburg, Brooklyn",
+        "date_start": "2027-01-02",
+        "date_end": "2027-01-03",
         "category": "concert",
-        "why": "Four nights culminating in Phish's literal 100th show at the Garden \u2014 a band whose audience is basically a self-organizing ritual community, and whose NYE sets are elaborate live systems experiments; the milestone framing makes the final night a genuine event within the event.",
-        "url": "https://www.phish.com",
-        "date": "Dec 30 \u2013 Jan 2"
+        "why": "The closing cap of a 69-hour New Year's marathon at Refuge \u2014 a 500-cap underground club built around a custom four-point REX sound system designed by its co-founder; Sasha goes 4\u20136am, which is the rare format where the room and the system are the art.",
+        "url": "https://www.eventbrite.com/e/eternia-closing-sasha-dj-vibe-clive-henry-analog-soul-tickets-2004746079490",
+        "date": "Jan 2\u20133"
       }
     ]
   },
-  "trial_sources": [
-    {
-      "name": "Chartbook by Adam Tooze",
-      "feed_url": "https://adamtooze.substack.com/feed",
-      "why": "A Columbia historian's freewheeling synthesis of economics, geopolitics, and deep history \u2014 more rigorous than journalism, wilder than academia, and cited by virtually every serious thinker covering global power shifts."
-    },
-    {
-      "name": "CNC Kitchen (Stefan Hermann)",
-      "feed_url": "https://www.cnckitchen.com/blog.rss",
-      "why": "An aerospace/additive manufacturing engineer who runs actual controlled experiments on 3D printing materials and publishes the data \u2014 engineering-grade signal for a reader who cares about making physical things well."
-    },
-    {
-      "name": "The Niche \u2014 Paul Knoepfler",
-      "feed_url": "https://ipscell.com/feed",
-      "why": "A UC Davis stem cell biologist who has independently covered regenerative medicine, peptides, and longevity research since 2010 \u2014 the rare expert voice that is both credentialed and unaffiliated with industry hype."
-    }
-  ]
+  "trial_sources": []
 }
