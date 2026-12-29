@@ -1,84 +1,95 @@
 {
   "digest": {
-    "intro": "The U.S. bombs Cuba for the first time since 1961, and nothing else holds still.",
+    "intro": "F-35s over Havana, hidden device scans, and a boomerang skull finally explained.",
     "sections": [
       {
         "heading": "World",
         "items": [
           {
-            "title": "The U.S. Just Bombed Cuba",
-            "source": "Wikipedia (live)",
-            "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
-            "blurb": "On December 28, F-35s dropped 32 precision-guided munitions on drone and missile production facilities in Havana Harbor \u2014 the most direct U.S. military action against Cuba since the Bay of Pigs in 1961. The attack is part of a broader escalation called Operation Southern Spear that began after 32 Cuban soldiers were killed in a U.S. Venezuela operation earlier this year. Thirteen Caribbean nations had offered to mediate; bipartisan congressional opposition was already on record when the bombs fell.",
+            "title": "US Airstrikes on Cuba: The Bay of Pigs Sequel Nobody Planned For",
+            "source": "Intelligence Original",
+            "url": "https://intelligenceoriginal.com/2026/12/29/intelligence-briefing-29-december-2026/",
+            "blurb": "F-35s hit Havana's naval shipyard, Cuba severed diplomatic ties, the UN condemned the strike \u2014 the most direct US military action against Cuba since 1961. Intelligence Original is worth reading here specifically because it separates what's corroborated from what's still alleged, in a news cycle already thick with competing claims. Meanwhile today also saw Iranian-linked drone operations threatening Gulf shipping lanes near Hormuz, a Putin-acknowledged Finnish airspace violation, and the Sudan-Ethiopia border displacement count hit 3,550 people in 48 hours \u2014 multiple pressure points activating simultaneously.",
             "tags": [
               "geopolitics",
-              "military",
+              "conflict",
               "cuba"
             ]
           },
           {
-            "title": "Three Hot Fronts at Once: Cuba, Lebanon, Ukraine",
-            "source": "Nicholas Kondisenko / Substack",
-            "url": "https://nicholaskondisenko.substack.com/p/global-affairs-briefing-28-december",
-            "blurb": "A clean triage of today's simultaneous crises: Israel killed a senior Hezbollah commander (Abu Issa) in strikes Lebanon's president called a sovereignty violation; Ukraine's intelligence warns of a major Russian attack before New Year's after the Christmas ceasefire expired; a Russian drone entered and crashed in Polish airspace, the kind of incident that keeps NATO planners awake. The Cuba story is the headline but it's not the only fire.",
+            "title": "The Chip Law Trump Didn't Sign \u2014 and Taiwan's Rejection of Being Called 'Part of China'",
+            "source": "Global Affairs Briefing",
+            "url": "https://nicholaskondisenko.substack.com/p/global-affairs-briefing-29-december",
+            "blurb": "New semiconductor export restrictions tightening the chokehold on China's AI chip access became law without Trump's signature \u2014 he had reservations, it passed anyway. Simultaneously, Taiwan publicly rejected Trump's characterization of the island as 'part of China.' These two threads plus Cuba form a triangle that could interlock badly in 2027, when the administration will have to decide whether its rhetoric on Taiwan was performance or policy.",
             "tags": [
               "geopolitics",
-              "conflict",
-              "global"
+              "semiconductors",
+              "taiwan"
             ]
           }
         ]
       },
       {
-        "heading": "The machine closes",
+        "heading": "Trust and infrastructure",
         "items": [
           {
-            "title": "Pulling Up the Ladder, Locking Down the Future",
-            "source": "Josh Strange",
-            "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-            "blurb": "A sharp, undecorated argument: the Darios and Sams got to the AI frontier using open technology, open research, open culture \u2014 and are now using regulatory capture and capability moats to make sure no one follows. Strange notes Anthropic already blocked agent access to Amazon with zero explanation, and frames the broader pattern as incumbents pulling the ladder up behind them. The tone is a former believer's disillusionment, which makes it hit harder than a pure polemic.",
+            "title": "Anthropic's Hidden Device Scan: What 'Umber Finch' Actually Did",
+            "source": "GitHub / Umber-Finch-check",
+            "url": "https://github.com/LayoutXML/Umber-Finch-check",
+            "blurb": "Between December 15\u201328, Claude Desktop shipped an encrypted module called 'Umber Finch' that Anthropic's servers could remotely unlock after sign-in to collect device details \u2014 it ran silently, without user notification, and has four activation states: no trace, started, activated, or report accepted by server. An Anthropic engineer confirmed it was an anti-fraud test on some accounts and said it's been removed, but the module shipped across at least four version series and a higher version number doesn't guarantee it's gone. The companion script reads only local files and tells you exactly how far it got on your machine.",
             "tags": [
               "ai",
-              "power",
-              "open source"
+              "surveillance",
+              "trust"
             ]
           },
           {
-            "title": "Agentic Engineering: What Still Doesn't Work",
-            "source": "Simon Willison / Armin Ronacher",
-            "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-            "blurb": "Ronacher's year-end is the rare piece that refuses both hype and dismissal \u2014 he's building in the space while watching most of his former colleagues opt out entirely, and he thinks that's a catastrophic loss. His specific concern: the people with the deepest technical judgment and the most hard-won skepticism are the ones leaving the conversation just as it matters most, and the open-source communities who won the last software freedom fight aren't showing up for this one.",
+            "title": "The Morris Worm's Source Code, Found After 38 Years",
+            "source": "Stratosphere IPS",
+            "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+            "blurb": "The 1988 Morris Worm \u2014 first internet worm, first buffer overflow exploited in the wild, first NOP sled, first peer-to-peer malware, direct cause of CERT's creation \u2014 had its original source code declared too dangerous during Robert Morris's trial and then lost. Everything taught about it since has been reconstructed from decompilations. Sebastian Garcia tracked the original down and presented the find at 40C3, with a kicker: the real reason it took down the internet is not the reinfection-ratio mistake everyone repeats.",
             "tags": [
-              "ai",
-              "engineering",
-              "open source"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Deep substrate",
-        "items": [
-          {
-            "title": "New Practical Collisions on SHA-512",
-            "source": "IACR ePrint",
-            "url": "https://eprint.iacr.org/2026/3595",
-            "blurb": "Researchers just demonstrated the first practical standard-IV collision attacks on 37- and 38-step SHA-512, at complexities of 2^52.39 and 2^53.58 compressions respectively \u2014 verified with concrete colliding message pairs. Full 80-step SHA-512 isn't broken, but every attack on step-reduced variants narrows the security margin and rewrites what cryptographers thought they knew about how much buffer was left. SHA-512 is in TLS, git, package managers, and most of the quiet infrastructure the world runs on.",
-            "tags": [
-              "cryptography",
+              "internet history",
               "security",
-              "infrastructure"
+              "archaeology"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Making things",
+        "items": [
+          {
+            "title": "Claymation for Three.js \u2014 Real-Time Squash, Stretch, Fingerprints",
+            "source": "GitHub",
+            "url": "https://github.com/fournarin/claymation",
+            "blurb": "A Three.js kit that generates real-time claymation aesthetics \u2014 squash, stretch, fingerprint-texture surface \u2014 with no downloaded models and no video AI; every shape is built in code. It also ships a coding-agent skill: describe a scene in natural language and the agent sculpts, lights, animates at 12 poses per second, and renders video. Built by 30 people, shared by the Three.js team and Codrops \u2014 this is immediately usable for interactive WebGL work where you want something that looks handmade without being handmade.",
+            "tags": [
+              "webgl",
+              "three.js",
+              "generative"
             ]
           },
           {
-            "title": "Riemann-8K: Mining a 17-Million-Line Proof for AI Training Data",
-            "source": "arXiv",
-            "url": "https://arxiv.org/abs/2612.32252",
-            "blurb": "Levent Alp\u00f6ge's November proof of the Riemann Hypothesis \u2014 developed with Claude and spanning 17 million lines of Lean \u2014 turns out to be a goldmine as training data: researchers replayed intermediate proof steps to generate 8,058 formally verified demonstrations from 4,139 theorems. Fine-tuning on this pushed Qwen3.8-27B's pass@4 on miniF2F from 39% to 70%, with over three-quarters of the gain coming from theorems the model had previously failed on entirely. Solving a 167-year-old problem as a byproduct made the system dramatically better at solving future hard problems.",
+            "title": "Open-Source Metal 3D Printer: The RepRap Moment for LPBF",
+            "source": "Hackaday",
+            "url": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/",
+            "blurb": "The OISK (Open Industrial Starter Kit) is a fully open-source laser powder bed fusion metal printer \u2014 hardware, PCBs, software, all of it \u2014 with dual laser options: 60W diode or 200W fiber, sealed nitrogen chamber, circular bed, tested on 316L stainless steel. The team printed a 463-layer Benchy in six hours on the 60W diode. This is explicitly the RepRap analogy: low-cost open-source printing triggered the explosion in affordable plastic printers; this may do the same for metal.",
             "tags": [
-              "ai",
-              "mathematics",
-              "formal proof"
+              "fabrication",
+              "hardware",
+              "open source"
+            ]
+          },
+          {
+            "title": "Humane: An Interactive Autopsy of the AI Pin",
+            "source": "yanirnulman.com",
+            "url": "https://www.yanirnulman.com/humane",
+            "blurb": "Written by employee #4 at Humane \u2014 who joined as an intern in 2019 and helped design the initial interactions including the laser palm-projection \u2014 this is a design and culture post-mortem, not a product review. The interest is structural: what happens when the story of a device is so compelling that it sustains seven years of belief before the object itself has to show up and be used. The interactive format earns its form; this is the kind of essay that makes you want to think harder about what you're building and why.",
+            "tags": [
+              "design",
+              "ambient computing",
+              "failure"
             ]
           }
         ]
@@ -87,14 +98,14 @@
         "heading": "Off the map",
         "items": [
           {
-            "title": "A Neural Network Running Inside Super Mario Bros. via Arbitrary Code Execution",
-            "source": "echo.ls",
-            "url": "https://echo.ls/smb1-ace/",
-            "blurb": "On Christmas Day, a speedrunner discovered a memory corruption bug in World 1-2 that allows arbitrary 6502 instructions to be injected into NES RAM using only controller inputs \u2014 and someone immediately used it to load a working neural network into the running game. The network is a quantized 4-input perceptron that reads SMB1 RAM live and beats World 1-1 autonomously; a follow-up crammed a 1-layer GPT-like Transformer (D=4, 8-token context window) into 1,797 of the NES's 2,048 bytes of CPU RAM, allocated across 8 non-contiguous segments. The NES as an accidental compute substrate, operated via joystick.",
+            "title": "The US Military Tried to Shoot Down Venus. Multiple Times.",
+            "source": "Texas State University",
+            "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+            "blurb": "In July 1945, the Army Air Forces scrambled fighters to intercept a mysterious object hovering over Los Alamos \u2014 where the Manhattan Project was in its final weeks \u2014 and it was Venus. Earlier that same year, the battleship USS New York opened fire on what it believed was a Japanese secret weapon tracking the ship; also Venus, shining in the daytime sky near greatest elongation. Astronomer Donald Olson documented multiple such incidents across different eras, which collectively say something interesting about how institutions under pressure interpret ambiguous sensor data as threats.",
             "tags": [
-              "hardware",
-              "systems",
-              "craft"
+              "military history",
+              "perception",
+              "astronomy"
             ]
           }
         ]
@@ -102,24 +113,24 @@
     ],
     "facts": [
       {
-        "fact": "The last direct U.S. military action against Cuba before today's strikes was the Bay of Pigs invasion in 1961 \u2014 a 65-year gap.",
-        "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+        "fact": "The Morris Worm of 1988 was the first recorded use of a NOP sled \u2014 a technique still in use today \u2014 and its original source code had never been seen by any researcher until this month, 38 years later, because it was sealed as evidence during trial and then lost.",
+        "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
       },
       {
-        "fact": "The entire GPT-like Transformer loaded into Super Mario Bros. fits in 1,797 bytes \u2014 251 bytes smaller than the NES's total CPU RAM of 2,048 bytes.",
-        "url": "https://echo.ls/smb1-ace/"
+        "fact": "Claude Desktop's hidden 'Umber Finch' module shipped across at least four version series, and a higher version number is not a guarantee of removal \u2014 version 20.5529.0 for Windows was reported to still contain it.",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check"
       },
       {
-        "fact": "The new SHA-512 collision at 38 steps requires only 7.06 GiB of computation \u2014 a practical attack a researcher could run on a laptop.",
-        "url": "https://eprint.iacr.org/2026/3595"
+        "fact": "The open-source OISK metal 3D printer successfully printed a 463-layer stainless steel Benchy in roughly six hours using only a 60-watt diode laser \u2014 a consumer-grade laser class \u2014 inside a sealed nitrogen atmosphere.",
+        "url": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/"
       },
       {
-        "fact": "Levent Alp\u00f6ge's Lean proof of the Riemann Hypothesis spans more than 17 million lines \u2014 by far the longest formal mathematical proof ever produced.",
-        "url": "https://arxiv.org/abs/2612.32252"
+        "fact": "The USS New York opened fire on Venus during its voyage to participate in the invasion of Iwo Jima in early 1945, believing the planet to be a Japanese secret weapon tracking the ship through the sky.",
+        "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
       },
       {
-        "fact": "32 Cuban soldiers were killed in a U.S. operation in Venezuela on January 3, 2026 \u2014 a fact that preceded and arguably triggered today's escalation toward Cuba.",
-        "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+        "fact": "Diplocaulus, the boomerang-skulled Permian amphibian whose wide horn-span was assumed to generate lift for active predation, turns out via fluid dynamics modeling to have been poorly suited for sustained swimming \u2014 the shape was defensive, making it hard for ancient freshwater sharks to swallow.",
+        "url": "https://nautil.us/diplocaulus-the-boomerang-headed-amphibian-wasnt-an-ancient-predator-after-all-1287934/"
       }
     ],
     "make_something": null,
@@ -128,74 +139,74 @@
         "medium": "film",
         "title": "Sans Soleil",
         "creator": "Chris Marker",
-        "why": "A film-essay that treats memory, ritual, and image itself as systems \u2014 the whole thing is about how cultures construct reality through the pictures they keep. Jafa's archive obsession and Marker's are the same impulse, forty years apart.",
+        "why": "A film-essay that moves between Japan, Guinea-Bissau, and Iceland, treating memory, ritual, and image-making as one continuous system \u2014 Marker's voiceover traces invisible cultural codes the way a generative artist traces invisible rules in noise. It will make you want to rebuild your whole visual vocabulary.",
         "url": "https://letterboxd.com/film/sans-soleil/"
       },
       {
-        "medium": "music",
-        "title": "KICK i / KICK ii / KICK iii",
-        "creator": "Arca",
-        "why": "Body-as-glitch-system, identity as constantly recompiling code \u2014 expressive surface with deep structural violence underneath. The trilogy plays like a generative 3D render that also happens to be a confessional. Exactly the physical-digital edge you work at.",
-        "url": "https://www.youtube.com/watch?v=YFVhlwnHv2c"
+        "medium": "art",
+        "title": "Mycelium Network Society",
+        "creator": "Neri Oxman (Mediated Matter Group)",
+        "why": "Oxman's work sits precisely at the seam where biology, computation, and fabrication collapse into each other \u2014 structures grown by living systems, guided by algorithms, built for human inhabitation. The underlying obsession is how form encodes information, which is exactly the question your WebGL and generative 3D work keeps asking.",
+        "url": "https://oxman.com/"
       },
       {
-        "medium": "art",
-        "title": "Agnes Martin: Her Life and Art",
-        "creator": "Agnes Martin",
-        "why": "Martin spent decades reducing painting to ruled lines and wash \u2014 the grid as a feedback loop for perception, not decoration. The work is about the invisible system that holds a surface together, which is the same question you're asking in generative 3D.",
-        "url": "https://www.guggenheim.org/artwork/artist/agnes-martin"
+        "medium": "music",
+        "title": "Konx-om-Pax \u2014 Regional Surrealism",
+        "creator": "Konx-om-Pax (Tom Scholefield)",
+        "why": "A graphic designer turned musician who makes Glasgow sound like a glitched 90s public-access channel transmitting from the future \u2014 every track has a visual system embedded in it, and his self-designed artwork treats the record as a total object. The most 'builder-artist' record you haven't heard.",
+        "url": "https://konxompax.bandcamp.com/album/regional-surrealism"
       }
     ],
     "events": [
       {
-        "name": "Arthur Jafa: I Am Tony",
-        "venue": "New Museum, 235 Bowery, Manhattan",
-        "date_start": "2026-12-28",
-        "date_end": "2027-01-03",
+        "name": "UNFIXED \u2014 Group Exhibition",
+        "venue": "GOCA by Garde, 515 W 23rd Street, Chelsea",
+        "date_start": "2026-12-17",
+        "date_end": "2027-01-28",
         "category": "museum",
-        "why": "Last week of Jafa's first US survey \u2014 forty years of image-hoarding turned into an architectural archive; his filmic language uses Black popular music as structural grammar, which is exactly the 'systems made visible in culture' vein you live in.",
-        "url": "https://www.newmuseum.org/exhibition/arthur-jafa-i-am-tony/",
-        "date": "Dec 28 \u2013 Jan 3"
+        "why": "A smaller Chelsea gallery show running into late January \u2014 the title signals work in an indeterminate, process-forward mode, the kind of under-the-radar group exhibition where you're more likely to find something genuinely surprising than at a blue-chip solo.",
+        "url": "https://www.galleriesnow.net/exhibitions/new-york/",
+        "date": "Dec 17 \u2013 Jan 28"
       },
       {
         "name": "Virgil Abloh: The Codes",
-        "venue": "The Shed, 545 W 30th St, Hudson Yards",
-        "date_start": "2026-12-28",
+        "venue": "The Shed, 545 West 30th Street, Hudson Yards",
+        "date_start": "2026-12-29",
         "date_end": "2027-01-18",
         "category": "museum",
-        "why": "Nearly 1,000 objects across 28,000 sq ft including his raw design files in an interactive media lab and a recreation of his Paris office \u2014 less retrospective hagiography, more an excavation of how one person used mythology, remixing, and status symbols as a design methodology.",
-        "url": "https://www.theshed.org/program/304-virgil-abloh-the-codes",
-        "date": "Dec 28 \u2013 Jan 18"
+        "why": "Nearly 1,000 objects across 28,000 sq ft \u2014 fashion, architecture, music, and an interactive media lab where you can open Abloh's raw design files \u2014 structured around his 'Codes,' the transferable methods that let one obsessive mind work coherently across every discipline at once; the rare retrospective where the system behind the work is the actual exhibit.",
+        "url": "https://theshed.org",
+        "date": "Dec 29 \u2013 Jan 18"
       },
       {
-        "name": "Steffani Jemison: Cant",
-        "venue": "The Kitchen, 512 W 19th St, Chelsea",
-        "date_start": "2026-12-28",
-        "date_end": "2027-02-06",
-        "category": "museum",
-        "why": "Jemison works in the gap between language, performance, and image \u2014 'Cant' (double meaning: tilted/insincere speech) is an installation about how people use coded language to signal belonging and exclude; invisible social systems made totally visceral.",
-        "url": "https://thekitchen.org",
-        "date": "Dec 28 \u2013 Feb 6"
-      },
-      {
-        "name": "Yannie Yiyang Gu & Yena Seo-Yeon Park: Tip of the Tongue",
-        "venue": "FLOHAUS Gallery, New York",
-        "date_start": "2026-12-28",
-        "date_end": "2027-01-13",
-        "category": "museum",
-        "why": "A two-person show whose title alone signals the territory \u2014 the word just out of reach, the threshold between intention and expression \u2014 small gallery, specific vision, the kind of precise two-artist pairing that tends to be more electrically charged than a solo show.",
-        "url": "https://artguide.artforum.com/exhibitions/new-york/",
-        "date": "Dec 28 \u2013 Jan 13"
-      },
-      {
-        "name": "ETERNIA Closing: Sasha, DJ Vibe, Clive Henry, Analog Soul",
-        "venue": "Refuge, 366 Ten Eyck St, East Williamsburg, Brooklyn",
-        "date_start": "2027-01-02",
+        "name": "Arthur Jafa: I Am Tony",
+        "venue": "New Museum, 235 Bowery",
+        "date_start": "2026-12-29",
         "date_end": "2027-01-03",
+        "category": "museum",
+        "why": "His first full US museum survey \u2014 four decades of film, video installation, photography, and sculpture across two floors, cast mostly in darkness; Jafa's project of building a new visual language for Black life in America is one of the most formally serious things happening in contemporary art, and this is the last week to see it.",
+        "url": "https://www.newmuseum.org",
+        "date": "Dec 29 \u2013 Jan 3"
+      },
+      {
+        "name": "Tschabalala Self: Tools of Worship",
+        "venue": "Petzel Gallery, 35 East 67th Street",
+        "date_start": "2026-12-29",
+        "date_end": "2027-01-30",
+        "category": "museum",
+        "why": "Self builds figures from sewn, painted, and collaged fabric \u2014 bodies as constructed systems, identity as assemblage \u2014 the kind of work where the material logic is inseparable from the cultural argument, running quietly into late January if you miss the holiday crush.",
+        "url": "https://petzel.com",
+        "date": "Dec 29 \u2013 Jan 30"
+      },
+      {
+        "name": "Phish New Year's Run \u2014 100th MSG Show",
+        "venue": "Madison Square Garden",
+        "date_start": "2026-12-30",
+        "date_end": "2027-01-02",
         "category": "concert",
-        "why": "The closing cap of a 69-hour New Year's marathon at Refuge \u2014 a 500-cap underground club built around a custom four-point REX sound system designed by its co-founder; Sasha goes 4\u20136am, which is the rare format where the room and the system are the art.",
-        "url": "https://www.eventbrite.com/e/eternia-closing-sasha-dj-vibe-clive-henry-analog-soul-tickets-2004746079490",
-        "date": "Jan 2\u20133"
+        "why": "Four nights of live improvised system-music building in real time, culminating in the band's 100th performance at the Garden on January 2 \u2014 the milestone makes the feedback loop between the crowd and the band visible in a way it rarely is; less a concert than a ritual with 20,000 participants.",
+        "url": "https://phish.com",
+        "date": "Dec 30 \u2013 Jan 2"
       }
     ]
   },

@@ -1,24 +1,25 @@
 {
-  "feeds": 31,
-  "mined": 50,
+  "feeds": 41,
+  "mined": 48,
   "videos": 4,
   "video_titles": [
     "Why does everything important run on Linux?",
-    "Rembrandt: Great Art Explained",
+    "Great Art Explained: Rembrandt",
     "The Swan",
     "I Investigated the Biggest Myth in 3D Printing"
   ],
   "supplemental": false,
-  "final_items": 7,
+  "final_items": 8,
   "final_sources": [
-    "IACR ePrint",
-    "Josh Strange",
-    "Nicholas Kondisenko / Substack",
-    "Simon Willison / Armin Ronacher",
-    "Wikipedia (live)",
-    "arXiv",
-    "echo.ls"
+    "GitHub",
+    "GitHub / Umber-Finch-check",
+    "Global Affairs Briefing",
+    "Hackaday",
+    "Intelligence Original",
+    "Stratosphere IPS",
+    "Texas State University",
+    "yanirnulman.com"
   ],
   "had_video": false,
-  "run_at": "2026-12-28T11:37:49.449941+00:00"
+  "run_at": "2026-12-29T11:39:06.308877+00:00"
 }
