@@ -1,25 +1,25 @@
 {
-  "feeds": 41,
+  "feeds": 49,
   "mined": 48,
-  "videos": 4,
+  "videos": 2,
   "video_titles": [
-    "Why does everything important run on Linux?",
     "Great Art Explained: Rembrandt",
-    "The Swan",
     "I Investigated the Biggest Myth in 3D Printing"
   ],
   "supplemental": false,
-  "final_items": 8,
+  "final_items": 10,
   "final_sources": [
-    "GitHub",
-    "GitHub / Umber-Finch-check",
-    "Global Affairs Briefing",
-    "Hackaday",
-    "Intelligence Original",
-    "Stratosphere IPS",
-    "Texas State University",
-    "yanirnulman.com"
+    "380kv.eu",
+    "Ars Technica",
+    "Chaos Communication Congress",
+    "Council on Foreign Relations",
+    "Google Security Blog",
+    "Modern Diplomacy",
+    "Reuters",
+    "Simon Willison's Weblog",
+    "Wakefield Research",
+    "hkattelu.com"
   ],
-  "had_video": false,
-  "run_at": "2026-12-29T11:39:06.308877+00:00"
+  "had_video": true,
+  "run_at": "2026-12-30T11:38:00.994656+00:00"
 }
