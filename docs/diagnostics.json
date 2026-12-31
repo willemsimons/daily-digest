@@ -1,25 +1,25 @@
 {
-  "feeds": 49,
-  "mined": 48,
-  "videos": 2,
+  "feeds": 45,
+  "mined": 57,
+  "videos": 3,
   "video_titles": [
+    "The Deadliest Radiation Problem No One Knows About",
     "Great Art Explained: Rembrandt",
     "I Investigated the Biggest Myth in 3D Printing"
   ],
   "supplemental": false,
   "final_items": 10,
   "final_sources": [
-    "380kv.eu",
-    "Ars Technica",
-    "Chaos Communication Congress",
-    "Council on Foreign Relations",
-    "Google Security Blog",
-    "Modern Diplomacy",
-    "Reuters",
-    "Simon Willison's Weblog",
-    "Wakefield Research",
-    "hkattelu.com"
+    "Anadolu Agency",
+    "Hackaday",
+    "IntelligenceOriginal",
+    "NIST",
+    "Nature",
+    "Nick Drozd's blog",
+    "Symbolic Software",
+    "The Guardian",
+    "Veritasium"
   ],
   "had_video": true,
-  "run_at": "2026-12-30T11:38:00.994656+00:00"
+  "run_at": "2026-12-31T11:38:06.486410+00:00"
 }

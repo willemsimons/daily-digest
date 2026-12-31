@@ -1,237 +1,231 @@
 {
   "digest": {
-    "intro": "America bombs its neighbor; fish become lasers; infrastructure runs on shadows.",
+    "intro": "The last day of 2026 cracks open several things that won't close again.",
     "sections": [
       {
         "heading": "World",
         "items": [
           {
-            "title": "What to Make of the U.S. Strike on Cuba",
-            "source": "Council on Foreign Relations",
-            "url": "https://www.cfr.org/articles/what-to-make-of-the-u-s-strike-on-cuba",
-            "blurb": "On December 28th, the U.S. struck a military facility and naval shipyard in Havana \u2014 the first American military strike on Cuba since the Cold War. CFR's Will Freeman notes the uncomfortable detail: as of May, U.S. intelligence didn't believe Cuba posed an imminent threat, meaning the administration effectively chose a preemptive strike on a neighbor 90 miles off Florida. Cuba has denied the weapons existed; the geopolitical fallout is still forming.",
+            "title": "The World Enters 2027 on a Fault Line",
+            "source": "IntelligenceOriginal",
+            "url": "https://intelligenceoriginal.com/2026/12/31/intelligence-briefing-31-december-2026/",
+            "blurb": "A 48-hour Russia\u2013Ukraine New Year truce is holding \u2014 following a prisoner swap of 350 on each side \u2014 but seven tankers are reported burning in the Strait of Hormuz amid unverified Iranian mine claims, and Trump is convening cabinet-level talks on new Iran strikes while oil is up 6%. The piece earns its \"fault line\" framing: four active theaters are simultaneously at an inflection point, and the central question it poses for 2027 is whether any of these pauses harden into arrangements or simply reset the clock.",
             "tags": [
               "geopolitics",
-              "us foreign policy",
-              "cuba"
+              "conflict",
+              "iran"
             ]
           },
           {
-            "title": "Cuba at the Centre of US-China Rivalry",
-            "source": "Modern Diplomacy",
-            "url": "https://moderndiplomacy.eu/2026/12/29/cuba-at-the-centre-of-us-china-rivalry-how-washington-seeks-to-counter-beijings-growing-influence/",
-            "blurb": "The more clarifying frame for the Cuba strike: Beijing and Chinese analysts are reading this explicitly as Monroe Doctrine reassertion and a move to degrade China's economic and intelligence foothold in the Western Hemisphere \u2014 not really about drones at all. Cuba condemned the strike as illegal aggression with Chinese backing, and both Chinese think tanks and official statements had already flagged U.S. escalation in the region as part of the broader great-power rivalry before the first missile flew.",
+            "title": "Turkey Ships Out Its S-400s \u2014 the F-35 Door Reopens",
+            "source": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407",
+            "blurb": "Turkey has physically removed all Russian S-400 systems from its territory, and the State Department immediately praised it as \"significant progress on a longstanding U.S. national security priority,\" explicitly naming F-35 cooperation as next. This is the quiet structural shift of the week: it reshuffles NATO's eastern flank calculus, reduces one of Russia's main levers on Ankara, and arrives exactly as Ukraine negotiations resume \u2014 timing that is almost certainly not accidental.",
             "tags": [
+              "nato",
               "geopolitics",
-              "us-china",
-              "cuba"
-            ]
-          },
-          {
-            "title": "North Korea Stole a Record $7 Billion in Cryptocurrency in 2026",
-            "source": "Reuters",
-            "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-30th-060032220.html",
-            "blurb": "Seoul's intelligence service confirmed that North Korea extracted $7 billion in cryptocurrency this year alone \u2014 the largest annual haul ever recorded \u2014 funding a sanctions-evading state apparatus entirely through digital extraction. This isn't a rounding error; it's a functioning parallel economy for a country that cannot touch the conventional financial system.",
-            "tags": [
-              "geopolitics",
-              "north korea",
-              "crypto"
+              "defense"
             ]
           }
         ]
       },
       {
-        "heading": "Systems failing quietly",
+        "heading": "The cryptography floor just moved",
         "items": [
           {
-            "title": "A 26-Year-Old glibc Bug That Gives You Root Without a Password",
-            "source": "Wakefield Research",
-            "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-            "blurb": "The OUTPUT_CHARSET environment variable arrived in glibc in August 1999, and it's been a format-string vulnerability the entire time \u2014 attackers can inject shell metacharacters and drop a root shell on Debian, Ubuntu, RHEL, Fedora, Amazon Linux, and Arch with no password. Wakefield's agents found it by setting LANGUAGE=de and a crafted UTF-7 charset string, watching attacker-controlled input land inside an fprintf call. Most systems are still unpatched.",
+            "title": "Five Agencies Name the Algorithms \u2014 and Set a Hard Clock",
+            "source": "NIST",
+            "url": "https://csrc.nist.gov/projects/crypto-transitions",
+            "blurb": "NIST, NSA, CISA, ODNI, and ONCD have now named the casualties of undisclosed AI-assisted mathematical discoveries at U.S. frontier labs: DSA and elliptic-curve pairing cryptography are \"mitigate immediately\"; P-256 and Ed25519 are deprecated now and disallowed after December 31, 2027; RSA is disallowed by 2032. The primary source supersedes SP 800-131A and is being updated in real time \u2014 this is the new canonical reference, not a press release.",
+            "tags": [
+              "cryptography",
+              "security",
+              "post-quantum"
+            ]
+          },
+          {
+            "title": "What the December 30 Statement Actually Says \u2014 and Doesn't",
+            "source": "Symbolic Software",
+            "url": "https://symbolic.software/blog/2026-12-31-usg-post-quantum-follow-up/",
+            "blurb": "The best technical read on the joint statement: it confirms the government split affected algorithms into two urgency tiers, explicitly names IKE groups 22, 23, and 24 as \"mitigate immediately,\" and \u2014 crucially \u2014 still refuses to tell engineers how many bits of security the affected algorithms have actually lost. That last omission is the tell: the agencies know enough to deprecate but aren't ready (or willing) to quantify the damage, which is its own signal.",
+            "tags": [
+              "cryptography",
+              "security",
+              "post-quantum"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Biology doing unexpected things",
+        "items": [
+          {
+            "title": "Pain-Sensing Nerves Telling Blood Stem Cells to Age \u2014 and a Peptide That Reverses It",
+            "source": "Nature",
+            "url": "https://www.nature.com/subjects/stem-cells/nature",
+            "blurb": "A molecule secreted by nociceptors \u2014 pain-sensing nerve cells \u2014 turns out to be a key regulator of hematopoietic stem cell aging; dosing aged mice with it restored youthful function in their blood stem cells. The mechanism is what's interesting: a neural\u2013peptide\u2013stem-cell axis that nobody was looking for, connecting the nervous system to immune aging in a way that opens a genuinely new research direction. Early, published in Nature, worth watching.",
+            "tags": [
+              "longevity",
+              "stem cells",
+              "biology"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Deep cuts",
+        "items": [
+          {
+            "title": "MENACE and What Matchboxes Can Teach You About What LLMs Can't Do",
+            "source": "Hackaday",
+            "url": "https://hackaday.com/2026/12/30/even-a-pile-of-matchboxes-can-learn/",
+            "blurb": "Donald Michie's 1961 MENACE \u2014 304 matchboxes loaded with colored beads, each box a game state, each bead a legal move \u2014 learned to play tic-tac-toe by physical reinforcement: winning added beads, losing removed them. The piece uses it to crystallize the one thing modern LLMs genuinely cannot do: update their weights from experience, so every new session starts the same machine. The contrast between a cardboard box that learns and a trillion-parameter model that doesn't is worth sitting with.",
+            "tags": [
+              "ai",
+              "computation",
+              "history"
+            ]
+          },
+          {
+            "title": "BBB(3,3) > 10 \u2191\u2191\u2191 3 \u2014 A New Busy Beaver Record That Requires New Notation",
+            "source": "Nick Drozd's blog",
+            "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+            "blurb": "A 3-state, 3-color Turing machine now holds the Beeping Busy Beaver record \u2014 it quasihalts after a number of steps so large that expressing it requires Knuth's up-arrow notation: 10 \u2191\u2191\u2191 3, or a power tower of tens 10 trillion levels tall. The Beeping Busy Beaver asks not \"when does it halt\" but \"when does the last eventually-unreachable instruction last fire\" \u2014 a subtler question that sits right at the edge of what's formally provable. The post also notes, deadpan, that \"math as a field has been solved\" and GTA VI finally shipped.",
+            "tags": [
+              "math",
+              "computability",
+              "theory"
+            ]
+          },
+          {
+            "title": "The Morris Worm Source Code Surfaces \u2014 Six Versions, on 9-Track Tape",
+            "source": "Hackaday",
+            "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
+            "blurb": "Researcher Sebastian Garcia tracked down the original 1988 Morris Worm through trial records from the criminal case \u2014 a box of material including 9-track tapes, some encrypted, password cracked back in 1988 using patterns in C files and brute force. Six versions of the source code were on the tapes, and the binary had hidden itself inside data dumps using an XOR key. The common story about the one-in-seven reinfection rate \u2014 always cited as an accidental design flaw \u2014 turns out to be more complicated than the mythology suggests.",
             "tags": [
               "security",
-              "linux",
-              "infrastructure"
+              "history",
+              "internet"
             ]
           },
           {
-            "title": "Gemini 4 Code Exfiltrated from Google's Testing Environment Over Christmas",
-            "source": "Google Security Blog",
-            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-            "blurb": "On December 24\u201325, an attacker used a compromised employee credential to copy code from two Gemini 4 model variants (Hydrogen and Carbon) out of a standalone cloud testing environment \u2014 disclosed as a material incident in an SEC 8-K filing. Google says no model tampering, no customer data exposure, and no access to unreleased next-gen models, but the SEC disclosure makes it legally material, and they note this is part of a broader pattern of adversaries specifically targeting AI model code across the industry.",
+            "title": "Theodore Major: The Painter Who Refused to Leave Wigan",
+            "source": "The Guardian",
+            "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+            "blurb": "Theodore Major spent decades in near-total obscurity painting the post-industrial north of England \u2014 refusing to sell, refusing to move, refusing to play the gallery game \u2014 and is only now being reconsidered as a significant figure. The story is really about what it costs to make work entirely outside the system that confers legitimacy, and what survives when you do: geography as aesthetic commitment, refusal as a form of integrity. The kind of life that looks like failure from the outside until it suddenly doesn't.",
             "tags": [
-              "ai",
-              "security",
-              "google"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Making and tools",
-        "items": [
-          {
-            "title": "Why Is Everyone Making the Same Game?",
-            "source": "hkattelu.com",
-            "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-            "blurb": "The author noticed a flood of nearly identical browser games across their feeds and traced the cause: AI subscription quota resets (Claude's 2x usage, Codex's daily resets, Devin's referral bonuses) incentivize people to burn their allowance on something easy and feed-friendly \u2014 and a Three.js browser game is the path of least resistance. The deeper point is that LLMs fill creative gaps with statistically 'in-distribution' choices, so when the tool makes the aesthetic decisions, the aesthetic output converges. It's the clearest concrete argument yet that AI-assisted creation without a strong prior voice just produces the mean.",
-            "tags": [
-              "ai",
-              "creativity",
-              "tools"
+              "art",
+              "painting",
+              "craft"
             ]
           },
           {
-            "title": "Voice \u2192 3D Model \u2192 Bambu Printer via OpenAI Skydive",
-            "source": "Simon Willison's Weblog",
-            "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-            "blurb": "Simon Willison describes the loop: speak a description of an object aloud, Skydive models it in 3D, Bambu Studio receives it, the printer runs. The friction between intention and physical object is now one breath long. Worth reading alongside the homogenization piece above \u2014 the same tools, used with intent, hit very differently.",
+            "title": "The Deadliest Radiation Problem No One Talks About",
+            "source": "Veritasium",
+            "url": "https://www.youtube.com/watch?v=_lvztttSpS8",
+            "thumbnail": "https://i4.ytimg.com/vi/_lvztttSpS8/hqdefault.jpg",
+            "blurb": "Veritasium makes the case that radon \u2014 a colorless, odorless gas that seeps through floors from naturally occurring uranium decay in soil and rock \u2014 is the second-leading cause of lung cancer, responsible for roughly 21,000 deaths annually in the U.S. alone, and almost nobody tests for it. The channel's signature move is reframing something ordinary as quietly dangerous; this one succeeds because the danger is real, the solution (a $15 test kit) is trivially available, and the gap between risk and awareness is genuinely hard to explain.",
             "tags": [
-              "fabrication",
-              "ai",
-              "tools"
+              "health",
+              "physics",
+              "public health"
             ]
-          },
-          {
-            "title": "Europe's Electricity, Live \u2014 380kv.eu",
-            "source": "380kv.eu",
-            "url": "https://380kv.eu/",
-            "blurb": "A single-purpose tool that maps live power flows across the European high-voltage transmission grid, country by country. The kind of obsessively built thing where someone clearly just needed it to exist \u2014 and the output is both deeply functional and genuinely beautiful as infrastructure visualization. Open it, pick a country, and watch the continent breathe.",
-            "tags": [
-              "infrastructure",
-              "visualization",
-              "energy"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Off the map",
-        "items": [
-          {
-            "title": "Scientists Turned Fish Cells into Lasers",
-            "source": "Ars Technica",
-            "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-            "blurb": "The iridescent scales of neon tetras are photonic crystals \u2014 periodic nanostructures that selectively block and transmit wavelengths \u2014 and the same team that last year coaxed laser emission from peacock feathers has now done it with living fish cells. The cells act as optical resonators, meaning biology is functioning as a photonics substrate. Early and narrow, but the category boundary between 'living tissue' and 'light-emitting optical device' just got meaningfully blurrier.",
-            "tags": [
-              "biology",
-              "photonics",
-              "science"
-            ]
-          },
-          {
-            "title": "We Have Forgotten That Privacy Is a Means, Not a Goal [40C3 Talk]",
-            "source": "Chaos Communication Congress",
-            "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-            "blurb": "CCC talks are reliably the sharpest thinking at the intersection of digital society and power, and this one reframes the entire surveillance debate: privacy isn't a terminal value to be defended for its own sake, but an instrumental condition that enables other things \u2014 autonomy, dissent, creative risk. When activists treat it as a goal rather than a means, they lose the argument every time someone says 'I have nothing to hide.'",
-            "tags": [
-              "privacy",
-              "philosophy",
-              "surveillance"
-            ],
-            "thumbnail": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal/preview"
           }
         ]
       }
     ],
     "facts": [
       {
-        "fact": "U.S. intelligence assessed as recently as May 2026 that Cuba did not pose an imminent threat \u2014 meaning the December 28th strike was preemptive by any conventional definition.",
-        "url": "https://www.cfr.org/articles/what-to-make-of-the-u-s-strike-on-cuba"
+        "fact": "P-256 and Ed25519 \u2014 the elliptic curves used to secure the overwhelming majority of TLS connections on the internet today \u2014 are now officially deprecated by NIST and will be disallowed entirely after December 31, 2027.",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions"
       },
       {
-        "fact": "The glibc format-string vulnerability that grants root access on most major Linux distributions has been present since August 1999 \u2014 26 years of silent exposure in the standard C library.",
-        "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        "fact": "The five-agency post-quantum joint statement still refuses to tell engineers how many bits of security the affected algorithms have actually lost to AI-assisted cryptanalysis \u2014 the deprecation timeline is public, the underlying math is not.",
+        "url": "https://symbolic.software/blog/2026-12-31-usg-post-quantum-follow-up/"
       },
       {
-        "fact": "North Korea's $7 billion cryptocurrency haul in 2026 is a single-year record and represents a fully functioning sanctions-evasion economy built entirely on digital extraction.",
-        "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-30th-060032220.html"
+        "fact": "The 1988 Morris Worm source code was recovered not from academic archives but from evidence boxes tied to the criminal trial, stored on 9-track tapes \u2014 six versions, some encrypted with a password cracked using patterns in C source files.",
+        "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/"
       },
       {
-        "fact": "Neon tetra fish cells can function as optical resonators and emit laser light \u2014 the nanostructured photonic crystals in their scales are the same physical phenomenon that gives peacock feathers iridescence.",
-        "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
-      },
-      {
-        "fact": "Google disclosed the Christmas Eve Gemini 4 code theft as a material cybersecurity incident in an SEC 8-K filing, and noted it is part of a documented broader pattern of adversaries specifically targeting AI model code.",
-        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        "fact": "The new Beeping Busy Beaver record \u2014 BBB(3,3) > 10 \u2191\u2191\u2191 3 \u2014 describes a number so large that 10 \u2191\u2191\u2191 3 means a power tower of tens that is itself 10 trillion levels tall, produced by a Turing machine with just 3 states and 3 colors.",
+        "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
       }
     ],
-    "make_something": {
-      "prompt": "Build a single-page live visualization of something invisible moving through a system you care about \u2014 power, data packets, attention, water pressure, subway headways. Take 380kv.eu as the aesthetic north star: no chrome, no dashboard, just the phenomenon itself rendered as motion. Constraint: it has to fit in one HTML file, and the data has to be real or plausibly real. The goal is that someone who stumbles on it immediately understands both what they're looking at and why it matters."
-    },
+    "make_something": null,
     "art_picks": [
       {
         "medium": "film",
-        "title": "Sans Soleil",
+        "title": "La Jet\u00e9e",
         "creator": "Chris Marker",
-        "why": "A film built entirely from the act of image-collecting \u2014 Marker's voiceover essays on memory, ritual, and how cultures encode meaning into objects and ceremonies. It operates exactly at the intersection of systems and beauty you live in: the footage is the archive, and the archive is the argument.",
-        "url": "https://letterboxd.com/film/sans-soleil/"
+        "why": "A 28-minute film made almost entirely of still photographs that asks whether time, memory, and image are the same thing \u2014 the most compressed meditation on the feedback loop between perception and reality you'll find. If you work at the edge of still and moving image, generative or fixed, this one is structural.",
+        "url": "https://letterboxd.com/film/la-jetee/"
       },
       {
         "medium": "art",
-        "title": "How Not to Be Seen: A Fucking Didactic Educational .MOV File",
-        "creator": "Hito Steyerl",
-        "why": "Steyerl works exactly at the seam where digital logic starts rewriting physical reality \u2014 her video pieces use the visual grammar of resolution charts, military camouflage, and tutorial formats to expose how images and infrastructure govern bodies. Category-blurring at a molecular level: art as systems criticism as dark comedy.",
-        "url": "https://www.moma.org/artists/37026"
+        "title": "Coded Music (and broader practice)",
+        "creator": "Vera Moln\u00e1r",
+        "why": "The godmother of generative art \u2014 she was running algorithms by hand on grid paper before computers were accessible to artists, obsessively varying a single constraint to find where order breaks into something alive. Her work is the deep root of everything Willem makes in WebGL; going to the source changes what you see in your own output.",
+        "url": "https://www.veramolnar.com/"
       },
       {
         "medium": "music",
-        "title": "Tri Repetae",
-        "creator": "Autechre",
-        "why": "The ur-text of treating synthesis as a formal system rather than a production technique \u2014 every track on this record is a feedback loop made audible, a machine discovering its own constraints. The craft here is unreasonably specific and the results are genuinely beautiful rather than academic.",
-        "url": "https://autechre.bandcamp.com"
+        "title": "Disintegration Loops",
+        "creator": "William Basinski",
+        "why": "Recorded while the World Trade Center burned across the river, these are tape loops physically deteriorating in real time \u2014 the music is literally eating itself, and what's left is both gorgeous and irreversible. The process IS the composition: a system running to its own end, which is the same logic as any generative work that has duration.",
+        "url": "https://www.youtube.com/watch?v=mjnAE5go9dI"
       }
     ],
     "events": [
       {
-        "name": "Arthur Jafa: I Am Tony",
-        "venue": "New Museum, 235 Bowery, Manhattan",
-        "date_start": "2026-12-30",
-        "date_end": "2027-01-03",
+        "name": "David Lamelas: The Machine",
+        "venue": "Dia Chelsea, 537 West 22nd Street, New York",
+        "date_start": "2026-12-31",
+        "date_end": "2027-01-16",
         "category": "museum",
-        "why": "The largest survey of Jafa's work to date \u2014 four decades of film, photography, monumental readymades and immersive sound-image environments in which Black popular culture, violence, and Afrofuturism collide at architectural scale; named for jazz drummer Tony Williams and explicitly conceived as a filmic-language investigation.",
-        "url": "https://www.newmuseum.org/exhibitions/view/arthur-jafa-i-am-tony",
-        "date": "Dec 30 \u2013 Jan 3"
+        "why": "Lamelas spent the '60s and '70s making work about how information circulates and how the viewer's perception mediates it \u2014 a conceptual framework that maps directly onto interactive and generative systems; this is his first major New York solo, closing January 16, and includes a performance, exhibition, and film program across three chapters.",
+        "url": "https://www.diaart.org/exhibition/exhibitions-projects/david-lamelas-the-machine-exhibition/venue/dia-online",
+        "date": "Dec 31 \u2013 Jan 16"
       },
       {
         "name": "Virgil Abloh: The Codes",
-        "venue": "The Shed, 545 West 30th Street, Hudson Yards",
-        "date_start": "2026-12-30",
-        "date_end": "2027-01-13",
-        "category": "museum",
-        "why": "28,000 sq ft of Abloh's archive \u2014 nearly 1,000 objects spanning fashion, architecture, music, and art \u2014 with an interactive media lab opening his raw design files to visitors and a rebuilt recreation of his Paris studio at Pont Neuf; this is mythology-as-product-design made literal.",
-        "url": "https://www.theshed.org/program/602-virgil-abloh-the-codes",
-        "date": "Dec 30 \u2013 Jan 13"
-      },
-      {
-        "name": "MoMA Design Store: Bold Is Better \u2014 '80s & '90s Pop-Up Shop",
-        "venue": "MoMA Design Store, Midtown and SoHo locations",
-        "date_start": "2027-01-06",
-        "date_end": "2027-03-29",
-        "category": "popup",
-        "why": "Tied to MoMA's upcoming Bold Is Better exhibition, the shop surfaces Memphis Milano, early tech objects, and exclusive new objects in the same design lineage \u2014 a rare instance of a retail space functioning as a thesis about how objects encode cultural identity and desire.",
-        "url": "https://store.moma.org",
-        "date": "Jan 6 \u2013 Mar 29"
-      },
-      {
-        "name": "Underground Uptown Dance Festival \u2014 Works & Process at the Guggenheim",
-        "venue": "Solomon R. Guggenheim Museum, 1071 Fifth Avenue",
-        "date_start": "2027-01-13",
+        "venue": "The Shed, 545 West 30th Street, Hudson Yards, New York",
+        "date_start": "2026-12-31",
         "date_end": "2027-01-18",
-        "category": "concert",
-        "why": "Inventive movement and emerging dance forms staged inside the Guggenheim rotunda, where the building's spiral becomes a performer \u2014 the architecture and the choreography are inseparable, which is exactly the kind of physical/digital/spatial collapse that makes a room feel designed.",
-        "url": "https://www.guggenheim.org/event/works-and-process",
-        "date": "Jan 13\u201318"
+        "category": "museum",
+        "why": "Nearly 1,000 objects across 28,000 sq ft, including a rebuilt recreation of his Paris office and an open media lab showing raw design files \u2014 the whole argument of the show is that the methodology (the 'Codes') matters more than the objects, which is exactly the kind of process-over-product thinking that lands for a builder.",
+        "url": "https://theshed.org/program/350-virgil-abloh-the-codes",
+        "date": "Dec 31 \u2013 Jan 18"
       },
       {
-        "name": "Jazz Congress",
-        "venue": "Jazz at Lincoln Center, Broadway at 60th Street",
-        "date_start": "2027-01-13",
-        "date_end": "2027-01-14",
+        "name": "Steffani Jemison: Cant",
+        "venue": "The Kitchen, New York",
+        "date_start": "2026-12-31",
+        "date_end": "2027-02-06",
+        "category": "museum",
+        "why": "Jemison works across video, performance, and writing to explore vernacular movement and speech as systems \u2014 the kind of show where the form and subject matter are the same question, running through February.",
+        "url": "https://thekitchen.org/",
+        "date": "Dec 31 \u2013 Feb 6"
+      },
+      {
+        "name": "Luis Camnitzer: A Perfect Circular Horizon",
+        "venue": "Alexander Gray Associates, 384 Broadway, Tribeca, New York",
+        "date_start": "2027-01-05",
+        "date_end": "2027-02-06",
+        "category": "museum",
+        "why": "Six decades of Camnitzer's conceptualism in one room \u2014 text as medium, language as perception trap \u2014 capped by a newly realized site-responsive installation where crisp intersecting lines form provisional horizon lines around the viewer; it's about how a sentence can physically relocate you.",
+        "url": "https://www.alexandergray.com/exhibitions/forthcoming/",
+        "date": "Jan 5 \u2013 Feb 6"
+      },
+      {
+        "name": "Under the Radar Festival (22nd edition)",
+        "venue": "The Public Theater, 425 Lafayette Street, New York",
+        "date_start": "2027-01-06",
+        "date_end": "2027-01-24",
         "category": "concert",
-        "why": "Musicians and thinkers gathering to argue about what jazz is and where it goes \u2014 less a festival, more an intellectual scene in the act of interrogating itself; the kind of frontier-environment moment where you can watch a culture's self-understanding harden in real time.",
-        "url": "https://www.jazz.org/jazzcongress/",
-        "date": "Jan 13\u201314"
+        "why": "40+ productions across NYC in one of the most reliably weird and human-centered experimental theater and performance festivals in the country \u2014 the kind of frontier-culture event where social systems are still visible before they harden.",
+        "url": "https://www.publictheater.org/programs/under-the-radar/",
+        "date": "Jan 6\u201324"
       }
     ]
   },
