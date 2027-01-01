@@ -1,25 +1,23 @@
 {
-  "feeds": 45,
-  "mined": 57,
+  "feeds": 44,
+  "mined": 48,
   "videos": 3,
   "video_titles": [
-    "The Deadliest Radiation Problem No One Knows About",
+    "Radon is a bigger problem than we thought",
     "Great Art Explained: Rembrandt",
     "I Investigated the Biggest Myth in 3D Printing"
   ],
   "supplemental": false,
-  "final_items": 10,
+  "final_items": 7,
   "final_sources": [
-    "Anadolu Agency",
-    "Hackaday",
-    "IntelligenceOriginal",
-    "NIST",
-    "Nature",
-    "Nick Drozd's blog",
-    "Symbolic Software",
-    "The Guardian",
-    "Veritasium"
+    "Floodlight News",
+    "GitHub / David Bellamy",
+    "GitHub Issues / OpenAI Codex",
+    "Middle East Institute",
+    "Public Domain Review",
+    "SciTechDaily",
+    "historyproblems.com"
   ],
-  "had_video": true,
-  "run_at": "2026-12-31T11:38:06.486410+00:00"
+  "had_video": false,
+  "run_at": "2027-01-01T11:37:57.809075+00:00"
 }
