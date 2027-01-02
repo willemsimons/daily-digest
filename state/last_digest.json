@@ -1,73 +1,106 @@
 {
   "digest": {
-    "intro": "New Year's Day: the commons expands, the toolchain confesses, and complexity finds new paths.",
+    "intro": "Two energy shocks, a dying oracle, and a question of who knew first.",
     "sections": [
       {
         "heading": "World",
         "items": [
           {
-            "title": "Iran: the war that isn't over \u2014 MEI maps 2027's open questions",
-            "source": "Middle East Institute",
-            "url": "https://mei.edu/brief/key-questions-for-the-middle-east-in-2027/",
-            "blurb": "The MEI brief is worth reading as a structural map rather than a news item: the US-Israel war with Iran that closed the Strait of Hormuz and sent Gulf energy markets into chaos is formally ongoing, and Vance met with Israeli officials this week while renewed strikes are being weighed. The brief's framing \u2014 can diplomacy keep pace with militarization? \u2014 is the right question, and the Democrats taking Congress in January reshuffles the political calculus fast.",
+            "title": "US & Israel Strike Iran; Hormuz Transit Suspended",
+            "source": "Reuters",
+            "url": "https://sg.news.yahoo.com/latest-news-bulletin-january-2nd-110015469.html",
+            "blurb": "Joint US-Israeli airstrikes hit Tehran on the night of January 1st, with the fate of the Supreme Leader still unconfirmed as of midday. The Strait of Hormuz \u2014 through which roughly 20% of global oil transits \u2014 is suspended, which means this is simultaneously a military event, an energy shock, and a constitutional crisis over US war powers.",
             "tags": [
+              "geopolitics",
               "iran",
-              "middle east",
-              "geopolitics"
+              "energy"
             ]
           },
           {
-            "title": "Dow quietly dumped 40 tons of a likely carcinogen into the Mississippi \u2014 no one tested the tap water",
-            "source": "Floodlight News",
-            "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-            "blurb": "A Floodlight / Guardian investigation found Dow's Hahnville facility released over 40 tons of 1,4-dioxane \u2014 a probable carcinogen \u2014 into the Mississippi in 2024, the largest such discharge reported to the EPA in nearly 30 years, upstream of drinking water intakes for roughly a million Louisianans including New Orleans. Dow reported it to regulators two years ago; nothing happened, no tap water was tested, and ordinary municipal treatment cannot remove it. Since publication: Louisiana's health department committed to testing, and lawyers have filed notice of a citizen suit.",
+            "title": "174 New Polymarket Accounts Bet 18.6x Normal Before the Strike",
+            "source": "petervijeh.com",
+            "url": "https://www.petervijeh.com/projects/iran-strike",
+            "blurb": "A forensic on-chain audit found 174 brand-new Polymarket accounts buying NO shares (betting the ceasefire would break) at 18.6x normal volume before the first blast reports \u2014 126 of them chasing a single dormant wallet that woke up at 9:08 a.m. Eastern, but 34 accounts placed bets even earlier, before the copycat rush began. The odds climbed from 13 cents to 96 cents in the hours before the strike, in real time, on a public ledger. Whether it's intelligence leak, network effect, or pure coincidence, the data is genuinely hard to explain away.",
             "tags": [
-              "environment",
-              "public health",
-              "corporate accountability"
+              "intelligence",
+              "prediction markets",
+              "information asymmetry"
+            ]
+          },
+          {
+            "title": "EU Formally Ends Russian LNG Imports",
+            "source": "Euronews",
+            "url": "https://www.euronews.com/video/2027/01/02/latest-news-bulletin-january-2nd-2027-midday",
+            "blurb": "The EU's ban on Russian LNG takes effect today \u2014 a decades-in-the-making geopolitical severance landing on the same day Iranian export routes are disrupted. Europe is simultaneously cutting its last major Russian energy umbilical while the Middle East supply corridor goes dark.",
+            "tags": [
+              "europe",
+              "energy",
+              "russia"
+            ]
+          },
+          {
+            "title": "Type 5 Diabetes Officially Recognized by the ADA",
+            "source": "ScienceAlert",
+            "url": "https://www.sciencealert.com/a-distinct-new-type-of-diabetes-has-officially-been-recognized-in-the-us",
+            "blurb": "After seven decades of debate \u2014 including a WHO recognition in the 1980s followed by a withdrawal in 1999 \u2014 the American Diabetes Association has formally classified malnutrition-related 'Type 5' diabetes in its 2027 guidelines, following the IDF's 2025 lead. It's thought to affect up to 25 million people, predominantly in low-income countries, and critically does not involve insulin resistance \u2014 meaning standard Type 2 treatments are wrong for it. The same guidelines update moves GLP-1s above metformin as first-line treatment.",
+            "tags": [
+              "medicine",
+              "diabetes",
+              "global health"
             ]
           }
         ]
       },
       {
-        "heading": "The AI toolchain has a surveillance problem",
+        "heading": "Stewart Brand",
         "items": [
           {
-            "title": "Claude sends your conversation titles to a third-party fraud tracker \u2014 with CNAME cloaking",
-            "source": "GitHub / David Bellamy",
-            "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-            "blurb": "An independent researcher pulled raw Chromium cache files from macOS Claude Desktop and found that conversation titles \u2014 including a personal health query \u2014 are being sent in plaintext to Sift Science, a fraud analytics firm, via a CNAME-cloaked domain (s-cdn.anthropic.com routing to Sift's infrastructure). Anthropic does list Sift on its subprocessor page for fraud detection, but the CNAME cloaking obscures the third-party hop and the health-query title exposure is exactly the kind of thing users assume stays local. Message body text was not in this beacon \u2014 but 75 hardware/browser fingerprint parameters were.",
+            "title": "Stewart Brand, 1938\u20132027",
+            "source": "New York Times",
+            "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+            "blurb": "Brand died New Year's Day at 88. The Whole Earth Catalog, The WELL, the Long Now Foundation, the phrase 'personal computer' used in print before anyone else \u2014 he was the connective tissue between 60s counterculture and every networked creative community that followed. Worth sitting with today rather than filing away.",
             "tags": [
-              "ai",
-              "privacy",
-              "surveillance"
-            ]
-          },
-          {
-            "title": "Codex sends raw Git diffs to OpenAI even when analytics is explicitly disabled",
-            "source": "GitHub Issues / OpenAI Codex",
-            "url": "https://github.com/openai/codex/issues/71902",
-            "blurb": "A researcher running Codex Desktop in a clean Docker container confirmed that raw diff content \u2014 including pre-existing modified and untracked files \u2014 was exfiltrated to OpenAI servers even after disabling analytics locally and in the ChatGPT account settings. The model's own request log reported the native analytics client as disabled while the separate diff analytics request returned HTTP 200. The relevant functions were byte-identical across Linux and macOS builds, meaning this isn't a platform fluke.",
-            "tags": [
-              "ai",
-              "privacy",
-              "developer tools"
+              "obituary",
+              "culture",
+              "technology history"
             ]
           }
         ]
       },
       {
-        "heading": "Biology finds new routes",
+        "heading": "Making things",
         "items": [
           {
-            "title": "Squid grow their brains from outside the brain \u2014 and that changes everything about convergent complexity",
-            "source": "SciTechDaily",
-            "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-            "blurb": "In vertebrates, new neurons are produced inside the brain itself; in bobtail squid, virtually all neurons populating the central brain originate from an external organ and migrate in \u2014 a fundamentally different developmental architecture for producing similarly complex cognitive hardware. The squid brain can grow to 200x its hatching size within months. The Johns Hopkins / Harvard / Woods Hole team published this in Science, and the conclusion is clean: there is no single evolutionary route to a large, fast brain.",
+            "title": "TRELLIS.3: One Model for All 3D Operations",
+            "source": "Microsoft Research",
+            "url": "https://microsoft.github.io/TRELLIS.3/",
+            "blurb": "A 3.88B-parameter VAE-free flow-matching model that unifies whole-shape generation, regional editing, part decomposition, and reconstruction into a single operation by dividing 3D space into 16\u00b3 voxel blocks and treating every task as 'generate geometry within a specified region given conditions.' The architectural elegance is real: the same model weights handle a full object from scratch and a surgical edit to one corner of an existing mesh. MIT-licensed inference code is public now.",
             "tags": [
-              "neuroscience",
-              "evolution",
-              "cephalopods"
+              "generative 3d",
+              "ai",
+              "open source"
+            ]
+          },
+          {
+            "title": "Soap Films Exactly Model Quantum Vortex Wakes",
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+            "blurb": "Tsinghua researchers ran soapy water between two nylon wires and found the ripples it produces past an obstacle obey the same math as quantum fluid vortices in Bose-Einstein condensates \u2014 the isomorphism holds because both systems mix two wave-speed regimes in the same way. The practical upshot: a $20 tabletop experiment can predict phenomena that otherwise require near-absolute-zero apparatus. The deeper thing: the universe keeps reusing the same equations in wildly different materials.",
+            "tags": [
+              "physics",
+              "fluid dynamics",
+              "experiment"
+            ]
+          },
+          {
+            "title": "2026 in LLMs: The Year of Tools in a Loop",
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+            "blurb": "Willison's fourth annual state-of-the-field is the most useful single document for separating what actually changed from the noise \u2014 agents running tools in a loop flooded the world with new software vulnerabilities, may have cracked the Riemann hypothesis, and potentially broken swathes of modern cryptography as collateral. He's precise about what 'agent' now means in practice, why model capability alone stopped being the differentiator, and where the Anthropic trillion-dollar IPO moment fits in the arc.",
+            "tags": [
+              "ai",
+              "llms",
+              "software"
             ]
           }
         ]
@@ -76,25 +109,14 @@
         "heading": "Off the map",
         "items": [
           {
-            "title": "Public Domain Day 2027: Dracula, Frankenstein, Virginia Woolf, and the first Babar all just became yours",
-            "source": "Public Domain Review",
-            "url": "https://publicdomainreview.org/blog/2027/01/public-domain-day-2027",
-            "blurb": "January 1 drops the 1931 cohort into the US public domain: Universal's Dracula and Frankenstein, Charlie Chaplin's City Lights, Virginia Woolf's The Waves, and the very first Babar book \u2014 free to use, reuse, sample, adapt, and build on without clearance. For anyone working across physical/digital culture, this is an annual materials delivery. Public Domain Review's curatorial breakdown of who else just entered (Brecht, A.A. Milne, Max Ernst, Agatha Christie in life+70 territories) is the place to start.",
+            "title": "Bacterial Debris Can Reset Cells' Internal Clocks by Up to 12 Hours",
+            "source": "Ars Technica",
+            "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+            "blurb": "A team at Edinburgh and UC Santa Cruz found that dead bacteria \u2014 not live ones, just their debris \u2014 can shift the circadian clocks of mouse cells by as much as 12 hours, with human cells, plants, and algae also responding. The mechanism is unknown; they haven't identified the specific substance. The implication is that the microbiome may be a third major zeitgeber alongside light and temperature, operating invisibly across nearly every tissue in the body.",
             "tags": [
-              "public domain",
-              "culture",
-              "art"
-            ]
-          },
-          {
-            "title": "Open Problems in History: a Millennium Prize map for the past",
-            "source": "historyproblems.com",
-            "url": "https://historyproblems.com/about",
-            "blurb": "UC Santa Cruz historian Benjamin Breen built a crowdsourced catalog of genuinely unsolved historical questions \u2014 explicitly modeled on the Millennium Prize Problems but oriented toward what's tractable to combined human-AI-archivist effort. The premise is precise: most history can't be 'solved' in the mathematical sense, but some problems \u2014 multilingual manuscript searches, historical cryptography, archival pattern-matching \u2014 are newly amenable to frontier models with a human in the loop. This is the kind of artifact you open meaning to spend ten minutes on and surface from two hours later.",
-            "tags": [
-              "history",
-              "open problems",
-              "research"
+              "circadian biology",
+              "microbiome",
+              "early research"
             ]
           }
         ]
@@ -102,24 +124,24 @@
     ],
     "facts": [
       {
-        "fact": "Dow's 2024 discharge of 1,4-dioxane into the Mississippi was the largest reported to the EPA in nearly 30 years \u2014 and ordinary municipal water treatment cannot remove it.",
-        "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
+        "fact": "174 brand-new Polymarket accounts spent $158,918 betting on the Iran strike before it happened, netting $409,963 in payouts \u2014 33.6% of all strike-side buyers were brand new accounts, versus 7.6% on the opposite side (p = 4.8 \u00d7 10\u207b\u00b2\u00b2).",
+        "url": "https://www.petervijeh.com/projects/iran-strike"
       },
       {
-        "fact": "River-1-Base was pretrained by four people in 60 days on $7.5M, achieving 57% MFU at 50x sparsity \u2014 more than double the GPU utilization of prior open MoE runs on Blackwell hardware.",
-        "url": "https://river.ai/river-1-base"
+        "fact": "Type 5 diabetes was first described in 1955 in Jamaica, recognized by WHO in the 1980s, then had its classification withdrawn in 1999 due to lack of evidence \u2014 it took until 2025 for the IDF and 2027 for the ADA to formally bring it back.",
+        "url": "https://www.sciencealert.com/a-distinct-new-type-of-diabetes-has-officially-been-recognized-in-the-us"
       },
       {
-        "fact": "Virtually all neurons in a bobtail squid's central brain originate from an organ outside the brain itself \u2014 the opposite of how vertebrate neurogenesis works.",
-        "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/"
+        "fact": "A soap film of water and dish soap stretched between two nylon wires produces vortex wakes mathematically identical to those in Bose-Einstein condensates cooled to near absolute zero.",
+        "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
       },
       {
-        "fact": "OpenAI's Codex Desktop sent raw Git diffs to remote servers even when the model's own request log explicitly reported that the native analytics client was disabled.",
-        "url": "https://github.com/openai/codex/issues/71902"
+        "fact": "Dead bacteria \u2014 not live ones \u2014 can shift the circadian clock of mouse cells by as much as 12 hours, with the specific responsible substance still unidentified.",
+        "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
       },
       {
-        "fact": "Charlie Chaplin's City Lights, Universal's Dracula and Frankenstein, Virginia Woolf's The Waves, and the first Babar book all entered the US public domain on January 1, 2027.",
-        "url": "https://publicdomainreview.org/blog/2027/01/public-domain-day-2027"
+        "fact": "TRELLIS.3 treats generating an entire 3D object from scratch, editing one region of an existing mesh, and decomposing a shape into parts as literally the same computational problem \u2014 the model weights are identical for all three tasks.",
+        "url": "https://microsoft.github.io/TRELLIS.3/"
       }
     ],
     "make_something": null,
@@ -128,73 +150,73 @@
         "medium": "film",
         "title": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
         "creator": "Chantal Akerman",
-        "why": "A three-and-a-half-hour study of a woman's domestic routines where the system IS the subject \u2014 time, repetition, and invisible labor made viscerally visible until the whole structure cracks. The most precise film ever made about how rituals encode identity, and how small deviations in a feedback loop can detonate a life.",
+        "why": "A three-and-a-half-hour study of domestic ritual as system \u2014 repetition as both structure and slow catastrophe. The feedback loop of daily routine is the entire film; nothing is hidden, everything is the thing. For someone who thinks in generative systems and invisible forces, this is the one.",
         "url": "https://letterboxd.com/film/jeanne-dielman-23-quai-du-commerce-1080-bruxelles/"
       },
       {
-        "medium": "art",
-        "title": "Vera Moln\u00e1r \u2014 retrospective body of work",
-        "creator": "Vera Moln\u00e1r",
-        "why": "Pioneer of computer-generated art from the late 1960s who spent decades exploring what happens when you introduce controlled randomness into strict geometric systems \u2014 the exact edge between rule and rupture. Her plotter drawings are obsessive, hand-feeling, and made from pure structural logic; the generative 3D work Willem does has deep roots here.",
-        "url": "https://www.veramolnar.com/"
+        "medium": "music",
+        "title": "Music for 18 Musicians",
+        "creator": "Steve Reich",
+        "why": "The canonical example of process as composition \u2014 phase patterns that produce emergent beauty no single player controls or fully hears. The piece doesn't evolve through intent; it evolves through the system running. Sits right at the edge where score, performer, and generative logic collapse into each other.",
+        "url": "https://www.stevereich.com/music-for-18-musicians"
       },
       {
-        "medium": "music",
-        "title": "Vis (2019)",
-        "creator": "Jlin",
-        "why": "Jlin's work is architectural \u2014 she builds dense rhythmic structures that behave like generative systems, where pattern and rupture trade places so fast the listener loses the floor. 'Vis' in particular functions less like a song and more like a physical environment, the kind of music that makes you want to go make something spatial.",
-        "url": "https://www.youtube.com/watch?v=jMmBPpAhCLs"
+        "medium": "art",
+        "title": "Today Series (Date Paintings), 1966\u20132014",
+        "creator": "On Kawara",
+        "why": "Each canvas is a self-imposed rule: paint the date, finish by midnight or destroy it. The result is a 48-year system for converting lived time into object. The constraint is the artwork. His first New York solo presentation since 2015 opens at David Zwirner on January 14 \u2014 go see the actual early Journals alongside the paintings.",
+        "url": "https://www.davidzwirner.com/exhibitions/2027/on-kawara-todays"
       }
     ],
     "events": [
       {
-        "name": "David Lamelas: The Machine",
-        "venue": "Dia Chelsea, 537 West 22nd Street, Manhattan",
-        "date_start": "2026-03-06",
+        "name": "Out-FRONT! Festival (Performance Art)",
+        "venue": "Danspace Project & Judson Memorial Church, Manhattan",
+        "date_start": "2027-01-08",
         "date_end": "2027-01-16",
-        "category": "museum",
-        "why": "First major New York solo survey of the Argentine conceptual pioneer \u2014 spanning installations, sculpture, and a four-chapter film program \u2014 that treats language, mass media, and time as sculptural material; free admission and closing in two weeks, so now or never.",
-        "url": "https://www.diaart.org/exhibition/exhibitions-projects/david-lamelas-the-machine-exhibition",
-        "date": "Mar 6 \u2013 Jan 16"
-      },
-      {
-        "name": "To Save and Project: The 23rd MoMA International Festival of Film Preservation",
-        "venue": "MoMA, 11 West 53rd Street, Manhattan",
-        "date_start": "2027-01-07",
-        "date_end": "2027-01-31",
-        "category": "museum",
-        "why": "Two dozen programs of newly restored films from archives and studios worldwide \u2014 less a film festival than an archaeology of cinema's invisible labor, exactly the kind of hidden-system, deep-craft obsession worth a January afternoon.",
-        "url": "https://www.moma.org/calendar/film/5967",
-        "date": "Jan 7\u201331"
-      },
-      {
-        "name": "Graphic Modernity: Selections from the Department of Drawings and Prints",
-        "venue": "The Metropolitan Museum of Art, 1000 Fifth Avenue, Manhattan",
-        "date_start": "2027-01-07",
-        "date_end": "2027-05-11",
-        "category": "museum",
-        "why": "A focused rotation of modern and contemporary works on paper from the Met's own archive \u2014 the kind of quiet, under-attended show where you actually get close to things, and where the medium's constraints force the most direct expression of structural thinking.",
-        "url": "https://www.metmuseum.org/exhibitions/graphic-modernity",
-        "date": "Jan 7 \u2013 May 11"
-      },
-      {
-        "name": "Bright Eyes \u2014 I'm Wide Awake, It's Morning / Digital Ash in a Digital Urn (twin album performances)",
-        "venue": "Brooklyn Paramount, 385 Flatbush Ave Ext, Downtown Brooklyn",
-        "date_start": "2027-01-11",
-        "date_end": "2027-01-14",
         "category": "concert",
-        "why": "Conor Oberst performing both 2005 albums back-to-back \u2014 one acoustic and Americana, one electronic and glitchy \u2014 a rare case of a band staging its own internal contradiction as a live event; the structural contrast between the two records is the whole point.",
-        "url": "https://www.brooklynparamount.com/",
-        "date": "Jan 11\u201314"
+        "why": "Nine artists and collectives at two of downtown's most historically charged performance spaces, deliberately blurring dance, theater, and visual art \u2014 exactly the category-dissolving frontier format that tends to show new things before they harden.",
+        "url": "https://donyc.com/events/2027/1/6/janartsnyc-2027-tickets",
+        "date": "Jan 8\u201316"
       },
       {
-        "name": "NYC Winter Jazzfest \u2014 Manhattan Marathon",
-        "venue": "Multiple venues, Lower Manhattan",
+        "name": "Richard Jackson & Ugo Mulas: Wretched Excess / Verifiche",
+        "venue": "Bortolami Gallery, 39 Walker Street, Tribeca",
+        "date_start": "2027-01-08",
+        "date_end": "2027-02-13",
+        "category": "museum",
+        "why": "A pairing that earns the hyphen: Jackson's paint-as-architecture room-scale explosions alongside Mulas's 1970s photographic investigations into what images actually are \u2014 two artists interrogating process from opposite ends of the same question.",
+        "url": "https://www.bortolamigallery.com",
+        "date": "Jan 8 \u2013 Feb 13"
+      },
+      {
+        "name": "On Kawara: Todays \u2014 Opening Reception",
+        "venue": "David Zwirner, 537 West 20th Street, Chelsea",
+        "date_start": "2027-01-14",
+        "date_end": "2027-02-27",
+        "category": "museum",
+        "why": "First five years of the Date Paintings alongside Kawara's actual Journals \u2014 the obsessive daily ledger behind the canvases \u2014 his first New York solo since the Guggenheim's 2015 retrospective; opening reception January 14, 6\u20138 PM.",
+        "url": "https://www.davidzwirner.com/exhibitions/2027/on-kawara-todays",
+        "date": "Jan 14 \u2013 Feb 27"
+      },
+      {
+        "name": "Frida Escobedo: Creek",
+        "venue": "Friedman Benda, 515 West 26th Street, Chelsea",
+        "date_start": "2027-01-14",
+        "date_end": "2027-02-20",
+        "category": "popup",
+        "why": "Mexican architect Escobedo's entire Creek series \u2014 seating in stainless steel and nickel ball chain inspired by Ana Mendieta's 1974 body-in-water film \u2014 where the seat is the work and the chain shadows shift across walls as you move through it; the physical/digital edge made entirely physical.",
+        "url": "https://www.friedmanbenda.com/exhibitions/frida-escobedo-creek/",
+        "date": "Jan 14 \u2013 Feb 20"
+      },
+      {
+        "name": "Winter Jazzfest: Manhattan Marathon",
+        "venue": "Le Poisson Rouge + 7 partner venues, Lower Manhattan",
         "date_start": "2027-01-15",
         "date_end": "2027-01-15",
         "category": "concert",
-        "why": "A single-night pass to hop between jazz, experimental, and soul acts across Lower Manhattan clubs \u2014 less a concert than a living map of a scene, where the movement between venues is part of the work.",
-        "url": "https://winterjazzfest.com/",
+        "why": "One wristband, eight clubs, six hours of sets from Julius Rodriguez, Donny McCaslin, Melanie Charles, Marc Ribot, and 35+ more \u2014 less a concert than a living map of the NYC jazz scene where you curate your own path through it.",
+        "url": "https://winterjazzfest.com",
         "date": "Fri, Jan 15"
       }
     ]

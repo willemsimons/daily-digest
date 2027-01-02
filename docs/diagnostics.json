@@ -1,23 +1,23 @@
 {
-  "feeds": 44,
-  "mined": 48,
-  "videos": 3,
+  "feeds": 42,
+  "mined": 56,
+  "videos": 2,
   "video_titles": [
     "Radon is a bigger problem than we thought",
-    "Great Art Explained: Rembrandt",
     "I Investigated the Biggest Myth in 3D Printing"
   ],
   "supplemental": false,
-  "final_items": 7,
+  "final_items": 9,
   "final_sources": [
-    "Floodlight News",
-    "GitHub / David Bellamy",
-    "GitHub Issues / OpenAI Codex",
-    "Middle East Institute",
-    "Public Domain Review",
-    "SciTechDaily",
-    "historyproblems.com"
+    "Ars Technica",
+    "Euronews",
+    "Microsoft Research",
+    "New York Times",
+    "Reuters",
+    "ScienceAlert",
+    "Simon Willison",
+    "petervijeh.com"
   ],
   "had_video": false,
-  "run_at": "2027-01-01T11:37:57.809075+00:00"
+  "run_at": "2027-01-02T11:37:03.618391+00:00"
 }
